@@ -6,7 +6,7 @@
 {{> head-bottom}}
 <header class="g-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{nav.home_url}}">{{guides.labels.home}}</a> › <a href="{{guides.hub_url}}">{{guides.labels.guides}}</a> › <span aria-current="page">{{guide.nav_label|attr}}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{nav.home_url|path}}">{{guides.labels.home}}</a> › <a href="{{guides.hub_url|path}}">{{guides.labels.guides}}</a> › <span aria-current="page">{{guide.nav_label|attr}}</span></nav>
     <span class="eyebrow">{{guide.eyebrow|attr}}</span>
     <h1>{{guide.h1|attr}}</h1>
     <p class="lede">{{guide.lede}}</p>
@@ -39,7 +39,7 @@
     <section class="related" aria-labelledby="related-h">
       <h2 id="related-h">{{ui.related_heading}}</h2>
       <div class="guide-grid">
-        {{#each guide.related as |card|}}<a class="guide-card" href="{{card.url}}"><span class="tag">{{card.eyebrow|attr}}</span><h3>{{card.title|attr}}</h3><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>{{/each}}
+        {{#each guide.related as |card|}}<a class="guide-card" href="{{card.url|path}}"><span class="tag">{{card.eyebrow|attr}}</span><h3>{{card.title|attr}}</h3><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>{{/each}}
       </div>
     </section>
   </article>

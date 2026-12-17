@@ -53,7 +53,6 @@
     "lede": "CV Builder 帮你自动排版：100 多款专业模板、分步填写、风格统一的求职信和一键 PDF。外企、海外求职和留学申请材料，用手机就能准备。",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "查看使用方法",
     "chips_label": "主要功能",
     "chips": [
@@ -63,8 +62,6 @@
       "照片与二维码",
       "数据保存在本机"
     ],
-    "float_pdf": "Resume.pdf",
-    "float_pdf_sub": "一键导出",
     "intent_link": {
       "guide": "shouji-zuo-jianli",
       "text": "完整指南：用手机做简历"
@@ -84,7 +81,6 @@
     "qr_label": "用 iPhone 扫一扫"
   },
   "screenshots": {
-    "eyebrow": "应用界面",
     "heading": "为手机设计的简历制作工具",
     "lede": "从挑选模板到生成 PDF，单手就能完成，不用电脑，也不用手动排版。（应用界面为英文。）",
     "aria": "应用截图，左右滑动",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "使用方法",
     "heading": "4 步生成 PDF 简历",
     "intro": "分板块引导告诉你每部分该写什么，不会漏掉 HR 关注的内容。",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "指南",
     "title": "简历写作指南",
     "lede": "针对热门问题的分步解答，以及如何用 CV Builder 完成。",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "英文简历写作指南：写法、模板与范例 | CV Builder",
       "description": "分步指南：英文简历怎么写、手机做简历、导出 PDF、英文求职信、外企求职、应届生简历、个人简介写法和 ATS 简历，每篇都附有在 iPhone 上用 CV Builder 一步步完成的方法，帮助你更快做出一份专业的英文简历。",
-      "eyebrow": "简历指南",
       "h1": "英文简历与 CV 写作指南",
       "lede": "针对求职者最常搜索的问题给出分步解答，从英文简历写法到外企求职。每篇指南最后都介绍如何用 CV Builder 完成。",
       "cta": "边读边做简历。"
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "常见问题",
     "heading": "关于制作简历的常见问题",
     "learn_more_label": "了解更多",
     "learn_more_guide": "了解更多：{title}"
   },
   "cta": {
-    "eyebrow": "下一份工作从这里开始",
     "heading": "现在做简历，今天就投递",
     "text": "免费下载 CV Builder，选一款模板，几分钟就能导出第一份 PDF。"
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       }
     ]
   },

@@ -26,8 +26,6 @@
       <img class="s1" src="{{screenshots.dir}}screenshot-1-sm.webp" alt="" width="320" height="692" loading="eager">
       <img class="s2" src="{{screenshots.dir}}screenshot-2.webp" alt="" width="640" height="1385" fetchpriority="high">
       <img class="s3" src="{{screenshots.dir}}screenshot-4-sm.webp" alt="" width="320" height="692" loading="eager">
-      <div class="float-card a">📄<span>{{hero.float_pdf}}<small>{{hero.float_pdf_sub}}</small></span></div>
-      {{#if hero.rating_value}}<div class="float-card b">⭐ {{hero.rating_value}}<small>&nbsp;App Store</small></div>{{/if}}
     </div>
   </div>
 </header>
@@ -52,7 +50,6 @@
 <section id="screenshots" aria-labelledby="screenshots-h">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">{{screenshots.eyebrow}}</span>
       <h2 id="screenshots-h">{{screenshots.heading}}</h2>
       <p class="lede">{{screenshots.lede}}</p>
     </div>
@@ -70,7 +67,6 @@
   <div class="wrap howto-grid">
     <div>
       <div class="section-head">
-        <span class="eyebrow">{{steps.eyebrow}}</span>
         <h2 id="how-h">{{steps.heading}}</h2>
         <p class="lede">{{steps.intro}}</p>
       </div>
@@ -78,7 +74,7 @@
         {{#each steps.items as |step|}}<li class="step" id="step-{{step_index}}"><h3>{{step.name|attr}}</h3><p>{{step.text|attr}}</p></li>
         {{/each}}
       </ol>
-      <p style="margin-top:26px"><a class="learn-more" href="{{hero.intent_link.url}}">{{hero.intent_link.text}}</a></p>
+      <p style="margin-top:26px"><a class="learn-more" href="{{hero.intent_link.url|path}}">{{hero.intent_link.text}}</a></p>
     </div>
     <img class="phone" src="{{screenshots.items.4.src}}" alt="{{screenshots.items.4.alt|attr}}" width="640" height="1385" loading="lazy">
   </div>
@@ -86,13 +82,12 @@
 
 <section id="guides" aria-labelledby="guides-h">
   <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">{{guides.eyebrow}}</span>
+    <div class="section-head">
       <h2 id="guides-h">{{guides.title}}</h2>
       <p class="lede">{{guides.lede}}</p>
     </div>
     <div class="guide-grid">
-      {{#each guides.items as |card|}}<a class="guide-card" href="{{card.url}}"><span class="tag">{{card.eyebrow|attr}}</span><h3>{{card.title|attr}}</h3><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>
+      {{#each guides.items as |card|}}<a class="guide-card" href="{{card.url|path}}"><span class="tag">{{card.eyebrow|attr}}</span><h3>{{card.title|attr}}</h3><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>
       {{/each}}
     </div>
   </div>
@@ -100,12 +95,11 @@
 
 <section id="faq" class="alt" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">{{faq_section.eyebrow}}</span>
+    <div class="section-head">
       <h2 id="faq-h">{{faq_section.heading}}</h2>
     </div>
     <div class="faq">
-      {{#each seo.faq as |faq|}}<details{{#if faq_is_first}} open{{/if}}><summary>{{faq.question|attr}}</summary><div class="answer"><p>{{faq.answer|attr}}</p><a class="learn-more" href="{{faq.learn_more_url}}"{{#if faq.nofollow}} rel="nofollow"{{/if}}>{{faq.learn_more_text|attr}}</a></div></details>
+      {{#each seo.faq as |faq|}}<details{{#if faq_is_first}} open{{/if}}><summary>{{faq.question|attr}}</summary><div class="answer"><p>{{faq.answer|attr}}</p><a class="learn-more" href="{{faq.learn_more_url|path}}"{{#if faq.nofollow}} rel="nofollow"{{/if}}>{{faq.learn_more_text|attr}}</a></div></details>
       {{/each}}
     </div>
   </div>
@@ -115,7 +109,6 @@
   <div class="wrap">
     <div class="cta">
       <div>
-        <span class="eyebrow" style="color:#ffb3d6">{{cta.eyebrow}}</span>
         <h2 id="cta-h">{{cta.heading}}</h2>
         <p>{{cta.text}}</p>
         <div class="hero-ctas" style="margin-bottom:0">{{> store-badge loading="lazy"}}</div>

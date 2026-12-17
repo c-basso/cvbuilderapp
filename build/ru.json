@@ -11,8 +11,8 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Onest:wght@700;800&display=swap",
-    "font_family": "\"Onest\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
+    "font_family": "",
     "css": ""
   },
   "store": {
@@ -53,7 +53,6 @@
     "lede": "CV Builder — приложение, которое само оформляет резюме: 100+ профессиональных шаблонов, пошаговые разделы с подсказками, сопроводительное письмо и экспорт в PDF одним нажатием. Пошаговая инструкция: <a href=\"/ru/guides/kak-sostavit-rezyume-na-iphone/\">как создать резюме на айфоне</a>.",
     "rating_aria": "Оценка 4,7 из 5, 212 оценок в App Store",
     "rating_text": "4,7 · 212 оценок в App Store",
-    "rating_value": "4,7",
     "see_how": "Как это работает",
     "chips_label": "Возможности",
     "chips": [
@@ -63,8 +62,6 @@
       "Фото и QR-код",
       "Данные на устройстве"
     ],
-    "float_pdf": "Резюме.pdf",
-    "float_pdf_sub": "Готово за 1 нажатие",
     "intent_link": {
       "guide": "kak-sostavit-rezyume-na-iphone",
       "text": "Подробный гайд: как составить резюме на iPhone"
@@ -84,7 +81,6 @@
     "qr_label": "Наведите камеру iPhone"
   },
   "screenshots": {
-    "eyebrow": "Внутри приложения",
     "heading": "Конструктор резюме, созданный для телефона",
     "lede": "От выбора шаблона до готового PDF — всё делается одной рукой, без компьютера и мучений с форматированием.",
     "aria": "Скриншоты приложения, прокрутите по горизонтали",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Как это работает",
     "heading": "Резюме в PDF за 4 шага",
     "intro": "Редактор подсказывает, что писать в каждом разделе, — вы не упустите ничего важного для работодателя.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Гайды",
     "title": "Как составить резюме: гайды",
     "lede": "Пошаговые ответы на самые частые вопросы соискателей — и как сделать это в CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Гайды по резюме: как составить резюме, примеры и шаблоны | CV Builder",
       "description": "Пошаговые гайды: как составить резюме на iPhone, сохранить в PDF, написать «О себе» и ключевые навыки, сопроводительное письмо, резюме без опыта.",
-      "eyebrow": "Гайды по резюме",
       "h1": "Гайды: как составить резюме",
       "lede": "Пошаговые ответы на вопросы, которые соискатели ищут чаще всего: от резюме на iPhone до раздела «О себе» и ключевых навыков. В конце каждого гайда — как сделать это в CV Builder.",
       "cta": "Составляйте резюме, пока читаете."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "Вопросы",
     "heading": "Частые вопросы о создании резюме",
     "learn_more_label": "Подробнее",
     "learn_more_guide": "Подробнее: {title}"
   },
   "cta": {
-    "eyebrow": "Новая работа начинается здесь",
     "heading": "Создайте резюме сейчас — откликнитесь уже сегодня",
     "text": "Пользователи оценивают CV Builder на 4,7★. Скачайте бесплатно, выберите шаблон и получите первый PDF за несколько минут."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

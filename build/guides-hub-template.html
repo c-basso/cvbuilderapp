@@ -5,8 +5,7 @@
 {{> head-bottom}}
 <header class="g-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{nav.home_url}}">{{guides.labels.home}}</a> › <span aria-current="page">{{guides.labels.guides}}</span></nav>
-    <span class="eyebrow">{{guides.hub.eyebrow}}</span>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{nav.home_url|path}}">{{guides.labels.home}}</a> › <span aria-current="page">{{guides.labels.guides}}</span></nav>
     <h1>{{guides.hub.h1}}</h1>
     <p class="lede">{{guides.hub.lede}}</p>
   </div>
@@ -14,7 +13,7 @@
 <section>
   <div class="wrap">
     <div class="guide-grid">
-      {{#each guides.items as |card|}}<a class="guide-card" href="{{card.url}}"><span class="tag">{{card.eyebrow|attr}}</span><h2 style="font-size:1.1rem;margin:0">{{card.title|attr}}</h2><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>
+      {{#each guides.items as |card|}}<a class="guide-card" href="{{card.url|path}}"><span class="tag">{{card.eyebrow|attr}}</span><h2>{{card.title|attr}}</h2><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>
 {{/each}}
     </div>
   </div>

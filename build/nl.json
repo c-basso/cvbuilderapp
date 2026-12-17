@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder is de app die de opmaak voor je regelt: meer dan 100 professionele sjablonen, begeleide secties, een bijpassende sollicitatiebrief en PDF-export met één tik.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "Zo werkt het",
     "chips_label": "Functies",
     "chips": [
@@ -63,8 +62,6 @@
       "Foto en QR-code",
       "Gegevens op je toestel"
     ],
-    "float_pdf": "CV.pdf",
-    "float_pdf_sub": "Klaar met één tik",
     "intent_link": {
       "guide": "cv-maken-op-telefoon",
       "text": "Volledige uitleg: cv maken op je telefoon"
@@ -84,7 +81,6 @@
     "qr_label": "Scan met je iPhone"
   },
   "screenshots": {
-    "eyebrow": "In de app",
     "heading": "Een cv-maker gemaakt voor je telefoon",
     "lede": "Van sjabloon tot PDF, alles met één hand: geen computer nodig en geen gedoe met opmaak. (Screenshots tonen de Engelse versie; de app werkt ook in het Nederlands.)",
     "aria": "Screenshots van de app, horizontaal scrollen",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Zo werkt het",
     "heading": "Je cv als PDF in 4 stappen",
     "intro": "De begeleide editor vertelt je wat je per sectie invult, zodat je niets vergeet waar recruiters op letten.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Tips",
     "title": "Tips voor je cv",
     "lede": "Stap-voor-stap antwoorden op de meest gezochte cv-vragen, en hoe je het oplost in CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "CV-tips: cv maken, voorbeelden en sjablonen | CV Builder",
       "description": "Stap-voor-stap tips: cv maken op je telefoon, cv opslaan als PDF, persoonlijk profiel, motivatiebrief, Europass-cv en een cv zonder werkervaring.",
-      "eyebrow": "CV-tips",
       "h1": "Tips: zo maak je een goed cv",
       "lede": "Stap-voor-stap antwoorden op de vragen die werkzoekenden het vaakst googelen, van een cv op je telefoon tot het Europass-formaat. Elke tip eindigt met hoe je het doet in CV Builder.",
       "cta": "Maak je cv terwijl je leest."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "Vragen",
     "heading": "Veelgestelde vragen over cv maken",
     "learn_more_label": "Lees meer",
     "learn_more_guide": "Lees meer: {title}"
   },
   "cta": {
-    "eyebrow": "Je volgende baan begint hier",
     "heading": "Maak nu je cv, solliciteer vandaag",
     "text": "Download CV Builder gratis, kies een sjabloon en exporteer binnen enkele minuten je eerste PDF."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

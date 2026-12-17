@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder, biçimlendirmeyi sizin yerinize yapan CV uygulamasıdır: 100’den fazla profesyonel şablon, adım adım bölümler, uyumlu ön yazı ve tek dokunuşla PDF.",
     "rating_aria": "5 üzerinden 4,1 puan, App Store’da 27 değerlendirme",
     "rating_text": "4,1 · App Store’da 27 puan",
-    "rating_value": "4,1",
     "see_how": "Nasıl çalışır",
     "chips_label": "Özellikler",
     "chips": [
@@ -63,8 +62,6 @@
       "Fotoğraf ve QR kod",
       "Veriler cihazda"
     ],
-    "float_pdf": "CV.pdf",
-    "float_pdf_sub": "Tek dokunuşla hazır",
     "intent_link": {
       "guide": "telefondan-cv-hazirlama",
       "text": "Tam rehber: telefondan CV nasıl hazırlanır"
@@ -84,7 +81,6 @@
     "qr_label": "iPhone ile tarayın"
   },
   "screenshots": {
-    "eyebrow": "Uygulamanın içi",
     "heading": "Telefon için tasarlanmış CV oluşturucu",
     "lede": "Şablon galerisinden son PDF’e kadar her şey tek elle: bilgisayar yok, biçimlendirme derdi yok. (Ekran görüntüleri İngilizce sürümü gösterir; uygulama Türkçe de kullanılabilir.)",
     "aria": "Uygulama ekran görüntüleri, yatay kaydırın",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Nasıl çalışır",
     "heading": "4 adımda PDF CV",
     "intro": "Rehberli düzenleyici her bölüme ne yazacağınızı söyler; işe alımcıların aradığı hiçbir şeyi atlamazsınız.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Rehberler",
     "title": "CV’niz için rehberler",
     "lede": "En çok aranan CV sorularına adım adım yanıtlar ve CV Builder ile nasıl çözüleceği.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "CV rehberleri: CV nasıl hazırlanır, örnekler ve şablonlar | CV Builder",
       "description": "Adım adım rehberler: telefondan CV hazırlama, PDF olarak kaydetme, İngilizce CV, ön yazı, CV özeti, deneyimsiz CV ve ATS uyumlu özgeçmiş.",
-      "eyebrow": "CV rehberleri",
       "h1": "Rehberler: iyi bir CV nasıl hazırlanır",
       "lede": "İş arayanların en çok aradığı sorulara adım adım yanıtlar, telefondan CV hazırlamaktan İngilizce CV’ye kadar. Her rehber, CV Builder ile nasıl yapılacağını gösterir.",
       "cta": "Okurken CV’nizi hazırlayın."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "SSS",
     "heading": "CV hazırlama hakkında sık sorulan sorular",
     "learn_more_label": "Daha fazla bilgi",
     "learn_more_guide": "Daha fazla bilgi: {title}"
   },
   "cta": {
-    "eyebrow": "Yeni işiniz burada başlıyor",
     "heading": "CV’nizi şimdi hazırlayın, bugün başvurun",
     "text": "Kullanıcılar CV Builder uygulamasını 4,1★ ile puanlıyor. Ücretsiz indirin, bir şablon seçin ve ilk PDF’inizi dakikalar içinde alın."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

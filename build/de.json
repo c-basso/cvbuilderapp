@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder ist die App, die Ihren Lebenslauf für Sie gestaltet: über 100 professionelle Vorlagen, geführte Abschnitte, passendes Anschreiben und PDF-Export mit einem Tipp.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "So funktioniert’s",
     "chips_label": "Funktionen",
     "chips": [
@@ -63,8 +62,6 @@
       "Foto & Unterschrift",
       "Daten auf dem Gerät"
     ],
-    "float_pdf": "Lebenslauf.pdf",
-    "float_pdf_sub": "Fertig mit 1 Tipp",
     "intent_link": {
       "guide": "lebenslauf-am-handy-erstellen",
       "text": "Kompletter Ratgeber: Lebenslauf am Handy erstellen"
@@ -84,7 +81,6 @@
     "qr_label": "Mit dem iPhone scannen"
   },
   "screenshots": {
-    "eyebrow": "In der App",
     "heading": "Ein Lebenslauf-Editor, gemacht fürs Handy",
     "lede": "Von der Vorlagengalerie bis zum fertigen PDF – alles mit einer Hand, ohne Computer und ohne Formatierungsfrust.",
     "aria": "App-Screenshots, horizontal scrollen",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "So funktioniert’s",
     "heading": "Ihr Lebenslauf als PDF in 4 Schritten",
     "intro": "Der geführte Editor zeigt, was in jeden Abschnitt gehört – so vergessen Sie nichts, worauf Personaler achten.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Ratgeber",
     "title": "Ratgeber für Ihren Lebenslauf",
     "lede": "Schritt-für-Schritt-Antworten auf die meistgesuchten Fragen – und wie es in CV Builder geht.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Lebenslauf-Ratgeber: schreiben, Muster & Vorlagen | CV Builder",
       "description": "Ratgeber Schritt für Schritt: Lebenslauf am Handy erstellen, als PDF speichern, tabellarischer Lebenslauf, Kurzprofil, Anschreiben, Bewerbungsfoto und mehr.",
-      "eyebrow": "Lebenslauf-Ratgeber",
       "h1": "Ratgeber: Lebenslauf und Bewerbung",
       "lede": "Schritt-für-Schritt-Antworten auf die Fragen, die Bewerberinnen und Bewerber am häufigsten suchen – vom Lebenslauf am Handy bis zum tabellarischen Lebenslauf. Jeder Ratgeber endet mit der Umsetzung in CV Builder.",
       "cta": "Erstellen Sie Ihren Lebenslauf, während Sie lesen."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "Häufige Fragen zum Lebenslauf erstellen",
     "learn_more_label": "Mehr erfahren",
     "learn_more_guide": "Mehr erfahren: {title}"
   },
   "cta": {
-    "eyebrow": "Ihr nächster Job beginnt hier",
     "heading": "Jetzt Lebenslauf erstellen – heute noch bewerben",
     "text": "Laden Sie CV Builder kostenlos, wählen Sie eine Vorlage und exportieren Sie Ihr erstes PDF in wenigen Minuten."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

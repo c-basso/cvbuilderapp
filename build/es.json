@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -54,7 +54,6 @@
     "lede": "CV Builder es la app que da formato a tu CV por ti: más de 100 plantillas profesionales, secciones guiadas, carta de presentación a juego y exportación a PDF con un toque.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "Cómo funciona",
     "chips_label": "Funciones",
     "chips": [
@@ -64,8 +63,6 @@
       "Foto y código QR",
       "Datos en tu dispositivo"
     ],
-    "float_pdf": "Curriculum.pdf",
-    "float_pdf_sub": "Listo en 1 toque",
     "intent_link": {
       "guide": "como-hacer-un-curriculum-en-el-celular",
       "text": "Guía completa: cómo hacer un currículum en el celular"
@@ -85,7 +82,6 @@
     "qr_label": "Escanéalo con el iPhone"
   },
   "screenshots": {
-    "eyebrow": "Dentro de la app",
     "heading": "Un creador de currículum pensado para el móvil",
     "lede": "De la galería de plantillas al PDF terminado: todo se hace con una mano, sin ordenador y sin pelearte con el formato.",
     "aria": "Capturas de la app, desplázate horizontalmente",
@@ -134,7 +130,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Cómo funciona",
     "heading": "Tu currículum en PDF en 4 pasos",
     "intro": "El editor guiado te dice qué poner en cada sección para que no olvides nada de lo que buscan los reclutadores.",
     "total_time": "PT20M",
@@ -158,7 +153,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Guías",
     "title": "Guías para hacer tu currículum",
     "lede": "Respuestas paso a paso a las dudas más buscadas, y cómo resolverlas con CV Builder.",
     "labels": {
@@ -169,7 +163,6 @@
     "hub": {
       "title": "Guías de currículum: cómo hacer un CV y ejemplos | CV Builder",
       "description": "Guías paso a paso: cómo hacer un currículum en el celular, guardarlo en PDF, perfil profesional, CV Harvard, carta de presentación y CV sin experiencia.",
-      "eyebrow": "Guías de currículum",
       "h1": "Guías: cómo hacer un currículum",
       "lede": "Respuestas paso a paso a lo que más buscan quienes buscan empleo: desde hacer el currículum en el celular hasta el formato Harvard o superar los filtros ATS. Cada guía termina con cómo hacerlo en CV Builder.",
       "cta": "Crea tu currículum mientras lees."
@@ -186,13 +179,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "Preguntas",
     "heading": "Preguntas frecuentes sobre cómo crear tu currículum",
     "learn_more_label": "Saber más",
     "learn_more_guide": "Saber más: {title}"
   },
   "cta": {
-    "eyebrow": "Tu próximo empleo empieza aquí",
     "heading": "Crea tu currículum ahora y postúlate hoy",
     "text": "Descarga CV Builder gratis, elige una plantilla y exporta tu primer PDF en minutos."
   },
@@ -210,67 +201,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

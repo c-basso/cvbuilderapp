@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder est l’application qui met votre CV en page pour vous : plus de 100 modèles professionnels, rubriques guidées, lettre de motivation assortie et export PDF en un geste.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "Comment ça marche",
     "chips_label": "Fonctionnalités",
     "chips": [
@@ -63,8 +62,6 @@
       "Photo et QR code",
       "Données sur l’appareil"
     ],
-    "float_pdf": "CV.pdf",
-    "float_pdf_sub": "Prêt en 1 geste",
     "intent_link": {
       "guide": "faire-un-cv-sur-iphone",
       "text": "Guide complet : faire un CV sur iPhone"
@@ -84,7 +81,6 @@
     "qr_label": "Scannez avec l’iPhone"
   },
   "screenshots": {
-    "eyebrow": "Dans l’application",
     "heading": "Un créateur de CV pensé pour le téléphone",
     "lede": "De la galerie de modèles au PDF final, tout se fait d’une main — sans ordinateur et sans prise de tête avec la mise en page.",
     "aria": "Captures de l’application, faites défiler horizontalement",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Fonctionnement",
     "heading": "Votre CV en PDF en 4 étapes",
     "intro": "L’éditeur guidé vous indique quoi écrire dans chaque rubrique, pour ne rien oublier de ce que regardent les recruteurs.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Guides",
     "title": "Guides pour réussir votre CV",
     "lede": "Des réponses pas à pas aux questions les plus recherchées, et comment faire dans CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Guides CV : comment faire un CV, exemples et modèles | CV Builder",
       "description": "Guides pas à pas : faire un CV sur téléphone, l’enregistrer en PDF, phrase d’accroche, compétences, lettre de motivation, CV étudiant et CV en anglais.",
-      "eyebrow": "Guides CV",
       "h1": "Guides : comment faire un CV",
       "lede": "Des réponses pas à pas aux questions que se posent les candidats : du CV sur iPhone à la phrase d’accroche, en passant par les logiciels ATS. Chaque guide se termine par la marche à suivre dans CV Builder.",
       "cta": "Créez votre CV pendant votre lecture."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "Questions fréquentes sur la création de CV",
     "learn_more_label": "En savoir plus",
     "learn_more_guide": "En savoir plus : {title}"
   },
   "cta": {
-    "eyebrow": "Votre prochain poste commence ici",
     "heading": "Créez votre CV maintenant, postulez aujourd’hui",
     "text": "Téléchargez CV Builder gratuitement, choisissez un modèle et exportez votre premier PDF en quelques minutes."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

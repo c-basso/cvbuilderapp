@@ -2,25 +2,30 @@
 <footer class="footer">
   <div class="wrap">
     <div class="footer-grid">
-      <div>
-        <a class="brand" href="{{nav.home_url}}"><img src="/assets/appstore/icon-192.webp" alt="" width="34" height="34" loading="lazy">{{header.app_name}}</a>
+      <div class="footer-about">
+        <a class="brand" href="{{nav.home_url|path}}"><img src="/assets/appstore/icon-192.webp" alt="" width="32" height="32" loading="lazy">{{header.app_name}}</a>
         <p>{{footer.about|attr}}</p>
         {{> store-badge loading="lazy"}}
       </div>
-      {{#each footer.guide_groups as |group|}}<div><h3>{{group.title}}</h3><ul>{{#each group.items as |item|}}<li><a href="{{item.url}}">{{item.label|attr}}</a></li>{{/each}}</ul></div>
-      {{/each}}<div><h3>{{footer.app_heading}}</h3><ul>
+      {{#each footer.guide_groups as |group|}}<nav aria-label="{{group.title|attr}}"><h3>{{group.title}}</h3><ul>{{#each group.items as |item|}}<li><a href="{{item.url|path}}">{{item.label|attr}}</a></li>{{/each}}</ul></nav>
+      {{/each}}<nav aria-label="{{footer.app_heading|attr}}"><h3>{{footer.app_heading}}</h3><ul>
         <li><a href="{{store.url}}" rel="nofollow noopener">{{footer.download}}</a></li>
-        <li><a href="{{nav.home_url}}#faq">FAQ</a></li>
-        <li><a href="{{guides.hub_url}}">{{footer.all_guides}}</a></li>
+        <li><a href="{{nav.home_url|path}}#faq">FAQ</a></li>
+        <li><a href="{{guides.hub_url|path}}">{{footer.all_guides}}</a></li>
         <li><a href="mailto:{{meta.support_email}}">{{footer.support}}</a></li>
+      </ul></nav>
+    </div>
+    <nav class="footer-langs" aria-label="{{footer.languages_heading|attr}}">
+      <h3>{{footer.languages_heading}}</h3>
+      <ul class="lang-list">{{#each footer.languages as |l|}}<li><a href="{{l.url}}" hreflang="{{l.hreflang}}" lang="{{l.hreflang}}">{{l.name}}</a></li>{{/each}}</ul>
+    </nav>
+    <div class="footer-bottom">
+      <span>{{footer.copyright}}</span>
+      <ul class="footer-legal">
         <li><a href="{{footer.privacy_url}}" rel="nofollow">{{footer.privacy}}</a></li>
         <li><a href="{{footer.terms_url}}" rel="nofollow">{{footer.terms}}</a></li>
       </ul>
-      <h3 style="margin-top:22px">{{footer.languages_heading}}</h3><ul class="lang-list">{{#each footer.languages as |l|}}<li><a href="{{l.url}}" hreflang="{{l.hreflang}}" lang="{{l.hreflang}}">{{l.hreflang}}</a></li>{{/each}}</ul></div>
-    </div>
-    <div class="footer-bottom">
-      <span>{{footer.copyright}}</span>
-      <span>{{footer.apple_mark}}</span>
+      <span class="footer-mark">{{footer.apple_mark}}</span>
     </div>
   </div>
 </footer>

@@ -53,7 +53,6 @@
     "lede": "CV Builder คือแอปที่จัดหน้าเรซูเม่ให้คุณ: เทมเพลตมืออาชีพกว่า 100 แบบ กรอกข้อมูลทีละหัวข้อ Cover Letter ดีไซน์เดียวกัน และส่งออก PDF ในแตะเดียว เตรียมเอกสารสมัครงานบริษัทต่างชาติได้จากมือถือ",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "ดูวิธีใช้",
     "chips_label": "ฟีเจอร์",
     "chips": [
@@ -63,8 +62,6 @@
       "รูปและ QR code",
       "ข้อมูลเก็บในเครื่อง"
     ],
-    "float_pdf": "Resume.pdf",
-    "float_pdf_sub": "พร้อมในแตะเดียว",
     "intent_link": {
       "guide": "tham-resume-mue-thue",
       "text": "คู่มือฉบับเต็ม: ทำเรซูเม่ในมือถือ"
@@ -84,7 +81,6 @@
     "qr_label": "สแกนด้วย iPhone"
   },
   "screenshots": {
-    "eyebrow": "ในแอป",
     "heading": "แอปทำเรซูเม่ที่ออกแบบมาสำหรับมือถือ",
     "lede": "ตั้งแต่เลือกเทมเพลตจนได้ PDF ทำได้ด้วยมือเดียว ไม่ต้องใช้คอมพิวเตอร์ ไม่ต้องจัดหน้าเอง (หน้าจอแอปเป็นภาษาอังกฤษ)",
     "aria": "ภาพหน้าจอแอป เลื่อนแนวนอน",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "วิธีใช้",
     "heading": "ได้เรซูเม่ PDF ใน 4 ขั้นตอน",
     "intro": "ตัวช่วยบอกว่าแต่ละหัวข้อต้องเขียนอะไร คุณจึงไม่พลาดสิ่งที่ HR มองหา",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "คู่มือ",
     "title": "คู่มือเขียนเรซูเม่",
     "lede": "คำตอบทีละขั้นตอนสำหรับคำถามยอดนิยม และวิธีทำใน CV Builder",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "คู่มือเขียนเรซูเม่ภาษาอังกฤษ ตัวอย่างและเทมเพลต | CV Builder",
       "description": "คู่มือทีละขั้นตอน: เขียนเรซูเม่ภาษาอังกฤษ ทำเรซูเม่ในมือถือ บันทึกเป็น PDF เขียน Cover Letter สมัครงานบริษัทต่างชาติ และเรซูเม่สำหรับนักศึกษาจบใหม่",
-      "eyebrow": "คู่มือเรซูเม่",
       "h1": "คู่มือเขียนเรซูเม่และ CV ภาษาอังกฤษ",
       "lede": "ตอบคำถามที่คนหางานค้นหามากที่สุดแบบทีละขั้นตอน ตั้งแต่เรซูเม่ภาษาอังกฤษไปจนถึงการสมัครงานบริษัทต่างชาติ ทุกคู่มือปิดท้ายด้วยวิธีทำใน CV Builder",
       "cta": "ทำเรซูเม่ไปพร้อมกับอ่าน"
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "คำถามที่พบบ่อยเกี่ยวกับการทำเรซูเม่",
     "learn_more_label": "อ่านเพิ่มเติม",
     "learn_more_guide": "อ่านเพิ่มเติม: {title}"
   },
   "cta": {
-    "eyebrow": "งานถัดไปของคุณเริ่มที่นี่",
     "heading": "ทำเรซูเม่ตอนนี้ สมัครงานได้วันนี้",
     "text": "ดาวน์โหลด CV Builder ฟรี เลือกเทมเพลต แล้วส่งออก PDF แรกได้ในไม่กี่นาที"
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder is the CV maker that does the formatting for you: 100+ professional templates, guided sections, matching cover letters and one-tap PDF export.",
     "rating_aria": "Rated 4.8 out of 5 from 148 ratings on the App Store",
     "rating_text": "4.8 · 148 App Store ratings",
-    "rating_value": "4.8",
     "see_how": "See how it works",
     "chips_label": "Highlights",
     "chips": [
@@ -63,8 +62,6 @@
       "Photo &amp; QR code",
       "Data stays on device"
     ],
-    "float_pdf": "Resume.pdf",
-    "float_pdf_sub": "Exported in 1 tap",
     "intent_link": {
       "guide": "how-to-make-a-resume-on-iphone",
       "text": "Read the full guide: how to make a resume on iPhone"
@@ -84,7 +81,6 @@
     "qr_label": "Scan with iPhone"
   },
   "screenshots": {
-    "eyebrow": "Inside the app",
     "heading": "A resume maker built for your phone",
     "lede": "From template gallery to finished PDF, every screen is designed for one thumb — no laptop, no formatting headaches.",
     "aria": "App screenshots, scroll horizontally",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "How it works",
     "heading": "From blank page to PDF resume in 4 steps",
     "intro": "The guided editor tells you what each section needs, so you never miss the essentials employers look for.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Guides",
     "title": "Resume &amp; CV guides",
     "lede": "Step-by-step answers to the questions job seekers search for most — each with how to do it in CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Resume & CV Guides: Step-by-Step Help for Job Seekers | CV Builder",
       "description": "Free step-by-step resume and CV guides: make a resume on iPhone, save as PDF, write a CV, cover letters, ATS tips, summaries, templates and more.",
-      "eyebrow": "Resume &amp; CV guides",
       "h1": "Resume and CV Guides",
       "lede": "Practical, step-by-step answers to the questions job seekers actually search — from making a resume on your iPhone to beating applicant tracking systems. Each guide ends with how to do it in CV Builder.",
       "cta": "Build your resume while you read."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "Questions about making a resume with CV Builder",
     "learn_more_label": "Learn more",
     "learn_more_guide": "Learn more: {title}"
   },
   "cta": {
-    "eyebrow": "Your next job starts here",
     "heading": "Create your resume now — send it today",
     "text": "Join job seekers who rate CV Builder 4.8★. Download free, pick a template and export your first PDF in minutes."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

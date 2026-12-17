@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder este aplicația care formatează CV-ul pentru tine: peste 100 de modele profesionale, secțiuni ghidate, scrisoare de intenție asortată și export PDF dintr-o atingere. Textul îl scrii în română sau engleză.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "Cum funcționează",
     "chips_label": "Funcții",
     "chips": [
@@ -63,8 +62,6 @@
       "Poză și cod QR",
       "Date pe dispozitiv"
     ],
-    "float_pdf": "CV.pdf",
-    "float_pdf_sub": "Gata dintr-o atingere",
     "intent_link": {
       "guide": "cv-pe-telefon",
       "text": "Ghid complet: cum faci un CV pe telefon"
@@ -84,7 +81,6 @@
     "qr_label": "Scanează cu iPhone-ul"
   },
   "screenshots": {
-    "eyebrow": "În aplicație",
     "heading": "Un creator de CV gândit pentru telefon",
     "lede": "De la galeria de modele la PDF-ul final, totul cu o mână: fără calculator și fără bătăi de cap cu formatarea. Interfața aplicației este în engleză.",
     "aria": "Capturi din aplicație, derulează orizontal",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Cum funcționează",
     "heading": "CV-ul tău în PDF în 4 pași",
     "intro": "Editorul ghidat îți spune ce să scrii în fiecare secțiune, ca să nu uiți nimic din ce caută recrutorii.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Ghiduri",
     "title": "Ghiduri pentru CV-ul tău",
     "lede": "Răspunsuri pas cu pas la cele mai căutate întrebări despre CV și cum le rezolvi în CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Ghiduri CV: cum faci un CV, modele și exemple | CV Builder",
       "description": "Ghiduri pas cu pas: CV pe telefon, salvare în PDF, CV Europass, CV în engleză, scrisoare de intenție, profil profesional și CV fără experiență.",
-      "eyebrow": "Ghiduri CV",
       "h1": "Ghiduri: cum faci un CV bun",
       "lede": "Răspunsuri pas cu pas la întrebările pe care candidații le caută cel mai des, de la CV-ul pe telefon la formatul Europass. Fiecare ghid se încheie cu pașii în CV Builder.",
       "cta": "Fă-ți CV-ul în timp ce citești."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "Întrebări",
     "heading": "Întrebări frecvente despre crearea CV-ului",
     "learn_more_label": "Află mai multe",
     "learn_more_guide": "Află mai multe: {title}"
   },
   "cta": {
-    "eyebrow": "Următorul tău job începe aici",
     "heading": "Fă-ți CV-ul acum, aplică azi",
     "text": "Descarcă CV Builder gratuit, alege un model și exportă primul PDF în câteva minute."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

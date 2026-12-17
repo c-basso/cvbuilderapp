@@ -53,7 +53,6 @@
     "lede": "CV Builderは、入力するだけでプロ仕様のレイアウトに仕上げるレジュメ作成アプリ。100以上のテンプレート、項目ごとのガイド、カバーレター、ワンタップPDF出力で、外資系・海外への応募書類をスマホで用意できます。",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "使い方を見る",
     "chips_label": "主な機能",
     "chips": [
@@ -63,8 +62,6 @@
       "写真・QRコード",
       "データは端末内に保存"
     ],
-    "float_pdf": "Resume.pdf",
-    "float_pdf_sub": "ワンタップで出力",
     "intent_link": {
       "guide": "sumaho-resume-sakusei",
       "text": "詳しいガイド：スマホでレジュメを作る方法"
@@ -84,7 +81,6 @@
     "qr_label": "iPhoneで読み取り"
   },
   "screenshots": {
-    "eyebrow": "アプリ画面",
     "heading": "スマホのために作られたレジュメ作成アプリ",
     "lede": "テンプレート選びからPDF出力まで片手で完結。パソコンもレイアウト調整も不要です（アプリの表示言語は英語です）。",
     "aria": "アプリのスクリーンショット（横にスクロール）",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "使い方",
     "heading": "4ステップでレジュメをPDFに",
     "intro": "項目ごとのガイドに沿って入力するだけ。採用担当者が見るポイントを漏らしません。",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "ガイド",
     "title": "レジュメ作成ガイド",
     "lede": "よく検索される疑問をステップごとに解説し、CV Builderでの作り方も紹介します。",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "英文レジュメ・CV・職務経歴書の書き方ガイド | CV Builder",
       "description": "英文履歴書の書き方、スマホでのレジュメ作成、PDF保存、カバーレター、外資系転職、職務経歴書、自己PRまで。ステップごとに解説します。",
-      "eyebrow": "レジュメ作成ガイド",
       "h1": "英文レジュメ・CVの書き方ガイド",
       "lede": "英文履歴書から職務経歴書、外資系転職のコツまで、検索の多い疑問にステップごとに答えます。各ガイドの最後にCV Builderでの作り方を紹介します。",
       "cta": "読みながらレジュメを作りましょう。"
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "レジュメ作成に関するよくある質問",
     "learn_more_label": "詳しく見る",
     "learn_more_guide": "詳しく見る：{title}"
   },
   "cta": {
-    "eyebrow": "次のキャリアはここから",
     "heading": "今すぐレジュメを作って、今日応募しよう",
     "text": "CV Builderを無料でダウンロードし、テンプレートを選んで、数分で最初のPDFを出力できます。"
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

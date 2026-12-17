@@ -11,8 +11,8 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700;800&display=swap",
-    "font_family": "\"Be Vietnam Pro\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
+    "font_family": "",
     "css": ""
   },
   "store": {
@@ -53,7 +53,6 @@
     "lede": "CV Builder là ứng dụng tự động trình bày CV cho bạn: hơn 100 mẫu chuyên nghiệp, điền theo từng mục, thư xin việc cùng kiểu và xuất PDF bằng một chạm. Rất hợp để ứng tuyển công ty nước ngoài.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "Xem cách dùng",
     "chips_label": "Tính năng",
     "chips": [
@@ -63,8 +62,6 @@
       "Ảnh và mã QR",
       "Dữ liệu trên máy"
     ],
-    "float_pdf": "CV.pdf",
-    "float_pdf_sub": "Xong trong một chạm",
     "intent_link": {
       "guide": "tao-cv-tren-dien-thoai",
       "text": "Hướng dẫn đầy đủ: tạo CV trên điện thoại"
@@ -84,7 +81,6 @@
     "qr_label": "Quét bằng iPhone"
   },
   "screenshots": {
-    "eyebrow": "Bên trong ứng dụng",
     "heading": "Ứng dụng tạo CV thiết kế cho điện thoại",
     "lede": "Từ chọn mẫu đến file PDF, tất cả bằng một tay: không cần máy tính, không mất công căn chỉnh. Giao diện ứng dụng bằng tiếng Anh.",
     "aria": "Ảnh màn hình ứng dụng, vuốt ngang",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Cách dùng",
     "heading": "CV PDF trong 4 bước",
     "intro": "Trình soạn có hướng dẫn cho biết cần viết gì ở từng mục, để bạn không bỏ sót điều nhà tuyển dụng tìm kiếm.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Hướng dẫn",
     "title": "Hướng dẫn cho CV của bạn",
     "lede": "Trả lời từng bước những câu hỏi về CV được tìm nhiều nhất và cách làm trong CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Hướng dẫn viết CV: cách viết, mẫu CV và ví dụ | CV Builder",
       "description": "Hướng dẫn từng bước: tạo CV trên điện thoại, lưu PDF, viết CV tiếng Anh, thư xin việc, mục tiêu nghề nghiệp, CV sinh viên và CV vượt qua ATS.",
-      "eyebrow": "Hướng dẫn CV",
       "h1": "Hướng dẫn: cách viết một CV tốt",
       "lede": "Trả lời từng bước những câu hỏi người tìm việc hay tìm nhất, từ tạo CV trên điện thoại đến CV tiếng Anh cho công ty nước ngoài. Mỗi bài kết thúc bằng cách làm trong CV Builder.",
       "cta": "Vừa đọc vừa tạo CV."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "Hỏi đáp",
     "heading": "Câu hỏi thường gặp về tạo CV",
     "learn_more_label": "Tìm hiểu thêm",
     "learn_more_guide": "Tìm hiểu thêm: {title}"
   },
   "cta": {
-    "eyebrow": "Công việc tiếp theo bắt đầu từ đây",
     "heading": "Tạo CV ngay, ứng tuyển hôm nay",
     "text": "Tải CV Builder miễn phí, chọn một mẫu và xuất file PDF đầu tiên chỉ trong vài phút."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

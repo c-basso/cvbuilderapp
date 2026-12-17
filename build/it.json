@@ -11,7 +11,7 @@
     "app_name": "CV Builder"
   },
   "theme": {
-    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_href": "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap",
     "font_family": "",
     "css": ""
   },
@@ -53,7 +53,6 @@
     "lede": "CV Builder è l’app che impagina il curriculum al posto tuo: oltre 100 modelli professionali, sezioni guidate, lettera di presentazione abbinata ed esportazione in PDF con un tocco.",
     "rating_aria": "Voto 4,7 su 5 da 96 valutazioni su App Store",
     "rating_text": "4,7 · 96 valutazioni su App Store",
-    "rating_value": "4,7",
     "see_how": "Come funziona",
     "chips_label": "Funzioni",
     "chips": [
@@ -63,8 +62,6 @@
       "Foto e QR code",
       "Dati sul dispositivo"
     ],
-    "float_pdf": "Curriculum.pdf",
-    "float_pdf_sub": "Pronto in 1 tocco",
     "intent_link": {
       "guide": "curriculum-sul-telefono",
       "text": "Guida completa: come fare il curriculum sul telefono"
@@ -84,7 +81,6 @@
     "qr_label": "Inquadra con l’iPhone"
   },
   "screenshots": {
-    "eyebrow": "Dentro l’app",
     "heading": "Un creatore di curriculum pensato per il telefono",
     "lede": "Dalla galleria dei modelli al PDF finale, tutto con una mano: niente computer e niente lotta con l’impaginazione.",
     "aria": "Screenshot dell’app, scorri in orizzontale",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "Come funziona",
     "heading": "Il tuo curriculum in PDF in 4 passaggi",
     "intro": "L’editor guidato ti dice cosa scrivere in ogni sezione, così non dimentichi nulla di ciò che guardano i selezionatori.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "Guide",
     "title": "Guide per il tuo curriculum",
     "lede": "Risposte passo passo alle domande più cercate e come farlo con CV Builder.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "Guide al curriculum vitae: come farlo, esempi e modelli | CV Builder",
       "description": "Guide passo passo: curriculum sul telefono, salvarlo in PDF, curriculum europeo, profilo personale, competenze, lettera di presentazione e CV senza esperienza.",
-      "eyebrow": "Guide al curriculum",
       "h1": "Guide: come fare il curriculum vitae",
       "lede": "Risposte passo passo a ciò che chi cerca lavoro cerca di più: dal curriculum sul telefono al formato europeo. Ogni guida termina con come farlo in CV Builder.",
       "cta": "Crea il tuo curriculum mentre leggi."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "Domande frequenti sulla creazione del curriculum",
     "learn_more_label": "Scopri di più",
     "learn_more_guide": "Scopri di più: {title}"
   },
   "cta": {
-    "eyebrow": "Il tuo prossimo lavoro inizia qui",
     "heading": "Crea il curriculum ora, candidati oggi",
     "text": "Gli utenti italiani valutano CV Builder 4,7★. Scaricalo gratis, scegli un modello ed esporta il tuo primo PDF in pochi minuti."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "ko",
-        "url": "/ko/"
+        "url": "/ko/",
+        "name": "한국어"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },

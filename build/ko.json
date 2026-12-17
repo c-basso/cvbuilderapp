@@ -53,7 +53,6 @@
     "lede": "CV Builder는 입력만 하면 전문적인 레이아웃으로 완성해 주는 이력서 앱입니다. 100개 이상의 템플릿, 항목별 가이드, 커버레터, 원탭 PDF로 외국계·해외 지원 서류를 휴대폰에서 준비하세요.",
     "rating_aria": "",
     "rating_text": "",
-    "rating_value": "",
     "see_how": "사용 방법 보기",
     "chips_label": "주요 기능",
     "chips": [
@@ -63,8 +62,6 @@
       "사진·QR 코드",
       "데이터는 기기에 저장"
     ],
-    "float_pdf": "Resume.pdf",
-    "float_pdf_sub": "한 번에 내보내기",
     "intent_link": {
       "guide": "smartphone-resume",
       "text": "자세한 가이드: 휴대폰으로 이력서 만들기"
@@ -84,7 +81,6 @@
     "qr_label": "아이폰으로 스캔"
   },
   "screenshots": {
-    "eyebrow": "앱 화면",
     "heading": "휴대폰을 위해 만든 이력서 앱",
     "lede": "템플릿 선택부터 PDF 완성까지 한 손으로. PC도, 서식 씨름도 필요 없습니다(앱 표시 언어는 영어).",
     "aria": "앱 스크린샷, 가로로 스크롤",
@@ -133,7 +129,6 @@
     ]
   },
   "steps": {
-    "eyebrow": "사용 방법",
     "heading": "4단계로 이력서를 PDF로",
     "intro": "항목별 가이드를 따라 입력하면 채용 담당자가 보는 포인트를 놓치지 않습니다.",
     "total_time": "PT20M",
@@ -157,7 +152,6 @@
     ]
   },
   "guides": {
-    "eyebrow": "가이드",
     "title": "이력서 작성 가이드",
     "lede": "많이 검색되는 질문을 단계별로 정리하고 CV Builder로 만드는 방법을 소개합니다.",
     "labels": {
@@ -168,7 +162,6 @@
     "hub": {
       "title": "영문 이력서·CV 작성 가이드 | CV Builder",
       "description": "영문 이력서 작성법, 휴대폰으로 이력서 만들기, PDF 저장, 영문 커버레터, 외국계 기업 지원, 자기소개서와 커버레터의 차이까지 단계별로 정리한 가이드입니다.",
-      "eyebrow": "이력서 가이드",
       "h1": "영문 이력서·CV 작성 가이드",
       "lede": "영문 이력서부터 외국계 기업 지원 요령까지, 많이 찾는 질문에 단계별로 답합니다. 각 가이드 끝에서 CV Builder로 만드는 방법을 소개합니다.",
       "cta": "읽으면서 이력서를 만들어 보세요."
@@ -185,13 +178,11 @@
     ]
   },
   "faq_section": {
-    "eyebrow": "FAQ",
     "heading": "이력서 작성 자주 묻는 질문",
     "learn_more_label": "자세히 보기",
     "learn_more_guide": "자세히 보기: {title}"
   },
   "cta": {
-    "eyebrow": "다음 커리어는 여기서",
     "heading": "지금 이력서를 만들고 오늘 지원하세요",
     "text": "CV Builder를 무료로 받아 템플릿을 고르고 몇 분 만에 첫 PDF를 만드세요."
   },
@@ -209,67 +200,83 @@
     "languages": [
       {
         "hreflang": "en",
-        "url": "/"
+        "url": "/",
+        "name": "English"
       },
       {
         "hreflang": "ru",
-        "url": "/ru/"
+        "url": "/ru/",
+        "name": "Русский"
       },
       {
         "hreflang": "es",
-        "url": "/es/"
+        "url": "/es/",
+        "name": "Español"
       },
       {
         "hreflang": "fr",
-        "url": "/fr/"
+        "url": "/fr/",
+        "name": "Français"
       },
       {
         "hreflang": "de",
-        "url": "/de/"
+        "url": "/de/",
+        "name": "Deutsch"
       },
       {
         "hreflang": "it",
-        "url": "/it/"
+        "url": "/it/",
+        "name": "Italiano"
       },
       {
         "hreflang": "pt",
-        "url": "/pt/"
+        "url": "/pt/",
+        "name": "Português"
       },
       {
         "hreflang": "ja",
-        "url": "/jp/"
+        "url": "/jp/",
+        "name": "日本語"
       },
       {
         "hreflang": "nl",
-        "url": "/nl/"
+        "url": "/nl/",
+        "name": "Nederlands"
       },
       {
         "hreflang": "pl",
-        "url": "/pl/"
+        "url": "/pl/",
+        "name": "Polski"
       },
       {
         "hreflang": "ro",
-        "url": "/ro/"
+        "url": "/ro/",
+        "name": "Română"
       },
       {
         "hreflang": "th",
-        "url": "/th/"
+        "url": "/th/",
+        "name": "ไทย"
       },
       {
         "hreflang": "tr",
-        "url": "/tr/"
+        "url": "/tr/",
+        "name": "Türkçe"
       },
       {
         "hreflang": "uk",
-        "url": "/uk/"
+        "url": "/uk/",
+        "name": "Українська"
       },
       {
         "hreflang": "vi",
-        "url": "/vi/"
+        "url": "/vi/",
+        "name": "Tiếng Việt"
       },
       {
         "hreflang": "zh-CN",
-        "url": "/cn/"
+        "url": "/cn/",
+        "name": "简体中文"
       }
     ]
   },
