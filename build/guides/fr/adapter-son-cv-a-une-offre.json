@@ -1,0 +1,84 @@
+{
+  "priority": 6,
+  "en": "tailor-resume-to-job-description",
+  "keyword": "adapter son CV à une offre",
+  "eyebrow": "Stratégie",
+  "nav_label": "Adapter son CV",
+  "cluster": "main",
+  "title": "Adapter son CV à une offre d’emploi en 10 minutes",
+  "h1": "Comment adapter son CV à chaque offre",
+  "description": "Méthode en 5 étapes pour adapter son CV à une offre d’emploi : mots-clés, ordre des réalisations, phrase d’accroche et plusieurs versions du CV.",
+  "card_summary": "Une routine de 10 minutes pour que chaque CV colle à l’offre.",
+  "lede": "Envoyer le même CV partout est la première cause de silence. Adapter n’est pas tout réécrire : 10 minutes suffisent à partir d’une bonne version de base.",
+  "tldr": [
+    "Un CV de base et une version par type de poste.",
+    "Reprenez l’intitulé du poste, les compétences et les outils de l’offre.",
+    "Réordonnez les réalisations : les plus pertinentes en haut.",
+    "Réécrivez l’accroche pour ce poste."
+  ],
+  "sections": [
+    {
+      "id": "methode",
+      "heading": "La routine en 5 étapes",
+      "html": "<ol><li><b>Analysez l’offre :</b> intitulé, 5 exigences principales, outils.</li><li><b>Mettez à jour titre et accroche</b> avec cet intitulé et votre résultat le plus pertinent.</li><li><b>Réordonnez les réalisations</b> ; supprimez ce qui n’apporte rien.</li><li><b>Ajustez les compétences</b> avec les termes exacts de l’offre.</li><li><b>Vérifiez la longueur</b> et exportez un nouveau PDF bien nommé.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "exemple",
+      "heading": "Avant / après",
+      "html": "<div class=\"example\"><b>L’offre demande :</b> « gestion de projet, Jira, méthodes agiles, parties prenantes ».<br><b>Avant :</b> Travail avec différents services sur des projets.<br><b>Après :</b> Piloté des projets agiles sous Jira pour 3 équipes transverses, en coordonnant 12 parties prenantes produit et commerce.</div>"
+    },
+    {
+      "id": "versions",
+      "heading": "Combien de versions garder ?",
+      "html": "<p>Une par <em>type de poste</em>, pas par candidature : « Chef de projet – Numérique », « Chef de projet – BTP », « Opérations ». Puis de petites retouches par offre.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Plusieurs CV dans CV Builder",
+    "intro": "CV Builder conserve plusieurs CV : une version par type d’offre, toujours sur votre téléphone.",
+    "outro": "Accompagnez chaque version d’une <a href=\"/fr/guides/lettre-de-motivation/\">lettre de motivation</a> personnalisée.",
+    "items": [
+      {
+        "name": "Créez votre CV de base",
+        "text": "Remplissez toutes les rubriques une fois."
+      },
+      {
+        "name": "Créez une version par type de poste",
+        "text": "Gardez plusieurs CV dans l’app."
+      },
+      {
+        "name": "Ajustez « À propos », compétences et ordre des réalisations",
+        "text": "Avec les mots de l’offre."
+      },
+      {
+        "name": "Exportez un nouveau PDF",
+        "text": "Postulez en quelques minutes."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/fr/screenshot-5.webp",
+    "alt": "Éditeur de CV simple : introduction, à propos, photo, coordonnées, signature, formation et expérience avec pourcentage rempli"
+  },
+  "faq": [
+    {
+      "question": "Faut-il adapter son CV à chaque offre ?",
+      "answer": "Au moins légèrement. Reprendre l’intitulé, les compétences et l’accroche de l’offre améliore à la fois le passage des ATS et l’intérêt du recruteur."
+    },
+    {
+      "question": "Comment garder plusieurs versions de son CV ?",
+      "answer": "Une par type de poste. CV Builder permet de conserver plusieurs CV et d’exporter chacun en PDF."
+    },
+    {
+      "question": "Combien de temps pour adapter un CV ?",
+      "answer": "Environ 10 minutes à partir d’une bonne version de base."
+    }
+  ],
+  "related": [
+    "cv-ats",
+    "accroche-cv",
+    "lettre-de-motivation"
+  ]
+}

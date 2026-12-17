@@ -1,0 +1,83 @@
+{
+  "priority": 13,
+  "en": "cv-with-photo",
+  "keyword": "CV avec photo",
+  "eyebrow": "International",
+  "nav_label": "CV avec photo",
+  "cluster": "more",
+  "title": "Photo sur le CV : faut-il en mettre une ? Règles et conseils",
+  "h1": "Faut-il mettre une photo sur son CV ?",
+  "description": "Photo sur le CV : oui ou non ? Usages en France, Belgique, Suisse, Canada, Royaume-Uni et États-Unis, conseils pour la photo et comment l’ajouter sur iPhone.",
+  "card_summary": "Usages par pays, conseils pour la photo et comment l’ajouter proprement.",
+  "lede": "En France, la photo sur le CV est facultative mais encore fréquente ; au Canada ou aux États-Unis, elle est déconseillée. Voici quand la mettre et comment bien la choisir.",
+  "tldr": [
+    "France, Belgique, Suisse : facultative, courante dans beaucoup de secteurs.",
+    "Canada, États-Unis, Royaume-Uni : pas de photo.",
+    "Photo récente, cadrage épaules, lumière naturelle, fond neutre.",
+    "Si l’offre donne une consigne, suivez-la."
+  ],
+  "sections": [
+    {
+      "id": "pays",
+      "heading": "La photo selon le pays",
+      "html": "<table><thead><tr><th>Pays</th><th>Photo ?</th></tr></thead><tbody>\n<tr><td>France</td><td>Facultative, fréquente (commerce, accueil, hôtellerie)</td></tr>\n<tr><td>Belgique, Suisse, Luxembourg</td><td>Courante</td></tr>\n<tr><td>Allemagne, Autriche</td><td>Souvent attendue</td></tr>\n<tr><td>Canada (Québec compris)</td><td>Déconseillée</td></tr>\n<tr><td>États-Unis, Royaume-Uni</td><td>À éviter</td></tr>\n</tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "conseils",
+      "heading": "La bonne photo",
+      "html": "<ul><li>Cadrage épaules, regard caméra, sourire naturel.</li><li>Fond uni et clair ; lumière d’une fenêtre.</li><li>Tenue d’entretien.</li><li>Pas de selfie, filtre, lunettes de soleil ni photo de groupe recadrée.</li><li>Format portrait, bonne résolution.</li></ul>"
+    },
+    {
+      "id": "signature",
+      "heading": "Et la signature ?",
+      "html": "<p>Facultative sur le CV, plus courante sur la lettre de motivation, et d’usage pour le Lebenslauf allemand.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Photo et signature dans CV Builder",
+    "intro": "CV Builder propose des rubriques « Photo » et « Signature », et des modèles qui placent la photo dans l’en-tête.",
+    "items": [
+      {
+        "name": "Ouvrez « Photo »",
+        "text": "Choisissez un cliché de la photothèque ou prenez-en un."
+      },
+      {
+        "name": "Choisissez un modèle avec photo",
+        "text": "Vérifiez le cadrage dans l’aperçu."
+      },
+      {
+        "name": "Ajoutez votre signature si besoin",
+        "text": "Utile pour la lettre et certains pays."
+      },
+      {
+        "name": "Créez une version sans photo",
+        "text": "Pour le Canada, les États-Unis et le Royaume-Uni."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/fr/screenshot-2.webp",
+    "alt": "CV terminé avec photo, expérience, compétences et code QR créé avec l’application CV Builder"
+  },
+  "faq": [
+    {
+      "question": "La photo est-elle obligatoire sur un CV en France ?",
+      "answer": "Non, elle est facultative. Elle reste fréquente dans les métiers en contact avec le public."
+    },
+    {
+      "question": "Quelle photo mettre sur son CV ?",
+      "answer": "Une photo récente et professionnelle, cadrée aux épaules, sur fond neutre et bien éclairée."
+    },
+    {
+      "question": "Peut-on ajouter une photo à son CV sur iPhone ?",
+      "answer": "Oui, avec la rubrique « Photo » de CV Builder et ses modèles prévus pour."
+    }
+  ],
+  "related": [
+    "creer-un-cv-gratuit",
+    "modele-de-cv",
+    "cv-en-anglais"
+  ]
+}

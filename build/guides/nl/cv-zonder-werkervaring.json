@@ -1,0 +1,75 @@
+{
+  "priority": 10,
+  "en": "resume-with-no-experience",
+  "keyword": "cv zonder werkervaring",
+  "eyebrow": "Starters",
+  "nav_label": "CV zonder ervaring",
+  "cluster": "more",
+  "title": "CV zonder werkervaring: zo maak je toch een sterk cv",
+  "h1": "Een cv maken zonder werkervaring",
+  "description": "Geen werkervaring? Zo vul je je cv met opleiding, stages, bijbanen, projecten en vrijwilligerswerk, met voorbeeldzinnen voor scholieren, studenten en starters.",
+  "card_summary": "Opleiding, stages en bijbanen omzetten in resultaten.",
+  "lede": "Iedereen begint ergens. Ook zonder vaste baan heb je genoeg om te laten zien, als je het goed opschrijft.",
+  "tldr": [
+    "Opleiding bovenaan.",
+    "Stages, bijbanen, projecten en vrijwilligerswerk tellen mee.",
+    "Beschrijf wat je deed en wat het opleverde.",
+    "Eén pagina."
+  ],
+  "sections": [
+    {
+      "id": "indeling",
+      "heading": "Indeling voor starters",
+      "html": "<ol><li>Personalia</li><li>Persoonlijk profiel</li><li>Opleiding (met relevante vakken of scriptie)</li><li>Stages en projecten</li><li>Bijbanen en vrijwilligerswerk</li><li>Vaardigheden en talen</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "voorbeelden",
+      "heading": "Voorbeeldzinnen",
+      "html": "<ul><li><i>Bijbaan supermarkt: werkte zelfstandig op drukke zaterdagen en leerde nieuwe collega’s in.</i></li><li><i>Groepsproject: leidde een team van 4 en presenteerde voor 60 medestudenten.</i></li><li><i>Vrijwilliger voetbalclub: organiseerde toernooi met 120 deelnemers.</i></li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Je starterscv maken in CV Builder",
+    "intro": "Voeg alleen de secties toe die je nodig hebt en gebruik eigen secties voor projecten of vrijwilligerswerk.",
+    "outro": "PDF-export hoort bij premium (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Rustig sjabloon",
+        "text": "Eén pagina."
+      },
+      {
+        "name": "Opleiding en projecten",
+        "text": "Met resultaten."
+      },
+      {
+        "name": "Eigen secties",
+        "text": "Vrijwilligerswerk, nevenactiviteiten."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "Klaar."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4.webp",
+    "alt": "Extra cv-secties: vaardigheden, links en QR-codes, talen, certificaten, referenties en eigen secties"
+  },
+  "faq": [
+    {
+      "question": "Zet ik mijn bijbaan op mijn cv?",
+      "answer": "Ja. Het laat zien dat je verantwoordelijkheid neemt."
+    },
+    {
+      "question": "Vermeld ik mijn cijfers?",
+      "answer": "Alleen als ze goed zijn of als erom gevraagd wordt."
+    }
+  ],
+  "related": [
+    "persoonlijk-profiel-cv",
+    "cv-maken",
+    "cv-voorbeeld-sjablonen"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "priority": 1,
+  "en": "how-to-write-a-cv",
+  "keyword": "jak napisać cv",
+  "eyebrow": "Podstawy",
+  "nav_label": "Jak napisać CV",
+  "cluster": "main",
+  "title": "Jak napisać CV: układ, przykłady i najczęstsze błędy",
+  "h1": "Jak napisać dobre CV w 7 krokach",
+  "description": "Jak napisać CV, które przyciąga rekruterów: układ sekcji, co w nich wpisać, długość CV i błędy, których unikać. Plus jak zrobić je w 15 minut na iPhonie.",
+  "card_summary": "Układ sekcji, co wpisać i czego unikać.",
+  "lede": "Rekruter poświęca na pierwsze przejrzenie CV kilka sekund. Dobry układ i konkretne wyniki sprawiają, że te sekundy działają na Twoją korzyść.",
+  "tldr": [
+    "Układ: dane kontaktowe → podsumowanie → doświadczenie → wykształcenie → umiejętności → języki → klauzula RODO.",
+    "Doświadczenie od najnowszego, z wynikami w liczbach.",
+    "1–2 strony.",
+    "Zawsze wysyłaj PDF."
+  ],
+  "sections": [
+    {
+      "id": "uklad",
+      "heading": "Standardowy układ CV",
+      "html": "<ol><li><b>Dane kontaktowe</b>: imię i nazwisko, telefon, e-mail, miasto, LinkedIn.</li><li><b>Podsumowanie zawodowe</b>: 2–4 zdania.</li><li><b>Doświadczenie</b>: od najnowszego.</li><li><b>Wykształcenie</b>.</li><li><b>Umiejętności i języki</b>.</li><li><b>Klauzula RODO</b> na końcu, jeśli pracodawca jej wymaga.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "wyniki",
+      "heading": "Opisuj wyniki, nie obowiązki",
+      "html": "<p>Zamiast: <i>odpowiedzialny za social media</i>. Lepiej: <i>zwiększyłem liczbę obserwujących na Instagramie o 120% w 12 miesięcy</i>. Zaczynaj od czasownika i podawaj liczby.</p>",
+      "app_after": true
+    },
+    {
+      "id": "bledy",
+      "heading": "Najczęstsze błędy",
+      "html": "<ul><li>Literówki i błędy językowe.</li><li>Nieprofesjonalny adres e-mail.</li><li>Brak klauzuli RODO, gdy jest wymagana.</li><li>To samo CV do każdej oferty.</li></ul>"
+    }
+  ],
+  "steps": {
+    "heading": "Tworzenie CV w CV Builder",
+    "intro": "Aplikacja prowadzi Cię przez wszystkie sekcje i automatycznie nadaje dokumentowi profesjonalny wygląd. Interfejs jest po angielsku, treść wpisujesz w dowolnym języku.",
+    "outro": "Pełne funkcje, w tym eksport do PDF, są w planie premium (z darmowym okresem próbnym).",
+    "items": [
+      {
+        "name": "Wypełnij sekcje",
+        "text": "Z procentem wypełnienia."
+      },
+      {
+        "name": "Wybierz szablon",
+        "text": "Ponad 100 projektów."
+      },
+      {
+        "name": "Sprawdź podgląd PDF",
+        "text": "Marginesy, strony i nagłówki."
+      },
+      {
+        "name": "Pobierz PDF",
+        "text": "Gotowe do wysłania."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Prosty edytor CV z sekcjami Intro, Summary, Photo, Contacts, Education i Work Experience"
+  },
+  "faq": [
+    {
+      "question": "Ile stron powinno mieć CV?",
+      "answer": "Jedna strona na start kariery, maksymalnie dwie przy dużym doświadczeniu."
+    },
+    {
+      "question": "Czy podawać datę urodzenia?",
+      "answer": "Nie jest potrzebna. Wystarczą imię, nazwisko, telefon, e-mail i miasto."
+    },
+    {
+      "question": "Czy CV musi być po polsku?",
+      "answer": "Pisz w języku ogłoszenia. Do firm międzynarodowych często po angielsku."
+    }
+  ],
+  "related": [
+    "cv-na-telefonie",
+    "podsumowanie-zawodowe-cv",
+    "wzory-cv"
+  ]
+}

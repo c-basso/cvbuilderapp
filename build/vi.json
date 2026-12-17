@@ -1,195 +1,365 @@
 {
   "meta": {
-    "lang": "vi",
-    "title": "Trình tạo CV - tạo CV chuyên nghiệp online | 100+ mẫu CV",
-    "description": "Tạo CV chuyên nghiệp online với Trình tạo CV. Chọn từ hơn 100 mẫu CV, nhận gợi ý nội dung và xuất PDF trên iPhone và iPad.",
-    "keywords": "trình tạo cv, tạo cv online, mẫu cv, resume builder, cv chuyên nghiệp, cv pdf, hồ sơ xin việc, cv đẹp",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/vi/",
-    "og_title": "Trình tạo CV | 100+ mẫu CV chuyên nghiệp",
-    "og_description": "Tạo CV chuyên nghiệp online với Trình tạo CV. Sử dụng hơn 100 mẫu CV, gợi ý viết nội dung và xuất PDF nhanh chóng trên iPhone hoặc iPad để sẵn sàng ứng tuyển.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "App tạo CV tiếng Anh trên iPhone | 100+ mẫu CV, xuất PDF",
+    "description": "Tạo CV tiếng Anh trên iPhone trong 15 phút: hơn 100 mẫu chuyên nghiệp, điền theo từng mục, ảnh và mã QR, thư xin việc và xuất PDF bằng một chạm.",
+    "og_title": "CV Builder — ứng dụng tạo CV tiếng Anh trên iPhone",
+    "twitter_title": "CV Builder — ứng dụng tạo CV tiếng Anh trên iPhone",
     "og_locale": "vi_VN",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/vi/",
-    "twitter_title": "Trình tạo CV | 100+ mẫu CV chuyên nghiệp",
-    "twitter_description": "Tạo CV chuyên nghiệp online với Trình tạo CV. Chọn từ hơn 100 mẫu CV, nhận gợi ý nội dung và xuất PDF trên iPhone và iPad.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/vi/",
-    "geo_region": "VN",
-    "geo_placename": "Vietnam"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700;800&display=swap",
+    "font_family": "\"Be Vietnam Pro\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/vn/app/id1630645768?l=vi",
+    "badge": "/assets/images/download-vi.svg",
+    "name": "CV Maker - Tạo Hồ Sơ Xin Việc",
+    "subtitle": "Thư Xin Việc & Xuất PDF"
+  },
+  "ui": {
+    "skip": "Chuyển đến nội dung",
+    "nav_main": "Menu chính",
+    "nav": {
+      "screenshots": "Ảnh màn hình",
+      "how": "Cách dùng",
+      "guides": "Hướng dẫn",
+      "faq": "Hỏi đáp"
+    },
+    "get_app": "Tải về",
+    "badge_alt": "Tải xuống trên App Store",
+    "badge_label": "Tải CV Builder trên App Store",
+    "sticky_sub": "Miễn phí trên App Store",
+    "sticky_btn": "Tải về",
+    "inline_cta_1": "Không cần loay hoay định dạng: tạo CV với CV Builder.",
+    "inline_cta_2": "Sẵn sàng? Tạo CV tiếng Anh trên iPhone ngay.",
+    "inline_cta_sub": "100+ mẫu · iPhone và iPad · Tải miễn phí",
+    "aside_sub": "100+ mẫu · Thư xin việc · PDF",
+    "updated": "Cập nhật",
+    "by_team": "Đội ngũ CV Builder",
+    "quick_answer": "Tóm tắt nhanh",
+    "on_this_page": "Trong trang này",
+    "faq_heading": "Câu hỏi thường gặp",
+    "related_heading": "Đọc thêm",
+    "read_guide": "Đọc hướng dẫn"
   },
   "hero": {
-    "logo_alt": "Logo ứng dụng Trình tạo CV",
-    "logo_text": "Trình tạo CV",
-    "title": "Tạo CV chuyên nghiệp chỉ trong vài phút",
-    "subtitle": "Ứng dụng tạo CV cho iPhone và iPad",
-    "subheadline": "Trình tạo CV giúp bạn chuẩn bị CV chuyên nghiệp cho xin việc, thực tập hoặc chuyển nghề nhanh hơn. Ứng dụng cung cấp hơn 100 mẫu CV, gợi ý nội dung và xuất PDF để bạn dễ dàng nộp hồ sơ.",
-    "cta_url": "https://apps.apple.com/vn/app/id1630645768",
-    "download_text": "Tải Trình tạo CV",
-    "download_alt": "Tải Trình tạo CV trên App Store",
-    "qr_alt": "Quét mã QR để tải Trình tạo CV",
-    "qr_cta_text": "Quét bằng điện thoại để tải xuống",
-    "learn_more_text": "Tìm hiểu thêm về Trình tạo CV",
-    "phone_text": "Chạm để tạo CV chuyên nghiệp"
+    "eyebrow": "Ứng dụng CV cho iPhone và iPad",
+    "h1": "Tạo CV tiếng Anh <em>trên iPhone</em> trong 15 phút",
+    "lede": "CV Builder là ứng dụng tự động trình bày CV cho bạn: hơn 100 mẫu chuyên nghiệp, điền theo từng mục, thư xin việc cùng kiểu và xuất PDF bằng một chạm. Rất hợp để ứng tuyển công ty nước ngoài.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "Xem cách dùng",
+    "chips_label": "Tính năng",
+    "chips": [
+      "100+ mẫu",
+      "Xuất PDF",
+      "Thư xin việc",
+      "Ảnh và mã QR",
+      "Dữ liệu trên máy"
+    ],
+    "float_pdf": "CV.pdf",
+    "float_pdf_sub": "Xong trong một chạm",
+    "intent_link": {
+      "guide": "tao-cv-tren-dien-thoai",
+      "text": "Hướng dẫn đầy đủ: tạo CV trên điện thoại"
+    }
   },
-  "features": {
-    "title": "Các tính năng cần thiết để tạo CV ấn tượng",
-    "subtitle": "Từ chọn mẫu đến xuất PDF, mọi công cụ quan trọng để làm CV đều có trong một ứng dụng.",
+  "download": {
+    "heading": "Tải CV Builder miễn phí trên App Store",
+    "listed": "Trên App Store: “CV Maker - Tạo Hồ Sơ Xin Việc” · Thư Xin Việc & Xuất PDF",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Miễn phí</strong> · có mua trong ứng dụng",
+      "Giao diện: <strong>tiếng Anh</strong>"
+    ],
+    "icon_alt": "Biểu tượng ứng dụng CV Builder",
+    "qr_alt": "Mã QR tải CV Builder từ App Store",
+    "qr_label": "Quét bằng iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "Bên trong ứng dụng",
+    "heading": "Ứng dụng tạo CV thiết kế cho điện thoại",
+    "lede": "Từ chọn mẫu đến file PDF, tất cả bằng một tay: không cần máy tính, không mất công căn chỉnh. Giao diện ứng dụng bằng tiếng Anh.",
+    "aria": "Ảnh màn hình ứng dụng, vuốt ngang",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "Tạo CV nhanh theo từng bước",
-        "description": "Điền kinh nghiệm, học vấn và kỹ năng theo luồng rõ ràng, giúp bạn hoàn thành CV mà không cần xử lý bố cục phức tạp.",
-        "icon": "⚡"
-      },
-      {
+        "n": 1,
         "title": "Hơn 100 mẫu CV",
-        "description": "Chọn mẫu hiện đại, tối giản hoặc chuyên nghiệp và tùy chỉnh màu sắc, phông chữ theo ngành nghề của bạn.",
-        "icon": "🎨"
+        "text": "Thiết kế chuyên nghiệp cho mọi ngành và cấp bậc. Xem trước PDF trước khi chọn (giao diện ứng dụng bằng tiếng Anh).",
+        "alt": "Ứng dụng tạo CV trên iPhone: thư viện hơn 100 mẫu CV với nút Preview PDF",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "Gợi ý nội dung thực tế",
-        "description": "Nhận gợi ý để viết phần giới thiệu, kinh nghiệm và thành tích rõ ràng hơn, giúp CV thuyết phục nhà tuyển dụng.",
-        "icon": "💡"
+        "n": 2,
+        "title": "CV sẵn sàng để gửi",
+        "text": "Ảnh, thông tin liên hệ, liên kết và mã QR được sắp xếp sẵn. Một chạm là có PDF.",
+        "alt": "CV tiếng Anh hoàn chỉnh có ảnh, kinh nghiệm, kỹ năng và mã QR trong ứng dụng CV Builder",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "Thêm ảnh, chữ ký và QR code",
-        "description": "Bạn có thể thêm ảnh hồ sơ, chữ ký số hoặc QR code tới LinkedIn hay portfolio để hồ sơ nổi bật hơn.",
-        "icon": "📱"
+        "n": 3,
+        "title": "Thư xin việc cùng phong cách",
+        "text": "Viết thư xin việc trong cùng ứng dụng và xuất PDF cùng kiểu dáng với CV.",
+        "alt": "Trình soạn thư xin việc (Cover Letter) trong ứng dụng CV Builder với nút Download PDF trên iPhone",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "Xuất PDF chất lượng cao",
-        "description": "Lưu CV dưới dạng PDF để gửi email, nộp lên website tuyển dụng hoặc in ấn mà vẫn giữ bố cục đẹp.",
-        "icon": "📄"
+        "n": 4,
+        "title": "Đầy đủ các mục cần thiết",
+        "text": "Kỹ năng, ngoại ngữ, chứng chỉ, người tham chiếu, liên kết và mã QR, mục tùy chỉnh.",
+        "alt": "Các mục bổ sung của CV: Skills, Links and QR codes, Languages, Certifications, References, Custom Sections",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "Hỗ trợ thư xin việc",
-        "description": "Tạo thư xin việc cùng phong cách với CV để bộ hồ sơ ứng tuyển của bạn đồng nhất và chuyên nghiệp hơn.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Trình chỉnh sửa dễ dùng",
+        "text": "Mỗi mục hiển thị phần trăm đã điền, và bạn lưu được nhiều CV cho các vị trí khác nhau.",
+        "alt": "Trình chỉnh sửa CV với các mục Intro, Summary, Photo, Contacts, Education, Work Experience",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Câu hỏi thường gặp về Trình tạo CV",
-    "subtitle": "Giải đáp về tạo CV, mẫu CV, PDF và cách sử dụng ứng dụng trên iPhone và iPad.",
+  "steps": {
+    "eyebrow": "Cách dùng",
+    "heading": "CV PDF trong 4 bước",
+    "intro": "Trình soạn có hướng dẫn cho biết cần viết gì ở từng mục, để bạn không bỏ sót điều nhà tuyển dụng tìm kiếm.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Vì sao nên dùng ứng dụng này để tạo CV?",
-        "answer": "Ứng dụng kết hợp nhiều mẫu CV, gợi ý nội dung và xuất PDF trong một quy trình đơn giản. Nhờ vậy bạn có thể tạo CV chuyên nghiệp nhanh hơn."
+        "name": "Nhập thông tin",
+        "text": "Các mục có hướng dẫn — Intro, Summary, Photo, Contacts, Education, Work Experience — kèm phần trăm đã điền."
       },
       {
-        "question": "Tôi không có kinh nghiệm thiết kế thì có dùng được không?",
-        "answer": "Có. Bạn chỉ cần chọn mẫu và điền thông tin, ứng dụng sẽ hỗ trợ phần bố cục và trình bày."
+        "name": "Thêm điểm nổi bật",
+        "text": "Kỹ năng, ngoại ngữ, chứng chỉ, người tham chiếu, liên kết và mã QR, chữ ký hoặc mục riêng."
       },
       {
-        "question": "Tôi có thể lưu CV ở định dạng nào?",
-        "answer": "Bạn có thể xuất CV dưới dạng PDF. Đây là định dạng phù hợp để ứng tuyển online, gửi email và in ra."
+        "name": "Chọn trong 100+ mẫu",
+        "text": "Đổi thiết kế bất cứ lúc nào và kiểm tra kết quả thật bằng Preview PDF."
       },
       {
-        "question": "Các mẫu có phù hợp với nhiều ngành nghề không?",
-        "answer": "Có. Các mẫu phù hợp với kinh doanh, công nghệ, marketing, sáng tạo và nhiều cấp độ kinh nghiệm khác nhau."
-      },
-      {
-        "question": "Ứng dụng có dùng được trên iPhone và iPad không?",
-        "answer": "Có. Trình tạo CV được tối ưu cho cả iPhone và iPad để bạn có thể chỉnh sửa CV mọi lúc."
-      },
-      {
-        "question": "Ứng dụng khác gì so với các công cụ tạo CV khác?",
-        "answer": "Ngoài mẫu CV, bạn còn có gợi ý viết nội dung, xuất PDF và hỗ trợ thư xin việc, nên phù hợp hơn cho quá trình ứng tuyển thực tế."
+        "name": "Tải PDF và ứng tuyển",
+        "text": "Một chạm là có PDF để gửi hoặc in. Kèm thư xin việc cùng phong cách."
       }
     ]
   },
-  "app_info": {
-    "name": "Trình tạo CV",
-    "alternate_name": "Công cụ tạo hồ sơ xin việc",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "VND"
+  "guides": {
+    "eyebrow": "Hướng dẫn",
+    "title": "Hướng dẫn cho CV của bạn",
+    "lede": "Trả lời từng bước những câu hỏi về CV được tìm nhiều nhất và cách làm trong CV Builder.",
+    "labels": {
+      "home": "Trang chủ",
+      "guides": "Hướng dẫn",
+      "reading_time": "{n} phút đọc"
+    },
+    "hub": {
+      "title": "Hướng dẫn viết CV: cách viết, mẫu CV và ví dụ | CV Builder",
+      "description": "Hướng dẫn từng bước: tạo CV trên điện thoại, lưu PDF, viết CV tiếng Anh, thư xin việc, mục tiêu nghề nghiệp, CV sinh viên và CV vượt qua ATS.",
+      "eyebrow": "Hướng dẫn CV",
+      "h1": "Hướng dẫn: cách viết một CV tốt",
+      "lede": "Trả lời từng bước những câu hỏi người tìm việc hay tìm nhất, từ tạo CV trên điện thoại đến CV tiếng Anh cho công ty nước ngoài. Mỗi bài kết thúc bằng cách làm trong CV Builder.",
+      "cta": "Vừa đọc vừa tạo CV."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Hướng dẫn"
+      },
+      {
+        "id": "more",
+        "title": "Thêm hướng dẫn"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "Hỏi đáp",
+    "heading": "Câu hỏi thường gặp về tạo CV",
+    "learn_more_label": "Tìm hiểu thêm",
+    "learn_more_aria": "Tìm hiểu thêm:"
+  },
+  "cta": {
+    "eyebrow": "Công việc tiếp theo bắt đầu từ đây",
+    "heading": "Tạo CV ngay, ứng tuyển hôm nay",
+    "text": "Tải CV Builder miễn phí, chọn một mẫu và xuất file PDF đầu tiên chỉ trong vài phút."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/vn/app/id1630645768",
-    "cta_text": "Tải Trình tạo CV",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Chính sách quyền riêng tư",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Điều khoản sử dụng",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Hỗ trợ",
-    "copyright": "© 2025 c-basso. All rights reserved. | Trình tạo CV | Tạo CV chuyên nghiệp online"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/vn/app/id1630645768",
-    "text": "📱 Tải Trình tạo CV"
-  },
-  "geo": {
-    "facts": {
-      "title": "Thông tin nhanh",
-      "badge": "Cập nhật lần cuối: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "mẫu"
-        },
-        {
-          "value": "PDF",
-          "label": "xuất PDF"
-        },
-        {
-          "value": "iPhone và iPad",
-          "label": "thiết bị di động"
-        },
-        {
-          "value": "17",
-          "label": "ngôn ngữ"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "CV Builder so với các lựa chọn khác",
-      "subtitle": "So sánh trung lập về điểm mạnh của ứng dụng chuyên dụng và những trường hợp các lựa chọn đơn giản hơn vẫn có thể phù hợp.",
-      "columns": {
-        "category": "Danh mục",
-        "primary": "CV Builder",
-        "secondary": "Trình soạn thảo tài liệu",
-        "tertiary": "Tệp mẫu"
+    "about": "Ứng dụng tạo CV trên iPhone và iPad: hơn 100 mẫu, thư xin việc và xuất PDF bằng một chạm. Tên trên App Store: “CV Maker - Tạo Hồ Sơ Xin Việc”.",
+    "app_heading": "Ứng dụng",
+    "download": "Tải xuống trên App Store",
+    "all_guides": "Tất cả hướng dẫn",
+    "support": "Hỗ trợ",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "languages_heading": "Ngôn ngữ",
+    "copyright": "© {year} c-basso. CV Builder — ứng dụng tạo CV cho iPhone và iPad.",
+    "apple_mark": "App Store là nhãn hiệu dịch vụ của Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Mẫu có sẵn",
-          "primary": "100+",
-          "secondary": "Thủ công",
-          "tertiary": "Khác nhau"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Trang chủ",
+    "faq": [
+      {
+        "question": "Tạo CV trên điện thoại như thế nào?",
+        "answer": "Tải CV Builder, điền các mục (Contacts, Summary, Work Experience, Education, Skills), chọn mẫu rồi chạm Download PDF. Mất khoảng 15–30 phút.",
+        "guide": "tao-cv-tren-dien-thoai"
+      },
+      {
+        "question": "Ứng dụng có tiếng Việt không?",
+        "answer": "Không. Giao diện bằng tiếng Anh và ứng dụng phù hợp nhất cho CV tiếng Anh. Nếu viết nội dung tiếng Việt, hãy kiểm tra dấu trong bản xem trước PDF trước khi gửi.",
+        "guide": "app-tao-cv"
+      },
+      {
+        "question": "Có miễn phí không?",
+        "answer": "Tải và dùng thử miễn phí, có thời gian dùng thử. Toàn bộ mẫu và xuất PDF cần gói đăng ký hoặc mua trọn đời; giá hiển thị trong ứng dụng trước khi thanh toán.",
+        "guide": "app-tao-cv"
+      },
+      {
+        "question": "Viết CV tiếng Anh thế nào?",
+        "answer": "Dùng tiêu đề chuẩn tiếng Anh, bắt đầu thành tích bằng động từ, kèm số liệu, dài 1–2 trang.",
+        "guide": "cv-tieng-anh"
+      },
+      {
+        "question": "Mục tiêu nghề nghiệp viết gì?",
+        "answer": "2–3 câu: bạn là ai, kinh nghiệm, thành tích nổi bật và vị trí mong muốn. Trong ứng dụng là mục Summary.",
+        "guide": "muc-tieu-nghe-nghiep"
+      },
+      {
+        "question": "Lưu CV thành PDF trên iPhone thế nào?",
+        "answer": "Trong CV Builder, mở Preview PDF rồi chạm Download PDF để lưu vào Tệp hoặc gửi email.",
+        "guide": "cv-pdf-iphone"
+      },
+      {
+        "question": "Viết thư xin việc trong ứng dụng được không?",
+        "answer": "Được. CV Builder có trình soạn Cover Letter cùng phong cách CV và xuất PDF.",
+        "guide": "thu-xin-viec"
+      },
+      {
+        "question": "Sinh viên chưa có kinh nghiệm viết CV thế nào?",
+        "answer": "Đặt học vấn lên đầu, thêm thực tập, dự án, hoạt động và việc làm thêm. Một trang là đủ.",
+        "guide": "cv-sinh-vien"
+      },
+      {
+        "question": "Có nên để ảnh trong CV?",
+        "answer": "Công ty Việt Nam thường thích CV có ảnh; khi ứng tuyển Mỹ hoặc Anh thì không nên. Ứng dụng có mẫu có ảnh và không ảnh.",
+        "guide": "cv-co-anh"
+      },
+      {
+        "question": "Dữ liệu của tôi lưu ở đâu?",
+        "answer": "Dữ liệu CV lưu trên thiết bị của bạn. Nhà phát triển không bán dữ liệu cá nhân của bạn.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker - Tạo Hồ Sơ Xin Việc",
+          "App tạo CV",
+          "CV Maker"
+        ],
+        "description": "Ứng dụng tạo CV và thư xin việc tiếng Anh trên iPhone và iPad, với hơn 100 mẫu và xuất PDF.",
+        "inLanguage": "vi",
+        "installUrl": "https://apps.apple.com/vn/app/id1630645768?l=vi",
+        "offers": {
+          "priceCurrency": "VND"
         },
-        {
-          "label": "Quy trình di động",
-          "primary": "iPhone và iPad",
-          "secondary": "Chung",
-          "tertiary": "Phụ thuộc tệp"
-        },
-        {
-          "label": "Xuất PDF",
-          "primary": "Có sẵn",
-          "secondary": "Phụ thuộc trình soạn thảo",
-          "tertiary": "Phụ thuộc nguồn"
-        },
-        {
-          "label": "Thư xin việc",
-          "primary": "Có sẵn",
-          "secondary": "Tách riêng",
-          "tertiary": "Tách riêng"
-        },
-        {
-          "label": "Phù hợp nhất cho",
-          "primary": "Tạo nhanh một CV hoàn chỉnh",
-          "secondary": "Chỉnh sửa tài liệu có sẵn",
-          "tertiary": "Bắt đầu từ bố cục"
-        }
-      ]
+        "featureList": [
+          "Hơn 100 mẫu CV",
+          "Soạn theo từng bước",
+          "Xuất PDF bằng một chạm",
+          "Thư xin việc",
+          "Ảnh và chữ ký",
+          "Liên kết và mã QR",
+          "Lưu nhiều CV",
+          "Dữ liệu lưu trên máy"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "Ứng dụng tạo CV tiếng Anh cho iPhone và iPad cùng hướng dẫn viết CV miễn phí."
+      }
     }
   }
 }

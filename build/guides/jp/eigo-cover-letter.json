@@ -1,0 +1,83 @@
+{
+  "priority": 6,
+  "en": "cover-letter-app",
+  "keyword": "カバーレター 英語 例文",
+  "eyebrow": "カバーレター",
+  "nav_label": "英文カバーレター",
+  "cluster": "main",
+  "title": "英文カバーレターの書き方と例文テンプレート【2026年版】",
+  "h1": "英文カバーレターの書き方：構成と例文",
+  "description": "英文カバーレターの4段落構成、そのまま使える例文テンプレート、注意点、レジュメと同じデザインでPDFにする方法を解説します。",
+  "card_summary": "4段落構成と例文テンプレート、レジュメとお揃いのPDFまで。",
+  "lede": "外資系や海外の応募では、レジュメに添えるカバーレター（送付状兼志望動機）が重視されます。短く具体的な1ページが理想です。",
+  "tldr": [
+    "1ページ、4段落、250〜350語。",
+    "冒頭で応募職種と最大の強みを書く。",
+    "企業名と志望理由を具体的に。",
+    "レジュメと同じデザインでPDFに。"
+  ],
+  "sections": [
+    {
+      "id": "kousei",
+      "heading": "4段落の構成",
+      "html": "<ol><li><b>導入</b>：応募職種と一番の強み。</li><li><b>実績</b>：求人要件に合う成果1〜2つ。</li><li><b>志望理由</b>：なぜその会社か。</li><li><b>結び</b>：お礼と面接の依頼。</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "reibun",
+      "heading": "例文テンプレート",
+      "html": "<div class=\"example\">Dear [Name],<br><br>I am applying for the [Job Title] position at [Company]. With [X years] of experience in [field] and a track record of [key result], I am confident I can help your team [goal].<br><br>At [Previous Company], I [achievement with numbers]. I also [second achievement].<br><br>I am drawn to [Company] because [specific reason].<br><br>Thank you for your consideration. I would welcome the opportunity to discuss how I can contribute.<br><br>Sincerely,<br>[Your Name]</div>"
+    },
+    {
+      "id": "chui",
+      "heading": "注意点",
+      "html": "<ul><li>「To whom it may concern」より担当者名を。</li><li>レジュメの繰り返しにしない。</li><li>求人票の表現を使う。</li><li>日本語の「拝啓」的な前置きは不要。</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builderでカバーレターを作る",
+    "intro": "CV Builderにはレジュメとお揃いのデザインで作れるカバーレター機能があります。",
+    "items": [
+      {
+        "name": "レジュメを開く",
+        "text": "連絡先は入力済み。"
+      },
+      {
+        "name": "「Cover Letter」を開く",
+        "text": "4段落を入力・貼り付け。"
+      },
+      {
+        "name": "プレビュー確認",
+        "text": "1ページに収める。"
+      },
+      {
+        "name": "「Download PDF」",
+        "text": "レジュメと一緒に送付。"
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3.webp",
+    "alt": "CV Builderアプリのカバーレター作成画面とDownload PDFボタン"
+  },
+  "faq": [
+    {
+      "question": "カバーレターは必要ですか？",
+      "answer": "必須でない場合もありますが、外資系や海外では添えるのが一般的で、印象が大きく変わります。"
+    },
+    {
+      "question": "長さの目安は？",
+      "answer": "250〜350語、1ページ以内です。"
+    },
+    {
+      "question": "アプリで作れますか？",
+      "answer": "はい。CV Builderでレジュメと同じデザインのカバーレターを作成し、PDFで出力できます。"
+    }
+  ],
+  "related": [
+    "eibun-rirekisho-kakikata",
+    "gaishikei-tenshoku-resume",
+    "resume-pdf-iphone"
+  ]
+}

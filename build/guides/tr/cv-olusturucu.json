@@ -1,0 +1,79 @@
+{
+  "priority": 4,
+  "en": "cv-maker-app",
+  "keyword": "cv oluşturucu",
+  "eyebrow": "Uygulamalar",
+  "nav_label": "CV oluşturucu",
+  "cluster": "main",
+  "title": "CV Oluşturucu: iPhone’da Dakikalar İçinde Profesyonel Özgeçmiş",
+  "h1": "CV oluşturucu: biçimlendirme derdi olmadan CV",
+  "description": "CV oluşturucu ne işe yarar, kimler için uygundur, neler ücretsiz ve neler ücretlidir; iPhone veya iPad’de 15 dakikada profesyonel CV nasıl hazırlanır.",
+  "card_summary": "CV oluşturucu nasıl çalışır ve neler ücretlidir.",
+  "lede": "Bir CV oluşturucu içeriğinizi düzgün bir belgeye dönüştürür. Siz ne yazdığınıza odaklanırsınız, uygulama görünüme.",
+  "tldr": [
+    "Bölümleri doldurursunuz, biçimlendirme otomatik.",
+    "Yeniden yazmadan şablon değiştirme.",
+    "PDF dışa aktarma.",
+    "İndirme ücretsiz, dışa aktarma genelde ücretli."
+  ],
+  "sections": [
+    {
+      "id": "ne",
+      "heading": "CV oluşturucu ne yapar?",
+      "html": "<ul><li>Sizi standart bölümlerden geçirir.</li><li>Tutarlı kenar boşlukları ve yazı tipleriyle şablon uygular.</li><li>Her yerde aynı görünen PDF üretir.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "kimler",
+      "heading": "Kimler için?",
+      "html": "<ul><li><b>Öğrenciler ve yeni mezunlar</b>: ilk CV.</li><li><b>Kariyer değiştirenler</b>: aktarılabilir beceriler.</li><li><b>Deneyimli profesyoneller</b>: başarılar ve kariyer gelişimi.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder nasıl çalışır",
+    "intro": "Türkiye App Store’unda uygulamanın adı “CV Oluşturucu - Özgeçmiş”.",
+    "outro": "İndirme ve düzenleyici ücretsiz; PDF dışa aktarma ve tüm şablonlar premium gerektirir (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Bölümleri doldurun",
+        "text": "Adım adım."
+      },
+      {
+        "name": "Şablon seçin",
+        "text": "100’den fazla."
+      },
+      {
+        "name": "Fotoğraf ve QR kod",
+        "text": "İsteğe bağlı."
+      },
+      {
+        "name": "PDF’i indirin",
+        "text": "Tek dokunuşla."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV Builder uygulamasında fotoğraf, iş deneyimi, beceriler ve QR kod içeren hazır özgeçmiş"
+  },
+  "faq": [
+    {
+      "question": "CV Oluşturucu ile CV Builder aynı mı?",
+      "answer": "Evet, Türkiye App Store’unda “CV Oluşturucu - Özgeçmiş” adıyla yer alır."
+    },
+    {
+      "question": "iPad’de çalışır mı?",
+      "answer": "Evet, iPhone ve iPad’de."
+    },
+    {
+      "question": "Deneme süresini nasıl iptal ederim?",
+      "answer": "iPhone’da Ayarlar → adınız → Abonelikler."
+    }
+  ],
+  "related": [
+    "cv-hazirlama-uygulamasi",
+    "cv-ornekleri-sablonlari",
+    "on-yazi"
+  ]
+}

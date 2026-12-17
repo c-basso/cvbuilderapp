@@ -1,0 +1,71 @@
+{
+  "priority": 8,
+  "en": "resume-summary-examples",
+  "keyword": "mục tiêu nghề nghiệp trong cv",
+  "eyebrow": "Viết CV",
+  "nav_label": "Mục tiêu nghề nghiệp",
+  "cluster": "more",
+  "title": "Mục tiêu nghề nghiệp trong CV: công thức và 5 ví dụ",
+  "h1": "Cách viết mục tiêu nghề nghiệp (Summary) trong CV",
+  "description": "Cách viết mục tiêu nghề nghiệp hay phần tóm tắt đầu CV: công thức 3 câu đơn giản và ví dụ cho sinh viên mới ra trường, kế toán, sales, điều dưỡng, lập trình.",
+  "card_summary": "Công thức 3 câu và ví dụ theo nghề.",
+  "lede": "Phần mục tiêu/tóm tắt là thứ nhà tuyển dụng đọc đầu tiên. Trong 3 câu, hãy cho thấy bạn là ai và mang lại gì.",
+  "tldr": [
+    "Công thức: nghề + kinh nghiệm + thành tích nổi bật + vị trí mong muốn.",
+    "2–3 câu.",
+    "Điều chỉnh theo từng tin tuyển dụng.",
+    "Tránh câu sáo rỗng như “năng động, chịu được áp lực”."
+  ],
+  "sections": [
+    {
+      "id": "cong-thuc",
+      "heading": "Công thức",
+      "html": "<p><b>[Nghề] với [X năm] kinh nghiệm trong [lĩnh vực]. [Thành tích có số liệu]. Mong muốn [vị trí].</b></p><p>Khi viết CV tiếng Anh, phần này thường gọi là <i>Summary</i> thay cho <i>Career Objective</i>.</p>",
+      "cta_after": true
+    },
+    {
+      "id": "vi-du",
+      "heading": "Ví dụ",
+      "html": "<ul><li><b>Mới ra trường</b>: <i>Business graduate with a data-analysis internship, seeking a junior analyst role.</i></li><li><b>Kế toán</b>: <i>Accountant with 6 years of experience; cut month-end closing by 3 days.</i></li><li><b>Sales</b>: <i>B2B sales executive who won 50 new clients in two years.</i></li><li><b>Điều dưỡng</b>: <i>Nurse with 8 years in emergency care, calm under pressure.</i></li><li><b>Lập trình viên</b>: <i>Frontend developer with 4 years in React and accessibility.</i></li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Thêm Summary trong CV Builder",
+    "intro": "Điền mục Summary — mẫu sẽ tự đặt ở đầu CV.",
+    "outro": "Xuất PDF thuộc gói premium (có dùng thử miễn phí).",
+    "items": [
+      {
+        "name": "Mở CV",
+        "text": "Vào trình soạn."
+      },
+      {
+        "name": "Summary",
+        "text": "Viết 2–3 câu."
+      },
+      {
+        "name": "Preview",
+        "text": "Kiểm tra độ dài."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Trình chỉnh sửa CV với các mục Intro, Summary, Photo, Contacts, Education, Work Experience"
+  },
+  "faq": [
+    {
+      "question": "Mục tiêu nghề nghiệp và Summary khác gì?",
+      "answer": "Objective nói về mong muốn, Summary tóm tắt kinh nghiệm. CV hiện đại thường dùng Summary."
+    },
+    {
+      "question": "Sinh viên có cần phần này không?",
+      "answer": "Có — cho thấy bạn muốn gì và có gì."
+    }
+  ],
+  "related": [
+    "cach-viet-cv",
+    "cv-theo-vi-tri",
+    "cv-sinh-vien"
+  ]
+}

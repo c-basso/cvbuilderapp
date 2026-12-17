@@ -1,0 +1,71 @@
+{
+  "priority": 13,
+  "en": "cv-with-photo",
+  "keyword": "cv cu poză",
+  "eyebrow": "Poză",
+  "nav_label": "CV cu poză",
+  "cluster": "more",
+  "title": "Poză în CV: pui sau nu și ce fotografie alegi?",
+  "h1": "Poza în CV — da sau nu?",
+  "description": "Pui poză în CV? Obiceiurile din România și din alte țări, cum arată o fotografie bună pentru CV și cum o adaugi sau o scoți în aplicația de pe iPhone.",
+  "card_summary": "Obiceiuri pe țări și cerințe pentru o poză bună.",
+  "lede": "În România poza în CV e frecventă, dar nu obligatorie. Iată cum decizi.",
+  "tldr": [
+    "România: frecventă, neobligatorie.",
+    "SUA, Marea Britanie, Canada: nu pune.",
+    "Germania, Austria: adesea da.",
+    "Poză recentă, profesională, pe fundal deschis."
+  ],
+  "sections": [
+    {
+      "id": "tari",
+      "heading": "Obiceiuri pe țări",
+      "html": "<table><thead><tr><th>Țară</th><th>Poză</th></tr></thead><tbody><tr><td>România</td><td>Opțională, des întâlnită</td></tr><tr><td>Germania, Austria, Elveția</td><td>Adesea da</td></tr><tr><td>SUA, Marea Britanie, Canada</td><td>Nu</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "cerinte",
+      "heading": "O poză bună pentru CV",
+      "html": "<ul><li>Recentă și clară.</li><li>Din față, cu zâmbet.</li><li>Fundal deschis, uniform.</li><li>Ținută potrivită postului.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Adaugi sau scoți poza în CV Builder",
+    "intro": "Alege un model cu sau fără poză și schimbă-l în funcție de job.",
+    "outro": "Exportul PDF face parte din planul premium (cu perioadă de probă gratuită).",
+    "items": [
+      {
+        "name": "Model cu poză",
+        "text": "Sau fără."
+      },
+      {
+        "name": "Adaugă poza",
+        "text": "Din galerie sau cameră."
+      },
+      {
+        "name": "Descarcă PDF-ul",
+        "text": "Pentru fiecare job."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV complet cu poză, experiență profesională, competențe și cod QR creat în aplicația CV Builder"
+  },
+  "faq": [
+    {
+      "question": "Poate angajatorul să ceară poză?",
+      "answer": "De obicei nu; poza e alegerea candidatului."
+    },
+    {
+      "question": "Pot folosi un selfie?",
+      "answer": "Mai bine nu. Alege o fotografie calmă, profesională."
+    }
+  ],
+  "related": [
+    "modele-cv",
+    "cv-europass",
+    "cum-sa-faci-un-cv"
+  ]
+}

@@ -1,0 +1,39 @@
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="{{nav.home_url}}"><img src="/assets/appstore/icon-192.webp" alt="" width="34" height="34" loading="lazy">{{header.app_name}}</a>
+        <p>{{footer.about|attr}}</p>
+        {{> store-badge loading="lazy"}}
+      </div>
+      {{#each footer.guide_groups as |group|}}<div><h3>{{group.title}}</h3><ul>{{#each group.items as |item|}}<li><a href="{{item.url}}">{{item.label|attr}}</a></li>{{/each}}</ul></div>
+      {{/each}}<div><h3>{{footer.app_heading}}</h3><ul>
+        <li><a href="{{store.url}}" rel="nofollow noopener">{{footer.download}}</a></li>
+        <li><a href="{{nav.home_url}}#faq">FAQ</a></li>
+        <li><a href="{{guides.hub_url}}">{{footer.all_guides}}</a></li>
+        <li><a href="mailto:{{meta.support_email}}">{{footer.support}}</a></li>
+        <li><a href="{{footer.privacy_url}}" rel="nofollow">{{footer.privacy}}</a></li>
+        <li><a href="{{footer.terms_url}}" rel="nofollow">{{footer.terms}}</a></li>
+      </ul>
+      <h3 style="margin-top:22px">{{footer.languages_heading}}</h3><ul class="lang-list">{{#each footer.languages as |l|}}<li><a href="{{l.url}}" hreflang="{{l.hreflang}}" lang="{{l.hreflang}}">{{l.hreflang}}</a></li>{{/each}}</ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>{{footer.copyright}}</span>
+      <span>{{footer.apple_mark}}</span>
+    </div>
+  </div>
+</footer>
+<a class="sticky-cta" href="{{store.url}}" rel="nofollow noopener" data-cta aria-label="{{ui.badge_label|attr}}">
+  <img src="/assets/appstore/icon-192.webp" alt="" width="42" height="42" loading="lazy">
+  <span><b>{{header.app_name}}</b><small>{{ui.sticky_sub}}</small></span>
+  <span class="btn btn-primary">{{ui.sticky_btn}}</span>
+</a>
+<script>
+(function(){var s=document.querySelector('.sticky-cta');if(!s)return;var h=document.querySelector('.hero,.g-hero');
+function u(){var y=window.scrollY||0,lim=h?h.offsetHeight:500;var f=document.querySelector('.footer');var fv=f&&f.getBoundingClientRect().top<window.innerHeight;s.classList.toggle('show',y>lim&&!fv)}
+window.addEventListener('scroll',u,{passive:true});u();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cta]');if(a&&window.ym){try{ym({{meta.metrika_id}},'reachGoal','app_store_click',{place:a.className,page:location.pathname})}catch(_){}}});})();
+</script>
+</body>
+</html>

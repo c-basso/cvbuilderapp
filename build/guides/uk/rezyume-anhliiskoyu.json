@@ -1,0 +1,79 @@
+{
+  "priority": 7,
+  "keyword": "резюме англійською",
+  "eyebrow": "Англійська",
+  "nav_label": "Резюме англійською",
+  "cluster": "main",
+  "title": "Резюме англійською: заголовки, фрази та приклади",
+  "h1": "Як написати резюме англійською",
+  "description": "Як скласти резюме англійською для міжнародної компанії чи роботи за кордоном: назви розділів, дієслова для досягнень, формат дат і освіти, CV чи resume.",
+  "card_summary": "Назви розділів, дієслова та формат дат англійською.",
+  "lede": "Багато вакансій в Україні та за кордоном вимагають резюме англійською. Не перекладайте дослівно — використовуйте стандартні заголовки й фрази.",
+  "tldr": [
+    "Заголовки: Summary, Work Experience, Education, Skills, Languages.",
+    "Досягнення з дієслова: Led, Increased, Reduced.",
+    "Дати: Jan 2023 – Present.",
+    "Для США/Великої Британії — без фото й дати народження."
+  ],
+  "sections": [
+    {
+      "id": "zaholovky",
+      "heading": "Назви розділів",
+      "html": "<table><thead><tr><th>Українською</th><th>Англійською</th></tr></thead><tbody><tr><td>Про себе</td><td>Summary / Profile</td></tr><tr><td>Досвід роботи</td><td>Work Experience</td></tr><tr><td>Освіта</td><td>Education</td></tr><tr><td>Навички</td><td>Skills</td></tr><tr><td>Мови</td><td>Languages</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "frazy",
+      "heading": "Приклади фраз",
+      "html": "<ul><li><i>Increased online sales by 35% in one year.</i></li><li><i>Led a team of 5 developers.</i></li><li><i>Reduced delivery time by 2 days.</i></li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "osvita",
+      "heading": "Освіта англійською",
+      "html": "<p>Бакалавр — <i>Bachelor’s degree</i>, магістр — <i>Master’s degree</i>, коледж — <i>College diploma</i>.</p>"
+    }
+  ],
+  "steps": {
+    "heading": "Резюме англійською в CV Builder",
+    "intro": "Перемкніть мову додатка на англійську й створіть окрему версію резюме зі стандартними англійськими заголовками.",
+    "outro": "Експорт у PDF входить до преміум-плану (з безкоштовним пробним періодом).",
+    "items": [
+      {
+        "name": "Нове резюме",
+        "text": "Або копія української версії."
+      },
+      {
+        "name": "Текст англійською",
+        "text": "Дієслова й цифри."
+      },
+      {
+        "name": "Шаблон",
+        "text": "Простий, одна колонка."
+      },
+      {
+        "name": "Завантажте PDF",
+        "text": "Готово."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Готове резюме з фото, досвідом роботи, навичками та QR-кодом у додатку CV Builder"
+  },
+  "faq": [
+    {
+      "question": "CV чи resume?",
+      "answer": "У Європі та Великій Британії — CV, у США — resume. Для більшості компаній підійде CV на 1–2 сторінки."
+    },
+    {
+      "question": "Чи можна мати українську й англійську версії?",
+      "answer": "Так, у додатку можна зберігати кілька резюме."
+    }
+  ],
+  "related": [
+    "dodatok-dlya-rezyume",
+    "pro-sebe-v-rezyume",
+    "cv-i-rezyume"
+  ]
+}

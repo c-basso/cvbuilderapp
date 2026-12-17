@@ -1,0 +1,93 @@
+{
+  "priority": 11,
+  "en": "resume-with-no-experience",
+  "keyword": "curriculum senza esperienza",
+  "eyebrow": "Studenti",
+  "nav_label": "Curriculum senza esperienza",
+  "cluster": "more",
+  "title": "Curriculum senza esperienza: come farlo, esempi per studenti",
+  "h1": "Come fare un curriculum senza esperienza lavorativa",
+  "description": "Nessuna esperienza? Crea un primo curriculum solido con studi, tirocini, progetti e volontariato. Esempi per sezione per studenti e primo impiego.",
+  "card_summary": "Studi, tirocini, progetti e volontariato trasformati in un primo CV efficace.",
+  "lede": "Tutti iniziano da qualche parte. Per il primo lavoro nessuno si aspetta una carriera, ma prove che sei affidabile, impari in fretta e sai già fare qualcosa.",
+  "tldr": [
+    "Parti da obiettivo e istruzione.",
+    "Sostituisci «Esperienza» con «Tirocini», «Progetti» o «Volontariato».",
+    "Tutto conta se spieghi cosa hai fatto e il risultato.",
+    "Una pagina."
+  ],
+  "sections": [
+    {
+      "id": "cosa-conta",
+      "heading": "Cosa conta come esperienza",
+      "html": "<ul><li>Progetti universitari, tesi, lavori di gruppo</li><li>Tirocini, stage, PCTO (alternanza scuola-lavoro), servizio civile</li><li>Volontariato, associazioni, sport di squadra</li><li>Lavoretti: ripetizioni, baby-sitting, lavori estivi</li><li>Corsi online e certificazioni</li><li>Progetti personali: sito, canale, app, evento</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "ordine",
+      "heading": "Ordine delle sezioni",
+      "html": "<ol><li>Dati personali</li><li>Obiettivo</li><li>Istruzione (voto se buono, corsi rilevanti)</li><li>Tirocini / progetti / volontariato</li><li>Competenze (software, lingue, qualità con esempi)</li><li>Certificazioni e interessi</li><li>Consenso privacy</li></ol>"
+    },
+    {
+      "id": "esempi",
+      "heading": "Esempi da adattare",
+      "html": "<div class=\"example\"><b>Obiettivo:</b> Studentessa al 3° anno di Economia, brava con Excel e con il pubblico, cerco un lavoro nel weekend come addetta vendite.</div><div class=\"example\"><b>Progetto:</b> Guidato un gruppo di 4 studenti nella creazione del prototipo di un’app per il budget; 2° posto su 15 squadre.</div><div class=\"example\"><b>Volontariato:</b> Organizzato un mercatino solidale che ha raccolto 1.250 € per un canile; coordinati 12 volontari.</div>"
+    },
+    {
+      "id": "competenze",
+      "heading": "Competenze richieste per il primo impiego",
+      "html": "<p>Comunicazione, lavoro di squadra, affidabilità, gestione del tempo, orientamento al cliente, Office / Google Workspace, social, lingue. Vedi <a href=\"/it/guide/competenze-curriculum/\">competenze nel curriculum</a>.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Il tuo primo curriculum in CV Builder",
+    "intro": "Niente computer: molti studenti creano il primo CV sul telefono in una serata.",
+    "outro": "Aggiungi una <a href=\"/it/guide/lettera-di-presentazione/\">lettera di presentazione</a>: con un CV breve conta di più.",
+    "items": [
+      {
+        "name": "Inizia da Introduzione e «Profilo»",
+        "text": "Scrivi l’obiettivo in 2–3 frasi."
+      },
+      {
+        "name": "Compila Educazione",
+        "text": "Istituto, titolo, anni, voto."
+      },
+      {
+        "name": "Usa le «Sezioni personalizzate»",
+        "text": "Crea «Tirocini», «Progetti» o «Volontariato»."
+      },
+      {
+        "name": "Aggiungi Competenze, Lingue e Certificazioni",
+        "text": "Mostra cosa sai già fare."
+      },
+      {
+        "name": "Scegli un modello semplice e scarica il PDF",
+        "text": "Una pagina, layout pulito."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/it/screenshot-4.webp",
+    "alt": "Sezioni aggiuntive del curriculum: competenze, link e codici QR, lingue, certificazioni, riferimenti e sezioni personalizzate"
+  },
+  "faq": [
+    {
+      "question": "Cosa scrivere nel curriculum se non ho esperienza?",
+      "answer": "Istruzione, tirocini, PCTO, progetti, volontariato, lavoretti, competenze, lingue e corsi, spiegando cosa hai fatto e il risultato."
+    },
+    {
+      "question": "Quanto deve essere lungo un CV per studenti?",
+      "answer": "Una pagina."
+    },
+    {
+      "question": "Posso fare il primo curriculum dal telefono?",
+      "answer": "Sì. CV Builder ti guida per sezioni, permette sezioni personalizzate come «Tirocini» ed esporta in PDF."
+    }
+  ],
+  "related": [
+    "come-fare-un-curriculum",
+    "profilo-personale-curriculum",
+    "curriculum-sul-telefono"
+  ]
+}

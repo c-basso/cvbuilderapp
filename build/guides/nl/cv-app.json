@@ -1,0 +1,71 @@
+{
+  "priority": 3,
+  "en": "best-resume-builder-app-for-iphone",
+  "keyword": "cv app",
+  "eyebrow": "Apps",
+  "nav_label": "Beste cv-app",
+  "cluster": "main",
+  "title": "De beste cv-app voor iPhone: waar let je op?",
+  "h1": "Een cv-app kiezen voor je iPhone",
+  "description": "Waar let je op bij een cv-app voor de iPhone? Sjablonen, PDF-export, sollicitatiebrief, Nederlandse taal, privacy en prijs, met een handige checklist.",
+  "card_summary": "Checklist: sjablonen, PDF, taal, privacy en prijs.",
+  "lede": "Er zijn tientallen cv-apps. Met deze checklist zie je snel welke app past bij hoe jij solliciteert.",
+  "tldr": [
+    "Genoeg rustige sjablonen.",
+    "PDF met echte tekst (ATS-leesbaar).",
+    "Sollicitatiebrief in dezelfde stijl.",
+    "Duidelijke prijs vóór je betaalt."
+  ],
+  "sections": [
+    {
+      "id": "checklist",
+      "heading": "Checklist",
+      "html": "<table><thead><tr><th>Criterium</th><th>Waarom</th></tr></thead><tbody><tr><td>Sjablonen</td><td>Passend bij je branche</td></tr><tr><td>PDF-export</td><td>Standaard voor sollicitaties</td></tr><tr><td>Nederlandse interface</td><td>Sneller invullen</td></tr><tr><td>Meerdere cv’s</td><td>Per vacature aanpassen</td></tr><tr><td>Privacy</td><td>Waar staan je gegevens?</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "prijs",
+      "heading": "Gratis of betaald?",
+      "html": "<p>De meeste apps zijn gratis te downloaden en vragen betaling voor export of premiumsjablonen. Check dat vooraf, zodat je niet na een uur werk voor een verrassing staat.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Hoe CV Builder scoort",
+    "intro": "CV Builder heeft meer dan 100 sjablonen, een sollicitatiebriefeditor, meerdere cv’s en PDF-export. De app is beschikbaar in het Nederlands en bewaart je gegevens op je toestel.",
+    "outro": "Volledige toegang is via een abonnement of eenmalige aankoop; de prijs staat in de app.",
+    "items": [
+      {
+        "name": "Gratis downloaden",
+        "text": "Probeer de editor."
+      },
+      {
+        "name": "Sjablonen bekijken",
+        "text": "Met je eigen gegevens."
+      },
+      {
+        "name": "Proefperiode starten",
+        "text": "Voor PDF-export en alle sjablonen."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "CV maken op de iPhone: overzicht met meer dan 100 cv-sjablonen en PDF-voorbeeldknoppen"
+  },
+  "faq": [
+    {
+      "question": "Bestaat er een volledig gratis cv-app?",
+      "answer": "Weinig apps zijn helemaal gratis; vaak is exporteren of een deel van de sjablonen betaald."
+    },
+    {
+      "question": "Is een cv-app beter dan Word?",
+      "answer": "Op de telefoon wel: de opmaak gaat automatisch."
+    }
+  ],
+  "related": [
+    "cv-maker",
+    "gratis-cv-maken",
+    "cv-maken-op-telefoon"
+  ]
+}

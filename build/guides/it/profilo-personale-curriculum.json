@@ -1,0 +1,89 @@
+{
+  "priority": 9,
+  "en": "resume-summary-examples",
+  "keyword": "profilo personale curriculum esempi",
+  "eyebrow": "Esempi",
+  "nav_label": "Profilo personale",
+  "cluster": "more",
+  "title": "Profilo personale nel curriculum: 15 esempi e la formula",
+  "h1": "Profilo personale del curriculum: esempi e come scriverlo",
+  "description": "Esempi di profilo personale per il curriculum da adattare: studenti, cambio settore e profili esperti, più una formula in 3 parti e gli errori da evitare.",
+  "card_summary": "Una formula in 3 parti ed esempi pronti per ogni fase della carriera.",
+  "lede": "Il profilo personale è la prima cosa che legge il selezionatore. Tre frasi su chi sei, cosa hai ottenuto e cosa porti possono decidere se continuerà a leggere.",
+  "tldr": [
+    "Formula: [professione] + [anni] + [risultato con numero] + [cosa porti].",
+    "2–4 frasi, senza cliché come «dinamico e motivato».",
+    "Adattalo a ogni annuncio con le sue parole.",
+    "Studenti: formazione, competenze e obiettivo."
+  ],
+  "sections": [
+    {
+      "id": "formula",
+      "heading": "La formula in 3 parti",
+      "html": "<ol><li><b>Chi sei:</b> professione + esperienza + specializzazione.</li><li><b>Prova:</b> il risultato misurabile migliore.</li><li><b>Valore:</b> cosa farai per l’azienda.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "esperti",
+      "heading": "Esempi per profili esperti",
+      "html": "<div class=\"example\"><b>Marketing:</b> Performance marketing manager con 7 anni nell’e-commerce. Ho portato il fatturato da social ads da 40.000 a 310.000 € al mese con ROAS 4,2. Pronto a guidare un team.</div>\n<div class=\"example\"><b>Sanità:</b> Infermiera con 5 anni in pronto soccorso, zero errori di somministrazione su oltre 2.000 pazienti. Calma sotto pressione, inglese fluente.</div>\n<div class=\"example\"><b>Sviluppo:</b> Sviluppatore backend (6 anni, Go/PostgreSQL); latenza API ridotta del 45% e migrazione guidata per 3 milioni di utenti.</div>\n<div class=\"example\"><b>Vendite:</b> Commerciale B2B con 1,8 M€ di contratti nel 2025 (128% del target) nella logistica.</div>\n<div class=\"example\"><b>Amministrazione:</b> Impiegata amministrativa con 8 anni di esperienza, contabilità generale e TeamSystem; chiusure mensili ridotte da 10 a 5 giorni.</div>"
+    },
+    {
+      "id": "cambio",
+      "heading": "Esempi per cambio settore",
+      "html": "<div class=\"example\"><b>Insegnante → formazione aziendale:</b> 9 anni di progettazione didattica per oltre 150 studenti l’anno; certificata in instructional design, mi sposto verso la formazione in azienda.</div>\n<div class=\"example\"><b>Retail → customer care:</b> Store manager, 20 persone formate e soddisfazione clienti a 4,8/5; ora punto al customer success in ambito digitale.</div>"
+    },
+    {
+      "id": "studenti",
+      "heading": "Esempi per studenti",
+      "html": "<div class=\"example\"><b>Neolaureato:</b> Laureato magistrale in Economia (110/110), tirocinio in analisi finanziaria, Excel avanzato e SQL; cerco un ruolo da junior analyst.</div>\n<div class=\"example\"><b>Primo lavoro:</b> Studentessa affidabile e socievole, esperienza da volontaria in eventi; disponibile nei weekend per ristorazione o negozio.</div>\n<p>Vedi anche <a href=\"/it/guide/curriculum-senza-esperienza/\">curriculum senza esperienza</a>.</p>"
+    },
+    {
+      "id": "errori",
+      "heading": "Cosa evitare",
+      "html": "<ul><li>Cliché senza prove: «dinamico, motivato, flessibile».</li><li>Blocchi di oltre 5 righe.</li><li>Parlare di ciò che vuoi invece di ciò che offri.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Il profilo personale in CV Builder",
+    "intro": "In CV Builder è la sezione «Profilo», subito dopo l’introduzione, in alto in ogni modello.",
+    "items": [
+      {
+        "name": "Apri «Profilo»",
+        "text": "Scrivi 2–4 frasi con la formula."
+      },
+      {
+        "name": "Crea versioni per ruolo",
+        "text": "Adatta il profilo a ogni posizione."
+      },
+      {
+        "name": "Controlla l’«Anteprima PDF»",
+        "text": "Deve leggersi bene in cima al CV."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/it/screenshot-5.webp",
+    "alt": "Editor del curriculum facile da usare con introduzione, profilo, foto, contatti, educazione ed esperienza di lavoro"
+  },
+  "faq": [
+    {
+      "question": "Cosa scrivere nel profilo personale del curriculum?",
+      "answer": "2–4 frasi: professione ed esperienza, miglior risultato misurabile e cosa porterai all’azienda."
+    },
+    {
+      "question": "Profilo o obiettivo professionale?",
+      "answer": "Profilo se hai esperienza; obiettivo se sei studente o cambi settore."
+    },
+    {
+      "question": "Quanto lungo deve essere?",
+      "answer": "40–80 parole, 2–4 righe."
+    }
+  ],
+  "related": [
+    "competenze-curriculum",
+    "come-fare-un-curriculum",
+    "adattare-curriculum-offerta"
+  ]
+}

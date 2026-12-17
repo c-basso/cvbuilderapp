@@ -1,0 +1,71 @@
+{
+  "priority": 13,
+  "en": "cv-with-photo",
+  "keyword": "cv ze zdjęciem",
+  "eyebrow": "Zdjęcie",
+  "nav_label": "CV ze zdjęciem",
+  "cluster": "more",
+  "title": "Zdjęcie w CV: dodawać czy nie i jakie wybrać?",
+  "h1": "Zdjęcie w CV — tak czy nie?",
+  "description": "Czy dodawać zdjęcie do CV? Jakie są zwyczaje w Polsce i za granicą, jak powinno wyglądać dobre zdjęcie do CV i jak je dodać lub usunąć w aplikacji na iPhonie.",
+  "card_summary": "Zwyczaje w różnych krajach i wymagania dla zdjęcia.",
+  "lede": "W Polsce zdjęcie w CV jest częste, ale nie jest obowiązkowe. Oto jak zdecydować.",
+  "tldr": [
+    "Polska: częste, nieobowiązkowe.",
+    "USA, Wielka Brytania, Kanada: nie dodawaj.",
+    "Niemcy, Austria: często tak.",
+    "Aktualne, profesjonalne zdjęcie na jasnym tle."
+  ],
+  "sections": [
+    {
+      "id": "kraje",
+      "heading": "Zwyczaje w różnych krajach",
+      "html": "<table><thead><tr><th>Kraj</th><th>Zdjęcie</th></tr></thead><tbody><tr><td>Polska</td><td>Opcjonalne, często tak</td></tr><tr><td>Niemcy, Austria, Szwajcaria</td><td>Często tak</td></tr><tr><td>USA, Wielka Brytania, Kanada</td><td>Nie</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "wymagania",
+      "heading": "Dobre zdjęcie do CV",
+      "html": "<ul><li>Aktualne i ostre.</li><li>Na wprost, z uśmiechem.</li><li>Jasne, jednolite tło.</li><li>Strój pasujący do stanowiska.</li></ul><p>Zdjęcie wykracza poza wymagane dane, dlatego warto mieć klauzulę zgody RODO.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Dodawanie i usuwanie zdjęcia w CV Builder",
+    "intro": "Wybierz szablon ze zdjęciem lub bez i zmieniaj go w zależności od oferty.",
+    "outro": "Eksport do PDF jest w planie premium (z darmowym okresem próbnym).",
+    "items": [
+      {
+        "name": "Szablon ze zdjęciem",
+        "text": "Lub bez."
+      },
+      {
+        "name": "Dodaj zdjęcie",
+        "text": "Z galerii lub aparatu."
+      },
+      {
+        "name": "Pobierz PDF",
+        "text": "Dla danej oferty."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Gotowe CV ze zdjęciem, doświadczeniem zawodowym, umiejętnościami i kodem QR w aplikacji CV Builder"
+  },
+  "faq": [
+    {
+      "question": "Czy pracodawca może wymagać zdjęcia?",
+      "answer": "Zwykle nie; zdjęcie to wybór kandydata."
+    },
+    {
+      "question": "Czy mogę użyć selfie?",
+      "answer": "Lepiej nie. Wybierz spokojne, profesjonalne zdjęcie."
+    }
+  ],
+  "related": [
+    "wzory-cv",
+    "klauzula-rodo-cv",
+    "jak-napisac-cv"
+  ]
+}

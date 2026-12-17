@@ -1,0 +1,93 @@
+{
+  "priority": 10,
+  "en": "resume-with-no-experience",
+  "keyword": "Lebenslauf ohne Berufserfahrung",
+  "eyebrow": "Schüler & Studierende",
+  "nav_label": "Ohne Berufserfahrung",
+  "cluster": "more",
+  "title": "Lebenslauf ohne Berufserfahrung: Tipps & Beispiele für Schüler",
+  "h1": "Lebenslauf ohne Berufserfahrung schreiben",
+  "description": "Keine Berufserfahrung? So schreiben Sie einen starken ersten Lebenslauf mit Schule, Praktika, Projekten und Ehrenamt – mit Beispielen für Schüler und Studierende.",
+  "card_summary": "Schule, Praktika, Projekte und Ehrenamt – zu einem starken ersten Lebenslauf.",
+  "lede": "Jeder fängt einmal an. Für Ausbildungsplätze, Minijobs und Einstiegsstellen erwartet niemand eine Karriere – sondern Belege, dass Sie zuverlässig sind, schnell lernen und schon etwas können.",
+  "tldr": [
+    "Beginnen Sie mit Kurzprofil und Schul-/Ausbildung.",
+    "Statt „Berufserfahrung“: „Praktika“, „Projekte“ oder „Engagement“.",
+    "Alles zählt, wenn Sie sagen, was Sie getan und erreicht haben.",
+    "Eine Seite reicht."
+  ],
+  "sections": [
+    {
+      "id": "was-zaehlt",
+      "heading": "Was als Erfahrung zählt",
+      "html": "<ul><li>Schul- und Studienprojekte, Facharbeit, Abschlussarbeit</li><li>Praktika, Ferienjobs, FSJ/BFD</li><li>Ehrenamt, Vereine, Schülervertretung</li><li>Nebenjobs: Nachhilfe, Babysitten, Aushilfe</li><li>Online-Kurse und Zertifikate</li><li>Eigene Projekte: Website, Kanal, App, Veranstaltung</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "reihenfolge",
+      "heading": "Reihenfolge der Abschnitte",
+      "html": "<ol><li>Persönliche Daten</li><li>Kurzprofil / Ziel</li><li>Schulbildung / Studium (Noten, wenn gut)</li><li>Praktika / Projekte / Engagement</li><li>Kenntnisse (EDV, Sprachen, Führerschein)</li><li>Interessen mit Bezug zur Stelle</li><li>Ort, Datum, Unterschrift</li></ol>"
+    },
+    {
+      "id": "beispiele",
+      "heading": "Beispiele zum Anpassen",
+      "html": "<div class=\"example\"><b>Ziel:</b> Schülerin der 11. Klasse mit sicheren Excel-Kenntnissen und Freude am Kundenkontakt, suche einen Minijob im Einzelhandel am Wochenende.</div>\n<div class=\"example\"><b>Projekt:</b> Team von 4 Studierenden geleitet und Prototyp einer Haushaltsbuch-App entwickelt; Platz 2 von 15 Teams.</div>\n<div class=\"example\"><b>Ehrenamt:</b> Flohmarkt für das Tierheim organisiert: 1.250 € Erlös, 12 Helfer koordiniert.</div>"
+    },
+    {
+      "id": "kenntnisse",
+      "heading": "Gefragte Fähigkeiten beim Berufseinstieg",
+      "html": "<p>Kommunikation, Teamarbeit, Zuverlässigkeit, Zeitmanagement, Kundenorientierung, MS Office / Google Workspace, Social Media, Sprachen. Belegen Sie jede Eigenschaft mit einem Beispiel.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Ihr erster Lebenslauf in CV Builder",
+    "intro": "Kein Computer nötig – viele Schüler erstellen ihren ersten Lebenslauf an einem Abend am Handy.",
+    "outro": "Legen Sie ein <a href=\"/de/ratgeber/anschreiben/\">Anschreiben</a> bei – bei kurzem Lebenslauf zählt es umso mehr.",
+    "items": [
+      {
+        "name": "Mit Einführung und „Überblick“ beginnen",
+        "text": "Ihr Ziel in 2–3 Sätzen."
+      },
+      {
+        "name": "Ausbildung ausfüllen",
+        "text": "Schule, Abschluss, Zeitraum, Noten."
+      },
+      {
+        "name": "„Eigene Abschnitte“ nutzen",
+        "text": "„Praktika“, „Projekte“ oder „Engagement“ statt Berufserfahrung."
+      },
+      {
+        "name": "Fertigkeiten, Sprachen und Zertifizierungen ergänzen",
+        "text": "Zeigen, was Sie schon können."
+      },
+      {
+        "name": "Schlichte Vorlage wählen und PDF herunterladen",
+        "text": "Eine Seite, klares Layout, mit Unterschrift."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/de/screenshot-4.webp",
+    "alt": "Zusätzliche Lebenslauf-Abschnitte: Fertigkeiten, Links und QR-Codes, Sprachen, Zertifizierungen, Verweise, eigene Abschnitte"
+  },
+  "faq": [
+    {
+      "question": "Was schreibe ich in den Lebenslauf ohne Berufserfahrung?",
+      "answer": "Schulbildung, Praktika, Projekte, Ehrenamt, Nebenjobs, Kenntnisse, Sprachen und Kurse – jeweils mit Tätigkeit und Ergebnis."
+    },
+    {
+      "question": "Wie lang ist ein Lebenslauf für Schüler?",
+      "answer": "Eine Seite."
+    },
+    {
+      "question": "Kann ich meinen ersten Lebenslauf am Handy erstellen?",
+      "answer": "Ja. CV Builder führt durch die Abschnitte, erlaubt eigene Abschnitte wie „Praktika“ und exportiert als PDF."
+    }
+  ],
+  "related": [
+    "lebenslauf-schreiben",
+    "kurzprofil-lebenslauf",
+    "lebenslauf-am-handy-erstellen"
+  ]
+}

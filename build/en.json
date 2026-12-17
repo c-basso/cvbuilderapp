@@ -1,195 +1,391 @@
 {
   "meta": {
-    "lang": "en",
-    "title": "CV Builder - Best CV Builder App | Create Professional Resumes & CVs | 100+ Templates",
-    "description": "Create a professional resume or CV with 100+ templates, expert writing tips, and PDF export on iPhone and iPad.",
-    "keywords": "cv builder, resume, resume builder, cv resume, cv builder online, best cv builder, cv builder template, cv template, cv maker, resume template, best resume builder, resume maker, cv builder app, resume templates, cv examples",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/",
-    "og_title": "CV Builder - Best CV Builder App | Create Professional Resumes & CVs",
-    "og_description": "CV Builder - the best CV builder app to create professional resumes and CVs. 100+ CV builder templates, expert tips, and PDF export.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "Resume Builder App for iPhone & iPad | CV Builder: 100+ Templates",
+    "description": "Make a job-ready resume or CV on your iPhone in minutes: 100+ templates, matching cover letters, photo & QR code, one-tap PDF export. Rated 4.8★.",
+    "og_title": "CV Builder – Resume Builder & CV Maker App for iPhone",
+    "twitter_title": "CV Builder – Resume Builder & CV Maker App for iPhone",
     "og_locale": "en_US",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/",
-    "twitter_title": "CV Builder - Best CV Builder App | Create Professional Resumes & CVs",
-    "twitter_description": "CV Builder - the best CV builder app to create professional resumes and CVs. 100+ CV builder templates, expert tips, and PDF export.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/",
-    "geo_region": "US",
-    "geo_placename": "United States"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/app/id1630645768",
+    "badge": "/assets/images/download.svg",
+    "name": "CV Maker - Job Resume Creator",
+    "subtitle": "Professional Templates & PDF"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "nav_main": "Main",
+    "nav": {
+      "screenshots": "Screenshots",
+      "how": "How it works",
+      "guides": "Guides",
+      "faq": "FAQ"
+    },
+    "get_app": "Get the app",
+    "badge_alt": "Download on the App Store",
+    "badge_label": "Download CV Builder on the App Store",
+    "sticky_sub": "4.8★ · Free on the App Store",
+    "sticky_btn": "Get",
+    "inline_cta_1": "Skip the formatting — build it in CV Builder.",
+    "inline_cta_2": "Ready? Make yours on your iPhone now.",
+    "inline_cta_sub": "4.8★ from 148 ratings · iPhone &amp; iPad · Free to download",
+    "aside_sub": "100+ templates · Cover letters · PDF export · 4.8★",
+    "updated": "Updated",
+    "by_team": "By the CV Builder team",
+    "quick_answer": "Quick answer",
+    "on_this_page": "On this page",
+    "faq_heading": "Frequently asked questions",
+    "related_heading": "Related guides",
+    "read_guide": "Read guide"
   },
   "hero": {
-    "logo_alt": "CV Builder App - Professional Resume and CV Creator Logo",
-    "logo_text": "CV Builder",
-    "title": "CV Builder - Create Professional Resumes & CVs in Minutes",
-    "subtitle": "Best CV Builder App for iPhone and iPad",
-    "subheadline": "Create a polished resume in minutes with 100+ templates, writing guidance, and one-tap PDF export. Customize sections, style, and layout on iPhone or iPad, then share a job-ready CV with confidence.",
-    "cta_url": "https://apps.apple.com/app/id1630645768",
-    "download_text": "Download CV Builder App",
-    "download_alt": "Download CV Builder App on the App Store",
-    "qr_alt": "Scan QR code to download CV Builder App",
-    "qr_cta_text": "Scan with your phone to download",
-    "learn_more_text": "Learn More About CV Builder",
-    "phone_text": "Tap to create your professional CV resume"
+    "eyebrow": "Resume builder app for iPhone &amp; iPad",
+    "h1": "Make a job-ready resume <em>on your iPhone</em> in minutes",
+    "lede": "CV Builder is the CV maker that does the formatting for you: 100+ professional templates, guided sections, matching cover letters and one-tap PDF export.",
+    "rating_aria": "Rated 4.8 out of 5 from 148 ratings on the App Store",
+    "rating_text": "4.8 · 148 App Store ratings",
+    "rating_value": "4.8",
+    "see_how": "See how it works",
+    "chips_label": "Highlights",
+    "chips": [
+      "100+ templates",
+      "PDF export",
+      "Cover letters",
+      "Photo &amp; QR code",
+      "Data stays on device"
+    ],
+    "float_pdf": "Resume.pdf",
+    "float_pdf_sub": "Exported in 1 tap",
+    "intent_link": {
+      "guide": "how-to-make-a-resume-on-iphone",
+      "text": "Read the full guide: how to make a resume on iPhone"
+    }
   },
-  "features": {
-    "title": "Why Choose CV Builder? Everything You Need to Create a Standout Resume",
-    "subtitle": "Simple tools and professional templates help you craft a resume employers can review quickly.",
+  "download": {
+    "heading": "Download CV Builder — free on the App Store",
+    "listed": "Listed as “CV Maker - Job Resume Creator” · Professional Templates & PDF",
+    "meta": [
+      "<strong>4.8★</strong> 148 ratings",
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Free</strong> · In-app purchases"
+    ],
+    "icon_alt": "CV Builder app icon",
+    "qr_alt": "QR code to download CV Builder from the App Store",
+    "qr_label": "Scan with iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "Inside the app",
+    "heading": "A resume maker built for your phone",
+    "lede": "From template gallery to finished PDF, every screen is designed for one thumb — no laptop, no formatting headaches.",
+    "aria": "App screenshots, scroll horizontally",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "Quick and Easy CV Creation",
-        "description": "CV Builder's intuitive step-by-step guide helps you build a complete, professional CV resume in just minutes. No formatting headaches or design experience needed—simply fill in your information, choose a CV builder template, and you're ready to apply for jobs. Perfect for both beginners and experienced professionals using our CV builder online.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "100+ resume & CV templates",
+        "text": "Browse professional designs for every industry and career level, then preview any template as a PDF before you commit.",
+        "alt": "CV Builder resume maker app showing a gallery of professional CV templates with Preview PDF buttons on iPhone",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ Professional CV Builder Templates",
-        "description": "Browse CV Builder's extensive collection of CV templates and resume templates designed for different industries, career levels, and job types. Whether you're a recent graduate, mid-level professional, or executive, CV Builder has the perfect CV template. Customize colors, fonts, and layout to match your personal brand and industry standards.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "A finished CV, ready to send",
+        "text": "Photo, contact details, links and a scannable QR code are laid out for you. Tap Download PDF and you are done.",
+        "alt": "Finished curriculum vitae with photo, work experience, skills and LinkedIn QR code created in the CV Builder app",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "Expert Tips and CV Examples",
-        "description": "Get professional guidance from CV Builder on how to write about your work experience, skills, and achievements effectively. Learn what employers are looking for with real CV examples that show you what works. CV Builder's tips help you highlight your strengths and stand out from other candidates.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Matching cover letters",
+        "text": "Write a cover letter in the same app and export it as a PDF that matches your resume.",
+        "alt": "Cover letter creator in the CV Builder app with Download PDF button on iPhone",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "Personalize Your CV Resume",
-        "description": "Make your CV resume unique with CV Builder by adding your professional photo, digital signature, and QR codes that link directly to your LinkedIn profile or online portfolio. These modern touches help you stand out and make it easy for employers to learn more about you.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Every section you need",
+        "text": "Skills, languages, certifications, references, links & QR codes, plus custom sections for anything else.",
+        "alt": "Professional resume builder additional sections: skills, links and QR codes, languages, certifications, references, custom sections",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "Download as High-Quality PDF",
-        "description": "Export your CV resume from CV Builder as a print-ready, high-quality PDF that looks professional on screen and paper. Perfect for emailing to employers, uploading to job sites, or printing for interviews. Your CV will maintain its formatting and professional appearance across all platforms.",
-        "icon": "📄"
-      },
-      {
-        "title": "Cover Letter Builder Included",
-        "description": "Complete your job application with CV Builder's built-in cover letter builder. We provide professional cover letter examples and templates that match your CV resume style. Create matching documents for a complete, cohesive application package that impresses hiring managers.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Guided, easy editor",
+        "text": "Each section shows its completion percentage, and you can keep several resumes for different jobs.",
+        "alt": "Easy resume editor menu with intro, summary, photo, contacts, education and work experience completion percentages",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Frequently Asked Questions About CV Builder",
-    "subtitle": "Everything you need to create a strong, job-ready resume with confidence.",
+  "steps": {
+    "eyebrow": "How it works",
+    "heading": "From blank page to PDF resume in 4 steps",
+    "intro": "The guided editor tells you what each section needs, so you never miss the essentials employers look for.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "What makes CV Builder the best CV builder app?",
-        "answer": "CV Builder stands out as the best CV builder app with 100+ professional CV builder templates, expert writing tips, easy customization options, and seamless PDF export. We've designed CV Builder specifically for iPhone and iPad users who want to create professional resumes quickly and easily using our CV builder online."
+        "name": "Enter your details",
+        "text": "Guided sections — intro, summary, photo, contacts, education, work experience — show what to write and how complete you are."
       },
       {
-        "question": "Can I use CV Builder without design experience?",
-        "answer": "Absolutely! CV Builder is designed for everyone, regardless of design experience. Our step-by-step guide and pre-designed CV builder templates make it easy to create a professional-looking CV resume in minutes. CV Builder online makes the process simple and intuitive."
+        "name": "Add what makes you stand out",
+        "text": "Skills, languages, certifications, references, links & QR codes, signature, or any custom section."
       },
       {
-        "question": "What file format can I download my CV resume in?",
-        "answer": "You can download your CV resume from CV Builder as a high-quality PDF file that's perfect for printing, emailing to employers, or uploading to job application websites. The PDF maintains all formatting and looks professional on any device."
+        "name": "Pick one of 100+ templates",
+        "text": "Switch designs anytime and tap Preview PDF to see your real content in each layout."
       },
       {
-        "question": "Are the CV builder templates suitable for all industries?",
-        "answer": "Yes, CV Builder's collection includes CV templates and resume templates designed for various industries including technology, healthcare, finance, education, marketing, and more. Each CV builder template can be customized to match your specific industry requirements and personal style."
-      },
-      {
-        "question": "Does CV Builder work on both iPhone and iPad?",
-        "answer": "Yes, CV Builder is optimized for both iPhone and iPad devices. You can create and edit your CV resume on any iOS device using CV Builder online, making it convenient to work on your resume wherever you are."
-      },
-      {
-        "question": "What's the difference between CV Builder and other resume builders?",
-        "answer": "CV Builder is the best CV builder app because it combines powerful features with ease of use. Unlike basic resume builders, CV Builder offers 100+ professional CV builder templates, expert tips, CV examples, and seamless PDF export. CV Builder online makes it easy to create professional CV resumes that stand out to employers."
+        "name": "Download PDF and apply",
+        "text": "One tap exports a print-ready PDF. Add a matching cover letter and send both."
       }
     ]
   },
-  "app_info": {
-    "name": "CV Builder",
-    "alternate_name": "Resume Builder",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "USD"
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Resume &amp; CV guides",
+    "lede": "Step-by-step answers to the questions job seekers search for most — each with how to do it in CV Builder.",
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "reading_time": "{n} min read"
+    },
+    "hub": {
+      "title": "Resume & CV Guides: Step-by-Step Help for Job Seekers | CV Builder",
+      "description": "Free step-by-step resume and CV guides: make a resume on iPhone, save as PDF, write a CV, cover letters, ATS tips, summaries, templates and more.",
+      "eyebrow": "Resume &amp; CV guides",
+      "h1": "Resume and CV Guides",
+      "lede": "Practical, step-by-step answers to the questions job seekers actually search — from making a resume on your iPhone to beating applicant tracking systems. Each guide ends with how to do it in CV Builder.",
+      "cta": "Build your resume while you read."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Guides"
+      },
+      {
+        "id": "more",
+        "title": "More guides"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "heading": "Questions about making a resume with CV Builder",
+    "learn_more_label": "Learn more",
+    "learn_more_aria": "Learn more:"
+  },
+  "cta": {
+    "eyebrow": "Your next job starts here",
+    "heading": "Create your resume now — send it today",
+    "text": "Join job seekers who rate CV Builder 4.8★. Download free, pick a template and export your first PDF in minutes."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/app/id1630645768",
-    "cta_text": "Download CV Builder App",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Privacy Policy",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Terms of Use",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Support",
-    "copyright": "© 2025 c-basso. All rights reserved. | CV Builder - Best CV Builder App | Professional Resume Builder & CV Maker"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/app/id1630645768",
-    "text": "📱 Download CV Builder App"
-  },
-  "geo": {
-    "facts": {
-      "title": "Quick Facts",
-      "badge": "Last updated: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "templates"
-        },
-        {
-          "value": "PDF",
-          "label": "PDF export"
-        },
-        {
-          "value": "iPhone + iPad",
-          "label": "mobile devices"
-        },
-        {
-          "value": "17",
-          "label": "languages"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "How CV Builder compares",
-      "subtitle": "A neutral comparison of where a dedicated resume app is stronger and where simpler alternatives may still fit.",
-      "columns": {
-        "category": "Category",
-        "primary": "CV Builder",
-        "secondary": "Document editor",
-        "tertiary": "Template files"
+    "about": "The resume builder and CV maker app for iPhone and iPad. 100+ templates, cover letters and one-tap PDF export. Listed on the App Store as “CV Maker - Job Resume Creator”.",
+    "app_heading": "App",
+    "download": "Download on the App Store",
+    "all_guides": "All guides",
+    "support": "Support",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "languages_heading": "Languages",
+    "copyright": "© {year} c-basso. CV Builder — resume builder &amp; CV maker for iPhone and iPad.",
+    "apple_mark": "App Store is a service mark of Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
       },
-      "rows": [
-        {
-          "label": "Templates included",
-          "primary": "100+",
-          "secondary": "Manual",
-          "tertiary": "Varies"
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Home",
+    "faq": [
+      {
+        "question": "How do I make a resume on my iPhone?",
+        "answer": "Download CV Builder, fill in the guided sections (contacts, summary, experience, education, skills), choose a template and tap Download PDF. Most people finish in 15–30 minutes.",
+        "guide": "how-to-make-a-resume-on-iphone"
+      },
+      {
+        "question": "Is CV Builder free?",
+        "answer": "CV Builder is free to download and comes with a free trial. Premium plans (weekly, monthly, annual or a one-time lifetime option) unlock full access; prices are shown in the app before you buy.",
+        "guide": "cv-maker-app"
+      },
+      {
+        "question": "How do I save my resume as a PDF on iPhone?",
+        "answer": "In CV Builder, tap Preview PDF to check it, then Download PDF to save it to Files or share it by email. The PDF keeps your layout identical on every device.",
+        "guide": "save-resume-as-pdf-on-iphone"
+      },
+      {
+        "question": "Can I write a cover letter in the app?",
+        "answer": "Yes. CV Builder includes a cover letter creator that matches your resume design and exports as PDF.",
+        "guide": "cover-letter-app"
+      },
+      {
+        "question": "Which resume template should I choose?",
+        "answer": "Pick by industry and how you’ll apply: classic single-column for conservative fields and online portals, modern two-column for tech and creative roles. CV Builder has 100+ templates you can preview with your own content.",
+        "guide": "resume-templates"
+      },
+      {
+        "question": "Are CV Builder resumes ATS-friendly?",
+        "answer": "CV Builder exports text-based PDFs with standard section names. For large-company portals, choose a simple single-column template and mirror the job ad’s keywords.",
+        "guide": "ats-friendly-resume"
+      },
+      {
+        "question": "Can I make a resume with no work experience?",
+        "answer": "Yes. Put education first and use custom sections for projects, volunteering or activities — the app’s guided flow makes a strong one-page first resume.",
+        "guide": "resume-with-no-experience"
+      },
+      {
+        "question": "Can I keep different resumes for different jobs?",
+        "answer": "Yes. Store multiple resumes in the app and tailor the summary, skills and bullet order for each type of role.",
+        "guide": "tailor-resume-to-job-description"
+      },
+      {
+        "question": "Can I add a photo, signature or QR code?",
+        "answer": "Yes. CV Builder has Photo and signature options and a Links & QR codes section that turns your LinkedIn or portfolio URL into a scannable code.",
+        "guide": "qr-code-on-resume"
+      },
+      {
+        "question": "What is the difference between a CV and a resume?",
+        "answer": "In the US and Canada a resume is a 1–2 page job document and a CV is a longer academic record; in the UK, Europe and most other countries “CV” means the job document. CV Builder makes both.",
+        "guide": "cv-vs-resume"
+      },
+      {
+        "question": "Does it work on iPad?",
+        "answer": "Yes. CV Builder runs on both iPhone and iPad (iOS 18.6 or later), and the larger iPad screen makes previewing your resume easier.",
+        "guide": "best-resume-builder-app-for-iphone"
+      },
+      {
+        "question": "Is my data private?",
+        "answer": "Your resume data is stored on your device. The App Store privacy label lists only purchases and identifiers, not linked to your identity, and your personal information is not sold.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker - Job Resume Creator",
+          "CV Maker",
+          "Resume Builder"
+        ],
+        "description": "Resume builder and CV maker app for iPhone and iPad with 100+ templates, cover letters and PDF export.",
+        "inLanguage": "en",
+        "installUrl": "https://apps.apple.com/app/id1630645768",
+        "offers": {
+          "priceCurrency": "USD"
         },
-        {
-          "label": "Mobile workflow",
-          "primary": "iPhone + iPad",
-          "secondary": "Generic",
-          "tertiary": "Depends on file"
-        },
-        {
-          "label": "PDF export",
-          "primary": "Included",
-          "secondary": "Depends on editor",
-          "tertiary": "Depends on source"
-        },
-        {
-          "label": "Cover letters",
-          "primary": "Included",
-          "secondary": "Separate",
-          "tertiary": "Separate"
-        },
-        {
-          "label": "Best fit",
-          "primary": "Fast end-to-end creation",
-          "secondary": "Editing an existing document",
-          "tertiary": "Starting from a layout"
-        }
-      ]
+        "featureList": [
+          "100+ resume and CV templates",
+          "Guided step-by-step editor",
+          "One-tap PDF export",
+          "Cover letter creator",
+          "Photo and signature",
+          "Links and QR codes",
+          "Multiple resumes",
+          "On-device data storage"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "Resume builder app for iPhone and iPad, plus free resume and CV guides."
+      }
     }
+  },
+  "llms": {
+    "entity": [
+      "Category: resume builder and CV maker app for iPhone and iPad",
+      "App Store name: CV Maker - Job Resume Creator",
+      "Developer: Vladimir Ivakhnenko",
+      "UI languages: English, Spanish, French, Portuguese, Italian, German, Turkish, Ukrainian, Russian, Dutch",
+      "Pricing: free to download with a free trial; PDF export and all templates are premium"
+    ],
+    "numbers": [
+      "Templates: 100+",
+      "Version: 1.23.0",
+      "Size: 57.9 MB",
+      "Requires: iOS 18.6 or later",
+      "Site languages: 17"
+    ]
   }
 }

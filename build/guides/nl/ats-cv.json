@@ -1,0 +1,75 @@
+{
+  "priority": 12,
+  "en": "ats-friendly-resume",
+  "keyword": "ats cv",
+  "eyebrow": "ATS",
+  "nav_label": "ATS-vriendelijk cv",
+  "cluster": "more",
+  "title": "ATS-vriendelijk cv: zo kom je door de selectiesoftware",
+  "h1": "Een cv dat door ATS-systemen komt",
+  "description": "Veel werkgevers en uitzendbureaus scannen cv’s met een ATS. Zo werkt die software en met deze checklist voor opmaak, kernwoorden en bestandstype kom je erdoor.",
+  "card_summary": "Hoe ATS leest en een checklist voor opmaak en kernwoorden.",
+  "lede": "Voordat een mens je cv leest, doet software dat vaak al. Zorg dat die je gegevens goed kan uitlezen.",
+  "tldr": [
+    "Standaardkopjes: Werkervaring, Opleiding, Vaardigheden.",
+    "PDF met echte tekst of Word.",
+    "Kernwoorden uit de vacature.",
+    "Geen tabellen of tekst in afbeeldingen."
+  ],
+  "sections": [
+    {
+      "id": "checklist",
+      "heading": "Checklist",
+      "html": "<ul><li>Eén kolom.</li><li>Standaardlettertype.</li><li>Datums consequent (jan 2023 – heden).</li><li>Afkortingen voluit: SEO (zoekmachineoptimalisatie).</li><li>Bestandsnaam: Voornaam-Achternaam-CV.pdf.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "mythes",
+      "heading": "Mythes",
+      "html": "<p>Kernwoorden in witte tekst verstoppen valt op zodra een recruiter kijkt. Gebruik ze gewoon in je ervaring.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Een ATS-vriendelijk cv in CV Builder",
+    "intro": "Kies een eenvoudig sjabloon: de PDF bevat echte tekst die ATS-systemen kunnen lezen.",
+    "outro": "PDF-export hoort bij premium (met gratis proefperiode). Geen enkele app kan garanderen dat je door een specifiek ATS komt.",
+    "items": [
+      {
+        "name": "Eenvoudig sjabloon",
+        "text": "Eén kolom."
+      },
+      {
+        "name": "Standaardsecties",
+        "text": "Duidelijke kopjes."
+      },
+      {
+        "name": "Kernwoorden",
+        "text": "Uit de vacaturetekst."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "Met echte tekst."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Kant-en-klaar cv met foto, werkervaring, vaardigheden en QR-code gemaakt in de CV Builder-app"
+  },
+  "faq": [
+    {
+      "question": "Kan een ATS een PDF lezen?",
+      "answer": "Een PDF met echte tekst meestal wel. Vraagt de vacature om Word, volg dat."
+    },
+    {
+      "question": "Heeft een foto invloed op ATS?",
+      "answer": "De software leest de foto niet; hij neemt alleen ruimte in."
+    }
+  ],
+  "related": [
+    "cv-aanpassen-vacature",
+    "cv-voorbeeld-sjablonen",
+    "cv-opslaan-als-pdf"
+  ]
+}

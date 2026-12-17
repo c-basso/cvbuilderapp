@@ -1,0 +1,89 @@
+{
+  "priority": 14,
+  "en": "ats-friendly-resume",
+  "keyword": "currículo ATS",
+  "eyebrow": "Portais de emprego",
+  "nav_label": "Currículo ATS",
+  "cluster": "more",
+  "title": "Currículo ATS: como passar nos sistemas de recrutamento",
+  "h1": "Como fazer um currículo compatível com ATS",
+  "description": "O que lê um sistema ATS, regras de formatação para o CV ser bem interpretado, como usar as palavras-chave do anúncio e checklist antes de enviar.",
+  "card_summary": "Formatação e palavras-chave para os portais lerem bem o seu CV.",
+  "lede": "Muitas empresas recebem candidaturas através de um sistema de recrutamento (ATS). Este extrai o texto do CV e permite pesquisar por palavras-chave. O objetivo: facilitar a extração e conter as palavras certas.",
+  "tldr": [
+    "PDF com texto real (ou .docx se pedido), nunca digitalizações.",
+    "Títulos padrão: Perfil, Experiência, Educação, Competências.",
+    "Palavras exatas do anúncio.",
+    "Nada de informação essencial só em imagens."
+  ],
+  "sections": [
+    {
+      "id": "como-le",
+      "heading": "Como um ATS lê o currículo",
+      "html": "<p>O sistema converte o ficheiro em texto, reconhece secções pelos títulos e guarda funções, datas, competências e formação. O recrutador filtra depois («Excel» E «controller»). Texto ilegível ou títulos criativos = fora dos resultados.</p>",
+      "cta_after": true
+    },
+    {
+      "id": "regras",
+      "heading": "Regras de formatação",
+      "html": "<ul><li>Fontes padrão, texto real.</li><li>Títulos convencionais.</li><li>Datas uniformes: <i>06/2021 – 03/2024</i>.</li><li>Listas simples.</li><li>Contactos no corpo do documento.</li><li>Em grandes portais, modelo de uma coluna.</li></ul>"
+    },
+    {
+      "id": "palavras",
+      "heading": "Usar bem as palavras-chave",
+      "html": "<ol><li>Copie o anúncio e marque função, competências, ferramentas, certificados.</li><li>Use a mesma redação.</li><li>Ponha a função no perfil.</li><li>Prove as competências na experiência.</li><li>Nada de palavras escondidas a branco.</li></ol>"
+    },
+    {
+      "id": "checklist",
+      "heading": "Checklist antes de enviar",
+      "html": "<ul><li>☐ O texto do PDF seleciona-se?</li><li>☐ Títulos padrão.</li><li>☐ A função aparece pelo menos uma vez.</li><li>☐ As 5 competências-chave estão lá.</li><li>☐ Ficheiro: Nome-Apelido-CV.pdf.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Um currículo compatível com ATS no CV Builder",
+    "intro": "O CV Builder exporta PDF com texto real e secções convencionais.",
+    "outro": "Uma versão por tipo de função: <a href=\"/pt/guias/adaptar-curriculo-a-vaga/\">adaptar o currículo</a>.",
+    "items": [
+      {
+        "name": "Preencha as secções padrão",
+        "text": "Resumo, Experiência de trabalho, Educação, Habilidades."
+      },
+      {
+        "name": "Inclua as palavras-chave",
+        "text": "Em Habilidades e na experiência."
+      },
+      {
+        "name": "Escolha um modelo simples",
+        "text": "Uma coluna é o mais seguro."
+      },
+      {
+        "name": "Descarregue e teste o PDF",
+        "text": "Tente selecionar o texto."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/pt/screenshot-4.webp",
+    "alt": "Secções adicionais do currículo: habilidades, links e códigos QR, línguas, certificados, recomendações e secções personalizadas"
+  },
+  "faq": [
+    {
+      "question": "O que é um currículo ATS?",
+      "answer": "Um CV com formatação e palavras-chave pensadas para ser lido corretamente pelos sistemas de recrutamento."
+    },
+    {
+      "question": "Os ATS leem PDF?",
+      "answer": "A maioria dos sistemas modernos lê PDF com texto real. Se pedirem Word, envie .docx."
+    },
+    {
+      "question": "CV em duas colunas passa nos ATS?",
+      "answer": "Muitas vezes sim, mas uma coluna é a opção mais segura."
+    }
+  ],
+  "related": [
+    "adaptar-curriculo-a-vaga",
+    "modelos-de-curriculo",
+    "curriculo-pdf-iphone"
+  ]
+}

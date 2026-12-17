@@ -1,0 +1,79 @@
+{
+  "priority": 4,
+  "keyword": "cv tiếng anh",
+  "eyebrow": "Tiếng Anh",
+  "nav_label": "CV tiếng Anh",
+  "cluster": "main",
+  "title": "Cách viết CV tiếng Anh: tiêu đề mục, mẫu câu và ví dụ",
+  "h1": "Cách viết CV tiếng Anh chuẩn",
+  "description": "Cách viết CV tiếng Anh cho công ty nước ngoài: tiêu đề các mục, động từ mô tả thành tích, cách ghi ngày tháng và bằng cấp, cùng các lỗi dịch hay gặp.",
+  "card_summary": "Tiêu đề mục, động từ và cách ghi ngày tháng.",
+  "lede": "Nhiều vị trí ở Việt Nam yêu cầu CV tiếng Anh. Đừng dịch từng chữ — hãy dùng tiêu đề và cách diễn đạt chuẩn.",
+  "tldr": [
+    "Tiêu đề: Summary, Work Experience, Education, Skills, Languages.",
+    "Thành tích bắt đầu bằng động từ: Led, Increased, Reduced.",
+    "Ngày tháng: Jan 2023 – Present.",
+    "CV cho Mỹ/Anh: không ảnh, không ngày sinh."
+  ],
+  "sections": [
+    {
+      "id": "tieu-de",
+      "heading": "Tiêu đề các mục",
+      "html": "<table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Mục tiêu nghề nghiệp / tóm tắt</td><td>Career Objective / Summary</td></tr><tr><td>Kinh nghiệm làm việc</td><td>Work Experience</td></tr><tr><td>Học vấn</td><td>Education</td></tr><tr><td>Kỹ năng</td><td>Skills</td></tr><tr><td>Ngoại ngữ</td><td>Languages</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "mau-cau",
+      "heading": "Mẫu câu",
+      "html": "<ul><li><i>Increased online sales by 35% in one year.</i></li><li><i>Led a team of 5 staff at the Ho Chi Minh City branch.</i></li><li><i>Reduced customer response time by 40%.</i></li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "bang-cap",
+      "heading": "Bằng cấp bằng tiếng Anh",
+      "html": "<p>Cử nhân — <i>Bachelor’s degree</i>, thạc sĩ — <i>Master’s degree</i>, tốt nghiệp loại giỏi — <i>graduated with Very Good distinction</i>, GPA ghi theo thang 4 hoặc 10.</p>"
+    }
+  ],
+  "steps": {
+    "heading": "Tạo CV tiếng Anh với CV Builder",
+    "intro": "Giao diện ứng dụng và tiêu đề trong mẫu đều bằng tiếng Anh — rất phù hợp để làm CV tiếng Anh.",
+    "outro": "Xuất PDF thuộc gói premium (có dùng thử miễn phí).",
+    "items": [
+      {
+        "name": "Chọn mẫu",
+        "text": "Gọn, dễ đọc."
+      },
+      {
+        "name": "Nhập nội dung tiếng Anh",
+        "text": "Động từ và số liệu."
+      },
+      {
+        "name": "Preview PDF",
+        "text": "Kiểm tra trình bày."
+      },
+      {
+        "name": "Download PDF",
+        "text": "Sẵn sàng ứng tuyển."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV tiếng Anh hoàn chỉnh có ảnh, kinh nghiệm, kỹ năng và mã QR trong ứng dụng CV Builder"
+  },
+  "faq": [
+    {
+      "question": "CV hay resume?",
+      "answer": "Châu Âu và Anh dùng CV, Mỹ dùng resume. Ở Việt Nam hai từ thường dùng như nhau."
+    },
+    {
+      "question": "Có nên có cả bản tiếng Việt và tiếng Anh?",
+      "answer": "Nên. Trong ứng dụng bạn lưu được nhiều CV."
+    }
+  ],
+  "related": [
+    "cv-cong-ty-nuoc-ngoai",
+    "muc-tieu-nghe-nghiep",
+    "cv-va-resume"
+  ]
+}

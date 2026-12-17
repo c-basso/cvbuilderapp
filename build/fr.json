@@ -1,195 +1,375 @@
 {
   "meta": {
-    "lang": "fr",
-    "title": "CV Designer Gratuit - Créer un CV Professionnel | CV Designer France Travail | 100+ Modèles CV",
-    "description": "Créez un CV professionnel avec plus de 100 modèles, des conseils d'experts et l'export PDF sur iPhone et iPad.",
-    "keywords": "cv designer, cv designer gratuit, cv designer france travail, france travail, mon cv, mon cv designer, cv designer pole emploi, pole emploi, lettre de motivation, cv designr, cvdesignr, cv designer mon compte, cv designer connexion, exemple cv, cv design, cv en ligne, cv gratuit, ats, jobteaser, france travail mon compte, créer cv, modèle cv, template cv, cv professionnel, cv pdf, cv builder",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/fr/",
-    "og_title": "CV Designer Gratuit - Créer un CV Professionnel | CV Designer France Travail",
-    "og_description": "CV Designer Gratuit - la meilleure application pour créer un CV professionnel. Plus de 100 modèles CV, conseils d'experts et export PDF pour iPhone et iPad.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "Faire un CV sur iPhone — application CV | 100+ modèles, PDF",
+    "description": "Faites votre CV sur téléphone en 15 minutes : plus de 100 modèles, rubriques guidées, photo et QR code, lettre de motivation et export PDF.",
+    "og_title": "CV Builder — l’application pour créer votre CV sur iPhone",
+    "twitter_title": "CV Builder — l’application pour créer votre CV sur iPhone",
     "og_locale": "fr_FR",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/fr/",
-    "twitter_title": "CV Designer Gratuit - Créer un CV Professionnel | CV Designer France Travail",
-    "twitter_description": "CV Designer Gratuit - la meilleure application pour créer un CV professionnel. Créez votre CV designer gratuitement. 100+ modèles CV, conseils d'experts et export PDF. Mon CV designer en quelques minutes.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/fr/",
-    "geo_region": "FR",
-    "geo_placename": "France"
+    "preload_image": "/assets/appstore/fr/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/fr/app/id1630645768",
+    "badge": "/assets/images/download-fr.svg",
+    "name": "Créateur de CV Pro",
+    "subtitle": "Modèles & Lettre Motivation"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "nav_main": "Menu principal",
+    "nav": {
+      "screenshots": "Captures",
+      "how": "Fonctionnement",
+      "guides": "Guides",
+      "faq": "FAQ"
+    },
+    "get_app": "Télécharger",
+    "badge_alt": "Télécharger dans l’App Store",
+    "badge_label": "Télécharger CV Builder dans l’App Store",
+    "sticky_sub": "Gratuit sur l’App Store",
+    "sticky_btn": "Obtenir",
+    "inline_cta_1": "Oubliez la mise en page : créez-le dans CV Builder.",
+    "inline_cta_2": "Prêt ? Faites votre CV sur iPhone maintenant.",
+    "inline_cta_sub": "100+ modèles · iPhone et iPad · Téléchargement gratuit",
+    "aside_sub": "100+ modèles · Lettre de motivation · PDF",
+    "updated": "Mis à jour le",
+    "by_team": "L’équipe CV Builder",
+    "quick_answer": "En bref",
+    "on_this_page": "Sommaire",
+    "faq_heading": "Questions fréquentes",
+    "related_heading": "À lire aussi",
+    "read_guide": "Lire le guide"
   },
   "hero": {
-    "logo_alt": "CV Designer App - Logo Application Professionnelle pour Créer un CV",
-    "logo_text": "CV Designer",
-    "title": "CV Designer Gratuit - Créez votre CV Professionnel en Minutes",
-    "subtitle": "Meilleure Application CV Designer pour iPhone et iPad",
-    "subheadline": "Créez un CV professionnel en quelques minutes avec plus de 100 modèles, des conseils de rédaction clairs et un export PDF de qualité. Personnalisez facilement le design sur iPhone ou iPad et partagez un CV prêt à l'envoi.",
-    "cta_url": "https://apps.apple.com/fr/app/id1630645768",
-    "download_text": "Télécharger l'Application CV Designer",
-    "download_alt": "Télécharger CV Designer sur l'App Store",
-    "qr_alt": "Scannez le code QR pour télécharger l'application CV Designer",
-    "qr_cta_text": "Scannez avec votre téléphone pour télécharger",
-    "learn_more_text": "En Savoir Plus sur CV Designer",
-    "phone_text": "Appuyez pour créer votre CV professionnel"
+    "eyebrow": "Application CV pour iPhone et iPad",
+    "h1": "Faites votre CV <em>sur iPhone</em> en 15 minutes",
+    "lede": "CV Builder est l’application qui met votre CV en page pour vous : plus de 100 modèles professionnels, rubriques guidées, lettre de motivation assortie et export PDF en un geste.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "Comment ça marche",
+    "chips_label": "Fonctionnalités",
+    "chips": [
+      "100+ modèles",
+      "Export PDF",
+      "Lettre de motivation",
+      "Photo et QR code",
+      "Données sur l’appareil"
+    ],
+    "float_pdf": "CV.pdf",
+    "float_pdf_sub": "Prêt en 1 geste",
+    "intent_link": {
+      "guide": "faire-un-cv-sur-iphone",
+      "text": "Guide complet : faire un CV sur iPhone"
+    }
   },
-  "features": {
-    "title": "Pourquoi Choisir CV Designer Gratuit ? Tout ce dont Vous Avez Besoin pour Créer un CV qui Marque",
-    "subtitle": "Des outils simples et des modèles professionnels vous aident à créer un CV clair et convaincant pour les recruteurs.",
+  "download": {
+    "heading": "Téléchargez CV Builder gratuitement sur l’App Store",
+    "listed": "Sur l’App Store : « Créateur de CV Pro » · Modèles & Lettre Motivation",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Gratuit</strong> · achats intégrés",
+      "<strong>9</strong> langues dans l’app"
+    ],
+    "icon_alt": "Icône de l’application CV Builder",
+    "qr_alt": "QR code pour télécharger CV Builder sur l’App Store",
+    "qr_label": "Scannez avec l’iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "Dans l’application",
+    "heading": "Un créateur de CV pensé pour le téléphone",
+    "lede": "De la galerie de modèles au PDF final, tout se fait d’une main — sans ordinateur et sans prise de tête avec la mise en page.",
+    "aria": "Captures de l’application, faites défiler horizontalement",
+    "dir": "/assets/appstore/fr/",
     "items": [
       {
-        "title": "Création de CV Rapide et Facile",
-        "description": "Le guide intuitif étape par étape de CV Designer Gratuit vous aide à créer un CV professionnel complet en quelques minutes seulement. Pas besoin de vous préoccuper du formatage ou d'avoir de l'expérience en design - remplissez simplement vos informations, choisissez un modèle CV, et vous êtes prêt à postuler. Parfait pour les débutants et les professionnels expérimentés utilisant notre CV designer en ligne. Créez votre CV designer gratuitement avec France Travail. Mon CV designer en quelques clics.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "Plus de 100 modèles de CV",
+        "text": "Des designs professionnels pour chaque secteur et niveau. Ouvrez-les en « Aperçu PDF » avant de choisir.",
+        "alt": "Application pour faire un CV sur iPhone : galerie de plus de 100 modèles de CV avec boutons Aperçu PDF",
+        "src": "/assets/appstore/fr/screenshot-1.webp",
+        "src_sm": "/assets/appstore/fr/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ Modèles CV Professionnels",
-        "description": "Parcourez la vaste collection de modèles CV de CV Designer Gratuit conçus pour différents secteurs, niveaux de carrière et types d'emplois. Que vous soyez un jeune diplômé, un professionnel de niveau intermédiaire ou un cadre, CV Designer Gratuit a le modèle CV parfait. Personnalisez les couleurs, les polices et la mise en page pour correspondre à votre marque personnelle et aux normes de l'industrie. Compatible avec les formats France Travail et Pôle Emploi. CV designer pole emploi optimisé.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Un CV prêt à envoyer",
+        "text": "Photo, coordonnées, liens et code QR sont déjà en place. Touchez « Télécharger PDF » et c’est fini.",
+        "alt": "CV terminé avec photo, expérience, compétences et code QR créé avec l’application CV Builder",
+        "src": "/assets/appstore/fr/screenshot-2.webp",
+        "src_sm": "/assets/appstore/fr/screenshot-2-sm.webp"
       },
       {
-        "title": "Conseils d'Experts et Exemples de CV",
-        "description": "Obtenez des conseils professionnels de CV Designer Gratuit sur la façon de rédiger efficacement votre expérience professionnelle, vos compétences et vos réalisations. Découvrez ce que recherchent les employeurs avec de vrais exemples de CV qui vous montrent ce qui fonctionne. Les conseils de CV Designer Gratuit vous aident à mettre en valeur vos forces et à vous démarquer des autres candidats. Exemple CV professionnel inclus. CV designer connexion pour synchronisation facile.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Lettre de motivation assortie",
+        "text": "Rédigez votre lettre de motivation dans la même app et exportez-la en PDF, dans le style de votre CV.",
+        "alt": "Créateur de lettre de motivation dans l’application CV Builder avec bouton Télécharger PDF sur iPhone",
+        "src": "/assets/appstore/fr/screenshot-3.webp",
+        "src_sm": "/assets/appstore/fr/screenshot-3-sm.webp"
       },
       {
-        "title": "Personnalisez votre CV Designer",
-        "description": "Rendez votre CV unique avec CV Designer Gratuit en ajoutant votre photo professionnelle, votre signature numérique et des codes QR qui renvoient directement à votre profil LinkedIn ou à votre portfolio en ligne. Ces touches modernes vous aident à vous démarquer et facilitent la tâche des employeurs pour en savoir plus sur vous. CV designer mon compte pour gérer tous vos CV. CV en ligne accessible partout.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Toutes les rubriques utiles",
+        "text": "Compétences, langues, certifications, références, liens et codes QR, et rubriques personnalisées.",
+        "alt": "Rubriques supplémentaires du CV : compétences, liens et codes QR, langues, certifications, références, sections personnalisées",
+        "src": "/assets/appstore/fr/screenshot-4.webp",
+        "src_sm": "/assets/appstore/fr/screenshot-4-sm.webp"
       },
       {
-        "title": "Téléchargement en PDF de Haute Qualité",
-        "description": "Exportez votre CV depuis CV Designer Gratuit comme un PDF de haute qualité prêt à imprimer qui a l'air professionnel à l'écran et sur papier. Parfait pour envoyer par e-mail aux employeurs, télécharger sur les sites d'emploi ou imprimer pour les entretiens. Votre CV conservera son formatage et son apparence professionnelle sur toutes les plateformes. CV designer gratuit avec export PDF. Compatible ATS pour une meilleure visibilité.",
-        "icon": "📄"
-      },
-      {
-        "title": "Créateur de Lettre de Motivation Inclus",
-        "description": "Complétez votre candidature avec le créateur de lettres de motivation intégré de CV Designer Gratuit. Nous fournissons des exemples professionnels de lettres de motivation et des modèles qui correspondent au style de votre CV. Créez des documents assortis pour un dossier de candidature complet et cohérent qui impressionne les recruteurs. Lettre de motivation professionnelle incluse. CV designer gratuit pour candidatures complètes.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Éditeur simple et rapide",
+        "text": "Chaque rubrique affiche son taux de remplissage, et vous pouvez garder plusieurs CV pour différentes offres.",
+        "alt": "Éditeur de CV simple : introduction, à propos, photo, coordonnées, signature, formation et expérience avec pourcentage rempli",
+        "src": "/assets/appstore/fr/screenshot-5.webp",
+        "src_sm": "/assets/appstore/fr/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Questions Fréquentes sur CV Designer Gratuit",
-    "subtitle": "Tout ce qu'il faut pour créer un CV solide et prêt à candidater.",
+  "steps": {
+    "eyebrow": "Fonctionnement",
+    "heading": "Votre CV en PDF en 4 étapes",
+    "intro": "L’éditeur guidé vous indique quoi écrire dans chaque rubrique, pour ne rien oublier de ce que regardent les recruteurs.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Qu'est-ce qui fait de CV Designer Gratuit la meilleure application CV designer ?",
-        "answer": "CV Designer Gratuit se distingue comme la meilleure application CV designer avec plus de 100 modèles CV professionnels, des conseils d'experts pour la rédaction, des options de personnalisation faciles et un export PDF sans faille. Nous avons conçu CV Designer Gratuit spécifiquement pour les utilisateurs d'iPhone et d'iPad qui souhaitent créer des CV professionnels rapidement et facilement en utilisant notre CV designer en ligne. Créez votre CV designer gratuitement avec France Travail. Mon CV designer en quelques minutes. Compatible avec Pôle Emploi et France Travail mon compte."
+        "name": "Saisissez vos informations",
+        "text": "Rubriques guidées — introduction, à propos, photo, coordonnées, formation, expérience — avec le taux de remplissage."
       },
       {
-        "question": "Puis-je utiliser CV Designer Gratuit sans expérience en design ?",
-        "answer": "Absolument ! CV Designer Gratuit est conçu pour tout le monde, quelle que soit l'expérience en design. Notre guide étape par étape et nos modèles CV prédéfinis facilitent la création d'un CV professionnel en quelques minutes. CV designer en ligne rend le processus simple et intuitif. CV gratuit pour tous les utilisateurs. Exemple CV inclus pour vous guider."
+        "name": "Ajoutez ce qui vous distingue",
+        "text": "Compétences, langues, certifications, références, liens et codes QR, signature ou rubriques personnalisées."
       },
       {
-        "question": "Dans quel format de fichier puis-je télécharger mon CV ?",
-        "answer": "Vous pouvez télécharger votre CV depuis CV Designer Gratuit comme un fichier PDF de haute qualité qui est parfait pour l'impression, l'envoi par e-mail aux employeurs ou le téléchargement sur les sites de candidature. Le PDF conserve tout le formatage et a l'air professionnel sur n'importe quel appareil. CV designer gratuit avec export PDF. Compatible avec les systèmes ATS pour une meilleure visibilité."
+        "name": "Choisissez parmi 100+ modèles",
+        "text": "Changez de design à tout moment et touchez « Aperçu PDF » pour voir votre vrai contenu."
       },
       {
-        "question": "Les modèles CV sont-ils adaptés à tous les secteurs ?",
-        "answer": "Oui, la collection de CV Designer Gratuit comprend des modèles CV conçus pour divers secteurs, notamment la technologie, la santé, la finance, l'éducation, le marketing et plus encore. Chaque modèle CV peut être personnalisé pour correspondre à vos exigences spécifiques du secteur et à votre style personnel. Compatible avec les formats France Travail et Pôle Emploi. CV designer pole emploi optimisé. CV design professionnel pour tous les secteurs."
-      },
-      {
-        "question": "CV Designer Gratuit fonctionne-t-il sur iPhone et iPad ?",
-        "answer": "Oui, CV Designer Gratuit est optimisé pour les appareils iPhone et iPad. Vous pouvez créer et modifier votre CV sur n'importe quel appareil iOS en utilisant CV designer en ligne, ce qui rend pratique de travailler sur votre CV où que vous soyez. CV designer connexion pour synchronisation facile. CV en ligne accessible partout. Mon CV designer toujours à portée de main."
-      },
-      {
-        "question": "Quelle est la différence entre CV Designer Gratuit et les autres créateurs de CV ?",
-        "answer": "CV Designer Gratuit est la meilleure application CV designer car elle combine des fonctionnalités puissantes avec la facilité d'utilisation. Contrairement aux créateurs de CV basiques, CV Designer Gratuit offre plus de 100 modèles CV professionnels, des conseils d'experts, des exemples de CV et un export PDF sans faille. CV designer en ligne facilite la création de CV professionnels qui se démarquent auprès des employeurs. Compatible avec France Travail, Pôle Emploi et Jobteaser. CV gratuit avec toutes les fonctionnalités. CV designer mon compte pour gérer tous vos CV."
+        "name": "Téléchargez le PDF et postulez",
+        "text": "Un geste et votre PDF est prêt à envoyer ou imprimer. Ajoutez une lettre de motivation assortie."
       }
     ]
   },
-  "app_info": {
-    "name": "CV Designer",
-    "alternate_name": "Générateur de CV",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "EUR"
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Guides pour réussir votre CV",
+    "lede": "Des réponses pas à pas aux questions les plus recherchées, et comment faire dans CV Builder.",
+    "labels": {
+      "home": "Accueil",
+      "guides": "Guides",
+      "reading_time": "{n} min de lecture"
+    },
+    "hub": {
+      "title": "Guides CV : comment faire un CV, exemples et modèles | CV Builder",
+      "description": "Guides pas à pas : faire un CV sur téléphone, l’enregistrer en PDF, phrase d’accroche, compétences, lettre de motivation, CV étudiant et CV en anglais.",
+      "eyebrow": "Guides CV",
+      "h1": "Guides : comment faire un CV",
+      "lede": "Des réponses pas à pas aux questions que se posent les candidats : du CV sur iPhone à la phrase d’accroche, en passant par les logiciels ATS. Chaque guide se termine par la marche à suivre dans CV Builder.",
+      "cta": "Créez votre CV pendant votre lecture."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Guides"
+      },
+      {
+        "id": "more",
+        "title": "Autres guides"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "heading": "Questions fréquentes sur la création de CV",
+    "learn_more_label": "En savoir plus",
+    "learn_more_aria": "En savoir plus :"
+  },
+  "cta": {
+    "eyebrow": "Votre prochain poste commence ici",
+    "heading": "Créez votre CV maintenant, postulez aujourd’hui",
+    "text": "Téléchargez CV Builder gratuitement, choisissez un modèle et exportez votre premier PDF en quelques minutes."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/fr/app/id1630645768",
-    "cta_text": "Télécharger l'Application CV Designer",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Politique de Confidentialité",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Conditions d'Utilisation",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Support",
-    "copyright": "© 2025 c-basso. Tous droits réservés. | CV Designer Gratuit - Meilleure Application CV Designer | Créateur de CV Professionnel | CV Designer France Travail | Mon CV Designer"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/fr/app/id1630645768",
-    "text": "📱 Télécharger l'Application CV Designer"
-  },
-  "geo": {
-    "facts": {
-      "title": "Points clés",
-      "badge": "Dernière mise à jour : 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "modèles"
-        },
-        {
-          "value": "PDF",
-          "label": "export PDF"
-        },
-        {
-          "value": "iPhone et iPad",
-          "label": "appareils mobiles"
-        },
-        {
-          "value": "17",
-          "label": "langues"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Comment CV Builder se compare",
-      "subtitle": "Comparaison neutre des cas où une app dédiée est plus forte et de ceux où des alternatives plus simples peuvent suffire.",
-      "columns": {
-        "category": "Catégorie",
-        "primary": "CV Builder",
-        "secondary": "Éditeur de documents",
-        "tertiary": "Fichiers de modèles"
+    "about": "L’application pour faire votre CV sur iPhone et iPad : plus de 100 modèles, lettres de motivation et export PDF en un geste. Sur l’App Store : « Créateur de CV Pro ».",
+    "app_heading": "Application",
+    "download": "Télécharger dans l’App Store",
+    "all_guides": "Tous les guides",
+    "support": "Assistance",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "languages_heading": "Langues",
+    "copyright": "© {year} c-basso. CV Builder — application pour créer un CV sur iPhone et iPad.",
+    "apple_mark": "App Store est une marque de service d’Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Modèles inclus",
-          "primary": "100+",
-          "secondary": "Manuel",
-          "tertiary": "Variable"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Accueil",
+    "faq": [
+      {
+        "question": "Comment faire un CV sur son téléphone ?",
+        "answer": "Téléchargez CV Builder, remplissez les rubriques guidées (coordonnées, à propos, expérience, formation, compétences), choisissez un modèle et touchez « Télécharger PDF ». Comptez 15 à 30 minutes.",
+        "guide": "faire-un-cv-sur-iphone"
+      },
+      {
+        "question": "Peut-on créer un CV gratuitement ?",
+        "answer": "CV Builder se télécharge gratuitement et propose un essai gratuit. L’accès complet à tous les modèles passe par un abonnement ou un achat unique à vie ; les prix s’affichent dans l’app avant tout paiement.",
+        "guide": "creer-un-cv-gratuit"
+      },
+      {
+        "question": "Comment enregistrer son CV en PDF sur iPhone ?",
+        "answer": "Dans CV Builder, ouvrez « Aperçu PDF », vérifiez, puis touchez « Télécharger PDF » pour l’enregistrer dans Fichiers ou l’envoyer par e-mail.",
+        "guide": "cv-en-pdf-iphone"
+      },
+      {
+        "question": "Que mettre dans la phrase d’accroche du CV ?",
+        "answer": "2 à 4 phrases : votre métier et votre expérience, votre meilleure réussite chiffrée et ce que vous apporterez. Dans l’app, c’est la rubrique « À propos ».",
+        "guide": "accroche-cv"
+      },
+      {
+        "question": "Quelles compétences mettre sur un CV ?",
+        "answer": "6 à 10 compétences techniques tirées de l’offre, plus 2 ou 3 savoir-être prouvés par des exemples.",
+        "guide": "competences-cv"
+      },
+      {
+        "question": "Peut-on rédiger une lettre de motivation dans l’app ?",
+        "answer": "Oui. CV Builder comprend un créateur de lettre de motivation au design assorti à votre CV, exportable en PDF.",
+        "guide": "lettre-de-motivation"
+      },
+      {
+        "question": "Comment faire un CV sans expérience ?",
+        "answer": "Mettez la formation en premier et ajoutez stages, projets ou bénévolat via les rubriques personnalisées. Une page suffit.",
+        "guide": "cv-sans-experience"
+      },
+      {
+        "question": "Quel modèle de CV choisir ?",
+        "answer": "Classique à une colonne pour la banque, le droit ou la fonction publique ; moderne avec couleur pour le numérique, le marketing ou le design. Plus de 100 modèles à prévisualiser avec vos données.",
+        "guide": "modele-de-cv"
+      },
+      {
+        "question": "Mon CV passera-t-il les logiciels ATS ?",
+        "answer": "CV Builder exporte des PDF avec du vrai texte et des rubriques standard. Pour les grands portails, choisissez un modèle simple et reprenez les mots-clés de l’offre.",
+        "guide": "cv-ats"
+      },
+      {
+        "question": "Peut-on garder plusieurs CV pour différentes offres ?",
+        "answer": "Oui. Gardez un CV par type de poste et adaptez l’accroche, les compétences et l’ordre des réalisations.",
+        "guide": "adapter-son-cv-a-une-offre"
+      },
+      {
+        "question": "Faut-il mettre une photo sur son CV ?",
+        "answer": "En France c’est facultatif mais courant ; au Royaume-Uni et aux États-Unis, on s’en abstient. L’app propose une rubrique « Photo » et une signature.",
+        "guide": "cv-avec-photo"
+      },
+      {
+        "question": "Où sont stockées mes données ?",
+        "answer": "Les données de votre CV sont stockées sur votre appareil. Le développeur ne vend pas vos informations personnelles.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "Créateur de CV Pro",
+          "CV Maker",
+          "Créateur de CV"
+        ],
+        "description": "Application pour créer un CV sur iPhone et iPad avec plus de 100 modèles, lettres de motivation et export PDF.",
+        "inLanguage": "fr",
+        "installUrl": "https://apps.apple.com/fr/app/id1630645768",
+        "offers": {
+          "priceCurrency": "EUR"
         },
-        {
-          "label": "Parcours mobile",
-          "primary": "iPhone et iPad",
-          "secondary": "Générique",
-          "tertiary": "Dépend du fichier"
-        },
-        {
-          "label": "Export PDF",
-          "primary": "Inclus",
-          "secondary": "Dépend de l'éditeur",
-          "tertiary": "Dépend de la source"
-        },
-        {
-          "label": "Lettres de motivation",
-          "primary": "Inclus",
-          "secondary": "Séparé",
-          "tertiary": "Séparé"
-        },
-        {
-          "label": "Convient le mieux à",
-          "primary": "Créer un CV complet rapidement",
-          "secondary": "Modifier un document existant",
-          "tertiary": "Partir d'une mise en page"
-        }
-      ]
+        "featureList": [
+          "Plus de 100 modèles de CV",
+          "Éditeur guidé pas à pas",
+          "Export PDF en un geste",
+          "Lettre de motivation",
+          "Photo et signature",
+          "Liens et codes QR",
+          "Plusieurs CV",
+          "Données stockées sur l’appareil"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "Application pour faire votre CV sur iPhone et iPad, et guides gratuits pour le rédiger."
+      }
     }
   }
 }

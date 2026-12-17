@@ -1,23 +1,325 @@
 # CV Builder
 
-> Create a professional resume or CV with 100+ templates, expert writing tips, and PDF export on iPhone and iPad.
+> Make a job-ready resume or CV on your iPhone in minutes: 100+ templates, matching cover letters, photo & QR code, one-tap PDF export. Rated 4.8★.
 
-## Main Sections
-- [Home](https://cvbuilderapp.com/): Main landing page for the app and feature overview
-- [FAQ](https://cvbuilderapp.com/#faq): Answers to common questions about features, devices, and PDF export
-- [Localized Pages](https://cvbuilderapp.com/): Language-specific landing pages for supported markets
+## Entity snapshot
+- Name: CV Builder
+- Category: resume builder and CV maker app for iPhone and iPad
+- App Store name: CV Maker - Job Resume Creator
+- Developer: Vladimir Ivakhnenko
+- UI languages: English, Spanish, French, Portuguese, Italian, German, Turkish, Ukrainian, Russian, Dutch
+- Pricing: free to download with a free trial; PDF export and all templates are premium
+- App Store listing: https://apps.apple.com/app/id1630645768
+- App Store id: 1630645768
 
-## Key Facts
-- Product type: Resume builder and CV builder app for iPhone and iPad
-- Templates: 100+ resume and CV templates
-- Export: High-quality PDF export
-- Current version: 1.20.11
-- App Store ID: 1630645768
-- Supported languages: 17
-- Feature coverage: 6+ highlighted features
-- Last updated: 2026-10-04
+## By the numbers
+- Templates: 100+
+- Version: 1.23.0
+- Size: 57.9 MB
+- Requires: iOS 18.6 or later
+- Site languages: 17
+- App Store rating: 4.8 out of 5 from 148 ratings
+- Public website: https://cvbuilderapp.com/
+- Last website build date: 2026-12-17
 
-## Language Pages
+## Main sections
+- [Home](https://cvbuilderapp.com/): Product overview, how it works, FAQ, and App Store link
+- [FAQ](https://cvbuilderapp.com/#faq): Direct answers to common product questions
+- [Guides](https://cvbuilderapp.com/guides/): Step-by-step how-to articles, one per use case
+- [Privacy policy](https://cvbuilderapp.com/privacy.html): Data and privacy details
+- [Terms of service](https://cvbuilderapp.com/terms.html): Legal terms
+
+## How-to guides (English)
+- [All guides](https://cvbuilderapp.com/guides/)
+- [How to Make a Resume on iPhone in 15 Minutes](https://cvbuilderapp.com/guides/how-to-make-a-resume-on-iphone/): Make a professional resume on your iPhone: what to prepare, which app to use, how to format it, and how to export a PDF you can send today. Step-by-step guide.
+- [How to Save Your Resume as a PDF on iPhone](https://cvbuilderapp.com/guides/save-resume-as-pdf-on-iphone/): Three ways to save a resume as a PDF on iPhone — from a resume app, from Pages or Word, or with the Print trick — and how to send it.
+- [CV Maker App: Create a Professional CV on Your Phone](https://cvbuilderapp.com/guides/cv-maker-app/): How a CV maker app works, what a good CV includes, and how to create and export a professional CV as PDF on iPhone or iPad in minutes. Free to download.
+- [How to Write a Cover Letter on Your iPhone](https://cvbuilderapp.com/guides/cover-letter-app/): Write a cover letter on iPhone: a proven 4-paragraph structure, a copy-ready template, and how to export a PDF that matches your resume.
+- [How to Add a QR Code to Your Resume](https://cvbuilderapp.com/guides/qr-code-on-resume/): Should you put a QR code on your resume? When it helps, what to link (LinkedIn, portfolio, GitHub), where to place it, and how to add a scannable QR code in minutes.
+- [How to Tailor Your Resume to Each Job](https://cvbuilderapp.com/guides/tailor-resume-to-job-description/): A 10-minute, 5-step method to tailor your resume to a job description: match keywords, reorder bullets, rewrite your summary, keep versions.
+- [How to Choose the Best Resume Builder App for iPhone](https://cvbuilderapp.com/guides/best-resume-builder-app-for-iphone/): How to pick the best resume builder app for iPhone and iPad: PDF quality, templates, cover letters, privacy and pricing. An honest 8-point checklist.
+- [How to Write a CV That Gets Interviews](https://cvbuilderapp.com/guides/how-to-write-a-cv/): How to write a CV step by step: the right format, what goes in each section, example bullet points, length rules and common mistakes.
+- [How to Make a Resume With No Work Experience](https://cvbuilderapp.com/guides/resume-with-no-experience/): No job history? Build a strong first resume from education, projects, volunteering and skills. Section-by-section examples for students.
+- [How to Choose a Professional Resume Template](https://cvbuilderapp.com/guides/resume-templates/): How to choose a professional resume template by industry, experience level and how you apply — and preview 100+ resume and CV templates.
+- [Resume Summary Examples (and How to Write Yours)](https://cvbuilderapp.com/guides/resume-summary-examples/): Copy-ready resume summary examples for students, career changers and experienced pros, plus a 3-part formula to write your own.
+- [How to Make an ATS-Friendly Resume](https://cvbuilderapp.com/guides/ats-friendly-resume/): How applicant tracking systems read resumes, formatting rules that keep yours parseable, how to use job-ad keywords, and a quick pre-submit checklist.
+- [CV vs Resume: What’s the Difference?](https://cvbuilderapp.com/guides/cv-vs-resume/): CV vs resume explained: length, content, when to use each, and how the terms differ in the US, UK, Europe and elsewhere. Includes a quick comparison table.
+- [Should You Put a Photo on Your CV?](https://cvbuilderapp.com/guides/cv-with-photo/): Should you put a photo on your CV? Country-by-country norms (US, UK, Germany, France, Spain, Asia), photo tips, and how to add one cleanly.
+
+## How-to guides (Русский)
+- [Русский guides hub](https://cvbuilderapp.com/ru/guides/)
+- [Как создать резюме на айфоне за 15 минут](https://cvbuilderapp.com/ru/guides/kak-sostavit-rezyume-na-iphone/): Как создать и составить резюме на айфоне: что подготовить, какое приложение выбрать, как оформить и сохранить в PDF, чтобы откликнуться на вакансию сегодня.
+- [Как сохранить резюме в PDF на iPhone](https://cvbuilderapp.com/ru/guides/rezyume-v-pdf-na-iphone/): Три способа сделать резюме в формате PDF на айфоне: из приложения, из Pages или Word и через «Печать». Как назвать файл и отправить работодателю.
+- [Конструктор резюме: как создать резюме на телефоне](https://cvbuilderapp.com/ru/guides/konstruktor-rezyume/): Как работает конструктор резюме, что обязательно указать в резюме и как создать и скачать резюме в PDF на iPhone или iPad за несколько минут.
+- [Как написать сопроводительное письмо к резюме](https://cvbuilderapp.com/ru/guides/soprovoditelnoe-pismo/): Структура сопроводительного письма из 4 абзацев, готовый шаблон и пример, а также как оформить письмо в одном стиле с резюме и сохранить в PDF на iPhone.
+- [Как адаптировать резюме под вакансию](https://cvbuilderapp.com/ru/guides/rezyume-pod-vakansiyu/): Пошаговый способ адаптировать резюме под конкретную вакансию: должность и навыки из текста, порядок достижений, раздел «О себе» и отдельные версии резюме.
+- [Как выбрать приложение для создания резюме на iPhone](https://cvbuilderapp.com/ru/guides/prilozhenie-dlya-rezyume/): Чем хорошее приложение для резюме на iPhone и iPad отличается от плохого: PDF, шаблоны, сопроводительные письма, конфиденциальность и цены. Чек-лист из 8 пунктов.
+- [Как правильно составить резюме, чтобы звали на собеседования](https://cvbuilderapp.com/ru/guides/kak-sostavit-rezyume/): Как правильно составить резюме на работу: структура, что писать в каждом разделе, примеры достижений, объём и типичные ошибки. Пошаговая инструкция.
+- [Что написать в резюме о себе: примеры и формула](https://cvbuilderapp.com/ru/guides/o-sebe-v-rezyume/): Готовые примеры раздела «О себе» для студентов, специалистов и тех, кто меняет профессию, плюс простая формула из 3 частей и ошибки, которых стоит избегать.
+- [Ключевые навыки в резюме: что указать и примеры](https://cvbuilderapp.com/ru/guides/klyuchevye-navyki-v-rezyume/): Какие ключевые навыки указать в резюме: профессиональные и личные, как брать их из вакансии, сколько писать и примеры для 8 профессий.
+- [Как составить резюме без опыта работы](https://cvbuilderapp.com/ru/guides/rezyume-bez-opyta-raboty/): Нет опыта работы? Соберите сильное первое резюме из учёбы, проектов, стажировок и волонтёрства. Примеры для студентов и выпускников по разделам.
+- [Как выбрать шаблон резюме](https://cvbuilderapp.com/ru/guides/shablony-rezyume/): Какой шаблон резюме выбрать: подбираем дизайн под сферу, уровень и способ отклика. Ошибки оформления и 100+ шаблонов с предпросмотром на ваших данных.
+- [Как составить резюме на английском языке](https://cvbuilderapp.com/ru/guides/rezyume-na-angliyskom/): Как составить резюме на английском: структура, названия разделов, перевод должностей, форматы дат, примеры фраз и частые ошибки. Плюс как сделать его на iPhone.
+- [Нужно ли фото в резюме и каким оно должно быть](https://cvbuilderapp.com/ru/guides/rezyume-s-foto/): Когда фото в резюме помогает, а когда лучше без него: Россия и СНГ, Европа, США. Требования к фото и как добавить фото и подпись в резюме на iPhone.
+- [CV и резюме: в чём разница](https://cvbuilderapp.com/ru/guides/cv-i-rezyume-raznica/): Чем CV отличается от резюме: объём, содержание, когда что использовать. Как понимают CV в России, Европе и США — с понятной таблицей сравнения.
+
+## How-to guides (Español)
+- [Español guides hub](https://cvbuilderapp.com/es/guias/)
+- [Cómo hacer un currículum en el celular en 15 minutos](https://cvbuilderapp.com/es/guias/como-hacer-un-curriculum-en-el-celular/): Haz tu currículum desde el móvil: qué preparar, qué app usar, cómo darle formato y cómo guardarlo en PDF para postularte hoy mismo. Guía paso a paso.
+- [Cómo guardar tu currículum en PDF en el iPhone](https://cvbuilderapp.com/es/guias/guardar-curriculum-en-pdf-iphone/): Tres formas de pasar tu currículum a PDF en el iPhone: desde una app de CV, desde Pages o Word y con el truco de Imprimir. Y cómo enviarlo.
+- [Cómo elegir la mejor app para hacer tu currículum en iPhone](https://cvbuilderapp.com/es/guias/app-para-hacer-curriculum/): Qué distingue una buena app para hacer currículum en iPhone y iPad: PDF, plantillas, carta de presentación, privacidad y precios. Checklist honesto de 8 puntos.
+- [Crear un currículum gratis en el móvil: guía práctica](https://cvbuilderapp.com/es/guias/crear-curriculum-gratis/): Cómo crear tu currículum desde el móvil con un creador de CV: qué incluir en cada sección, cómo elegir diseño y cómo descargarlo en PDF. Descarga gratis.
+- [Cómo escribir una carta de presentación que funcione](https://cvbuilderapp.com/es/guias/carta-de-presentacion/): Estructura de 4 párrafos, plantilla lista para copiar y ejemplo de carta de presentación, y cómo crearla con el mismo diseño que tu CV y guardarla en PDF.
+- [Cómo adaptar tu currículum a cada oferta](https://cvbuilderapp.com/es/guias/adaptar-curriculum-a-una-oferta/): Método de 5 pasos para adaptar tu currículum a una oferta de trabajo: palabras clave, orden de logros, perfil profesional y varias versiones del CV.
+- [Cómo hacer un currículum que consiga entrevistas](https://cvbuilderapp.com/es/guias/como-hacer-un-curriculum/): Cómo hacer un currículum vitae paso a paso: formato, qué poner en cada sección, ejemplos de logros, extensión y errores frecuentes. Guía completa.
+- [Perfil profesional del currículum: ejemplos y cómo escribirlo](https://cvbuilderapp.com/es/guias/perfil-profesional-curriculum/): Ejemplos de perfil profesional para currículum listos para adaptar: estudiantes, cambio de sector y perfiles con experiencia, más una fórmula de 3 partes.
+- [CV formato Harvard: qué es y cómo hacerlo](https://cvbuilderapp.com/es/guias/cv-formato-harvard/): Qué es el currículum formato Harvard, su estructura sección por sección, un ejemplo y cuándo conviene usarlo. Y cómo crearlo en el iPhone con una plantilla sencilla.
+- [Cómo hacer un currículum sin experiencia laboral](https://cvbuilderapp.com/es/guias/curriculum-sin-experiencia/): ¿Sin experiencia? Haz un primer currículum sólido con tu formación, prácticas, proyectos y voluntariado. Ejemplos por sección para estudiantes y primer empleo.
+- [Cómo elegir una plantilla de currículum](https://cvbuilderapp.com/es/guias/plantillas-de-curriculum/): ¿Qué plantilla de currículum usar? Elige el diseño según tu sector, tu nivel y cómo te postularás. Errores de diseño y más de 100 plantillas con vista previa.
+- [Cómo hacer un currículum compatible con ATS](https://cvbuilderapp.com/es/guias/cv-ats/): Qué lee un sistema ATS, las reglas de formato para que tu CV se procese bien, cómo usar las palabras clave de la oferta y un checklist antes de enviarlo.
+- [¿Hay que poner foto en el currículum?](https://cvbuilderapp.com/es/guias/curriculum-con-foto/): Cuándo poner foto en el currículum y cuándo no: España, México, Latinoamérica, EE. UU. y Reino Unido. Cómo debe ser la foto y cómo añadirla en el iPhone.
+- [Hoja de vida, currículum vitae y resume: diferencias](https://cvbuilderapp.com/es/guias/hoja-de-vida-y-curriculum/): Diferencias entre hoja de vida, currículum vitae (CV) y resume: extensión, contenido y qué término se usa en España, México, Colombia y EE. UU.
+
+## How-to guides (Français)
+- [Français guides hub](https://cvbuilderapp.com/fr/guides/)
+- [Comment faire un CV sur iPhone en 15 minutes](https://cvbuilderapp.com/fr/guides/faire-un-cv-sur-iphone/): Faire son CV sur téléphone : quoi préparer, quelle application utiliser, comment le mettre en page et l’enregistrer en PDF pour postuler dès aujourd’hui.
+- [Comment enregistrer son CV en PDF sur iPhone](https://cvbuilderapp.com/fr/guides/cv-en-pdf-iphone/): Trois façons de mettre son CV en PDF sur iPhone : depuis une app CV, depuis Pages ou Word, ou avec l’astuce Imprimer. Et comment l’envoyer au recruteur.
+- [Comment choisir une application pour faire son CV sur iPhone](https://cvbuilderapp.com/fr/guides/application-cv/): Ce qui distingue une bonne application CV sur iPhone et iPad : PDF, modèles, lettre de motivation, confidentialité et prix. Une checklist honnête en 8 points.
+- [Créer un CV gratuitement sur téléphone : le guide pratique](https://cvbuilderapp.com/fr/guides/creer-un-cv-gratuit/): Créer son CV sur mobile avec un créateur de CV : que mettre dans chaque rubrique, comment choisir le design et le télécharger en PDF. Téléchargement gratuit.
+- [Comment écrire une lettre de motivation qui fonctionne](https://cvbuilderapp.com/fr/guides/lettre-de-motivation/): La structure « vous, moi, nous » en 4 paragraphes, un modèle de lettre de motivation à copier et comment la créer au style de votre CV et l’exporter en PDF.
+- [Comment adapter son CV à chaque offre](https://cvbuilderapp.com/fr/guides/adapter-son-cv-a-une-offre/): Méthode en 5 étapes pour adapter son CV à une offre d’emploi : mots-clés, ordre des réalisations, phrase d’accroche et plusieurs versions du CV.
+- [Comment faire un CV qui décroche des entretiens](https://cvbuilderapp.com/fr/guides/comment-faire-un-cv/): Comment faire un CV étape par étape : format, contenu de chaque rubrique, exemples de réalisations, longueur et erreurs fréquentes. Le guide complet.
+- [Phrase d’accroche du CV : exemples et méthode](https://cvbuilderapp.com/fr/guides/accroche-cv/): Exemples de phrase d’accroche pour CV à adapter : étudiants, reconversion et profils expérimentés, plus une formule en 3 parties et les erreurs à éviter.
+- [Quelles compétences mettre sur un CV ?](https://cvbuilderapp.com/fr/guides/competences-cv/): Quelles compétences mettre sur un CV : savoir-faire et savoir-être, comment les tirer de l’offre, combien en indiquer et exemples pour 8 métiers.
+- [Comment faire un CV sans expérience professionnelle](https://cvbuilderapp.com/fr/guides/cv-sans-experience/): Pas d’expérience ? Construisez un premier CV solide avec votre formation, vos stages, projets et engagements associatifs. Exemples par rubrique pour étudiants.
+- [Comment choisir un modèle de CV](https://cvbuilderapp.com/fr/guides/modele-de-cv/): Quel modèle de CV choisir selon votre secteur, votre niveau et votre mode de candidature ? Erreurs de mise en page et 100+ modèles à prévisualiser.
+- [Comment faire un CV compatible ATS](https://cvbuilderapp.com/fr/guides/cv-ats/): Ce que lit un logiciel ATS, les règles de mise en forme pour que votre CV soit bien analysé, l’usage des mots-clés de l’offre et une checklist avant envoi.
+- [Faut-il mettre une photo sur son CV ?](https://cvbuilderapp.com/fr/guides/cv-avec-photo/): Photo sur le CV : oui ou non ? Usages en France, Belgique, Suisse, Canada, Royaume-Uni et États-Unis, conseils pour la photo et comment l’ajouter sur iPhone.
+- [Comment faire un CV en anglais](https://cvbuilderapp.com/fr/guides/cv-en-anglais/): Faire un CV en anglais : structure, titres de rubriques, traduction des diplômes et postes, formats de date, verbes d’action et erreurs de « franglais ».
+
+## How-to guides (Deutsch)
+- [Deutsch guides hub](https://cvbuilderapp.com/de/ratgeber/)
+- [Lebenslauf am iPhone erstellen – in 15 Minuten](https://cvbuilderapp.com/de/ratgeber/lebenslauf-am-handy-erstellen/): Lebenslauf am Handy erstellen: was Sie vorbereiten, welche App Sie nutzen, wie Sie ihn gestalten und als PDF speichern, um sich noch heute zu bewerben.
+- [Lebenslauf am iPhone als PDF speichern](https://cvbuilderapp.com/de/ratgeber/lebenslauf-als-pdf-iphone/): Drei Wege, den Lebenslauf am iPhone als PDF zu speichern: aus einer Lebenslauf-App, aus Pages oder Word oder per Drucken-Trick – und wie Sie ihn versenden.
+- [Die richtige Lebenslauf-App fürs iPhone finden](https://cvbuilderapp.com/de/ratgeber/lebenslauf-app/): Woran Sie eine gute Lebenslauf-App für iPhone und iPad erkennen: PDF, Vorlagen, Anschreiben, Datenschutz und Preise. Eine ehrliche Checkliste mit 8 Punkten.
+- [Lebenslauf kostenlos am Handy erstellen: die Anleitung](https://cvbuilderapp.com/de/ratgeber/lebenslauf-kostenlos-erstellen/): Lebenslauf am Handy mit einem Lebenslauf-Generator erstellen: was in jeden Abschnitt gehört, wie Sie das Design wählen und als PDF herunterladen. Gratis-Download.
+- [Anschreiben für die Bewerbung schreiben](https://cvbuilderapp.com/de/ratgeber/anschreiben/): Aufbau eines Anschreibens in 4 Absätzen, Muster zum Anpassen und Tipps – plus wie Sie das Anschreiben im Design Ihres Lebenslaufs als PDF erstellen.
+- [Den Lebenslauf an jede Stelle anpassen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-anpassen/): 5 Schritte, um den Lebenslauf an eine Stellenanzeige anzupassen: Schlüsselwörter, Reihenfolge der Erfolge, Kurzprofil und mehrere Versionen des Lebenslaufs.
+- [Lebenslauf schreiben, der zu Vorstellungsgesprächen führt](https://cvbuilderapp.com/de/ratgeber/lebenslauf-schreiben/): Lebenslauf schreiben Schritt für Schritt: Aufbau, Inhalt jedes Abschnitts, Formulierungsbeispiele, Länge und häufige Fehler. Die vollständige Anleitung.
+- [Tabellarischer Lebenslauf: Aufbau und Muster](https://cvbuilderapp.com/de/ratgeber/tabellarischer-lebenslauf/): So ist ein tabellarischer Lebenslauf aufgebaut: Abschnitte, Reihenfolge, Datumsformat, Ort, Datum und Unterschrift – mit Muster und Umsetzung am iPhone.
+- [Kurzprofil im Lebenslauf: Beispiele und Formel](https://cvbuilderapp.com/de/ratgeber/kurzprofil-lebenslauf/): Beispiele für das Kurzprofil im Lebenslauf zum Anpassen: für Schüler, Quereinsteiger und Berufserfahrene – plus eine einfache Formel in 3 Teilen.
+- [Lebenslauf ohne Berufserfahrung schreiben](https://cvbuilderapp.com/de/ratgeber/lebenslauf-ohne-berufserfahrung/): Keine Berufserfahrung? So schreiben Sie einen starken ersten Lebenslauf mit Schule, Praktika, Projekten und Ehrenamt – mit Beispielen für Schüler und Studierende.
+- [Die richtige Lebenslauf-Vorlage wählen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-vorlagen/): Welche Lebenslauf-Vorlage passt? Design nach Branche, Karrierestufe und Bewerbungsweg wählen, Gestaltungsfehler vermeiden und 100+ Vorlagen in der Vorschau testen.
+- [Einen ATS-tauglichen Lebenslauf erstellen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-ats/): Was ein Bewerbermanagementsystem (ATS) liest, Formatierungsregeln für einen gut auslesbaren Lebenslauf, Schlüsselwörter aus der Anzeige und eine Checkliste.
+- [Bewerbungsfoto: Ja oder nein – und wie?](https://cvbuilderapp.com/de/ratgeber/bewerbungsfoto/): Muss ein Bewerbungsfoto in den Lebenslauf? Rechtslage (AGG), Gepflogenheiten in DE, AT, CH und international, Tipps für das Foto und Einfügen am iPhone.
+- [Europass-Lebenslauf: wann er sich lohnt und die Alternative](https://cvbuilderapp.com/de/ratgeber/europass-lebenslauf/): Was ist der Europass-Lebenslauf, wann ist er sinnvoll, welche Abschnitte hat er, wie schätzen Sie Sprachen nach GER ein – und die Alternative am iPhone.
+
+## How-to guides (Italiano)
+- [Italiano guides hub](https://cvbuilderapp.com/it/guide/)
+- [Come fare il curriculum sull’iPhone in 15 minuti](https://cvbuilderapp.com/it/guide/curriculum-sul-telefono/): Fare il curriculum dal cellulare: cosa preparare, quale app usare, come impaginarlo e salvarlo in PDF per candidarti già oggi. Guida passo passo.
+- [Come salvare il curriculum in PDF sull’iPhone](https://cvbuilderapp.com/it/guide/curriculum-pdf-iphone/): Tre modi per trasformare il curriculum in PDF su iPhone: da un’app CV, da Pages o Word, o con il trucco di Stampa. E come inviarlo al selezionatore.
+- [Curriculum vitae europeo: guida completa](https://cvbuilderapp.com/it/guide/curriculum-europeo/): Cos’è il curriculum europeo (Europass), quando è richiesto, come compilarlo sezione per sezione, livelli di lingua QCER e l’alternativa moderna dal telefono.
+- [Come scegliere l’app per fare il curriculum su iPhone](https://cvbuilderapp.com/it/guide/app-curriculum/): Cosa distingue una buona app per il curriculum su iPhone e iPad: PDF, modelli, lettera, privacy e prezzi chiari. Checklist onesta in 8 punti.
+- [Creare un curriculum gratis: opzioni oneste e come farlo](https://cvbuilderapp.com/it/guide/creare-curriculum-gratis/): Creare un curriculum vitae gratis: opzioni davvero gratuite, cosa includere in ogni sezione e come ottenere il PDF dal telefono. Senza sorprese sui costi.
+- [Come scrivere una lettera di presentazione efficace](https://cvbuilderapp.com/it/guide/lettera-di-presentazione/): Struttura in 4 paragrafi, modello di lettera di presentazione da copiare e consigli, più come crearla nello stesso stile del curriculum ed esportarla in PDF.
+- [Come adattare il curriculum a ogni offerta](https://cvbuilderapp.com/it/guide/adattare-curriculum-offerta/): Metodo in 5 passi per adattare il curriculum a un annuncio di lavoro: parole chiave, ordine dei risultati, profilo personale e più versioni del CV.
+- [Come fare un curriculum vitae che porta ai colloqui](https://cvbuilderapp.com/it/guide/come-fare-un-curriculum/): Come fare un curriculum vitae passo passo: formato, cosa scrivere in ogni sezione, esempi, lunghezza, consenso privacy GDPR ed errori comuni.
+- [Profilo personale del curriculum: esempi e come scriverlo](https://cvbuilderapp.com/it/guide/profilo-personale-curriculum/): Esempi di profilo personale per il curriculum da adattare: studenti, cambio settore e profili esperti, più una formula in 3 parti e gli errori da evitare.
+- [Quali competenze inserire nel curriculum](https://cvbuilderapp.com/it/guide/competenze-curriculum/): Quali competenze mettere nel curriculum: hard e soft skill, come ricavarle dall’annuncio, quante inserirne ed esempi per 8 professioni.
+- [Come fare un curriculum senza esperienza lavorativa](https://cvbuilderapp.com/it/guide/curriculum-senza-esperienza/): Nessuna esperienza? Crea un primo curriculum solido con studi, tirocini, progetti e volontariato. Esempi per sezione per studenti e primo impiego.
+- [Come scegliere un modello di curriculum vitae](https://cvbuilderapp.com/it/guide/modelli-curriculum/): Quale modello di curriculum vitae scegliere? Il design giusto per settore, livello e canale, errori di impaginazione e 100+ modelli in anteprima.
+- [Come fare un curriculum compatibile con gli ATS](https://cvbuilderapp.com/it/guide/curriculum-ats/): Cosa legge un software ATS, le regole di formattazione per un CV ben interpretato, come usare le parole chiave dell’annuncio e una checklist prima di inviare.
+- [Serve la foto nel curriculum?](https://cvbuilderapp.com/it/guide/curriculum-con-foto/): Foto nel curriculum: quando metterla e quando no in Italia, Europa, Regno Unito e USA, come deve essere la foto e come inserirla dall’iPhone.
+
+## How-to guides (Português)
+- [Português guides hub](https://cvbuilderapp.com/pt/guias/)
+- [Como fazer o currículo no iPhone em 15 minutos](https://cvbuilderapp.com/pt/guias/curriculo-no-telemovel/): Fazer o currículo no telemóvel (celular): o que preparar, que aplicação usar, como formatar e guardar em PDF para se candidatar hoje. Guia passo a passo.
+- [Como guardar o currículo em PDF no iPhone](https://cvbuilderapp.com/pt/guias/curriculo-pdf-iphone/): Três formas de passar o currículo para PDF no iPhone: com uma aplicação de CV, pelo Pages ou Word, ou com o truque de Imprimir. E como enviá-lo.
+- [Curriculum vitae Europass (modelo europeu): guia completo](https://cvbuilderapp.com/pt/guias/curriculo-europass/): Currículo Europass e modelo europeu: o que é, como criar grátis no portal oficial, como preencher secção a secção, níveis QECR e a alternativa no iPhone.
+- [Como editar e atualizar o seu CV Europass](https://cvbuilderapp.com/pt/guias/editar-cv-europass/): Como editar, atualizar ou alterar o curriculum vitae Europass: com conta, a partir do PDF Europass guardado, problemas comuns e a alternativa no iPhone.
+- [Como escolher a aplicação para fazer o currículo no iPhone](https://cvbuilderapp.com/pt/guias/app-para-fazer-curriculo/): O que distingue uma boa aplicação de currículo para iPhone e iPad: PDF, modelos, carta, privacidade e preços claros. Checklist honesta em 8 pontos.
+- [Fazer um currículo grátis: opções honestas e como fazer](https://cvbuilderapp.com/pt/guias/fazer-curriculo-gratis/): Fazer um curriculum vitae grátis: opções realmente gratuitas, o que incluir em cada secção e como obter o PDF no telemóvel, sem surpresas nos custos.
+- [Como escrever uma carta de apresentação eficaz](https://cvbuilderapp.com/pt/guias/carta-de-apresentacao/): Estrutura em 4 parágrafos, modelo de carta de apresentação para copiar e dicas, e como criá-la no estilo do currículo e exportá-la em PDF.
+- [Como adaptar o currículo a cada vaga](https://cvbuilderapp.com/pt/guias/adaptar-curriculo-a-vaga/): Método em 5 passos para adaptar o currículo a um anúncio: palavras-chave, ordem dos resultados, perfil profissional e várias versões do CV.
+- [Como fazer um curriculum vitae simples e eficaz](https://cvbuilderapp.com/pt/guias/como-fazer-um-curriculo/): Como fazer um curriculum vitae simples passo a passo: formato, o que escrever em cada secção, exemplos, tamanho certo e erros comuns.
+- [Perfil profissional do currículo: exemplos e como escrever](https://cvbuilderapp.com/pt/guias/perfil-profissional-curriculo/): Exemplos de perfil profissional para currículo: estudantes, mudança de área e perfis experientes, com uma fórmula em 3 partes e erros a evitar.
+- [Que competências pôr no currículo](https://cvbuilderapp.com/pt/guias/competencias-curriculo/): Que competências pôr no currículo: técnicas e pessoais, como tirá-las do anúncio, quantas incluir e exemplos para 8 profissões.
+- [Como fazer um currículo sem experiência profissional](https://cvbuilderapp.com/pt/guias/curriculo-sem-experiencia/): Sem experiência? Crie um primeiro currículo sólido com estudos, estágios, projetos e voluntariado. Exemplos por secção para estudantes e primeiro emprego.
+- [Como escolher um modelo de curriculum vitae](https://cvbuilderapp.com/pt/guias/modelos-de-curriculo/): Que modelo de curriculum vitae escolher? O design certo para setor, nível e canal de candidatura, erros de formatação e 100+ modelos para pré-visualizar.
+- [Como fazer um currículo compatível com ATS](https://cvbuilderapp.com/pt/guias/curriculo-ats/): O que lê um sistema ATS, regras de formatação para o CV ser bem interpretado, como usar as palavras-chave do anúncio e checklist antes de enviar.
+- [Deve pôr foto no currículo?](https://cvbuilderapp.com/pt/guias/curriculo-com-foto/): Foto no currículo: quando pôr e quando não em Portugal, Brasil, Europa, Reino Unido e EUA, como deve ser a foto e como a inserir no iPhone.
+
+## How-to guides (日本語)
+- [日本語 guides hub](https://cvbuilderapp.com/jp/guides/)
+- [英文履歴書（レジュメ）の書き方：日本の履歴書との違いと例文](https://cvbuilderapp.com/jp/guides/eibun-rirekisho-kakikata/): 英文履歴書の書き方を解説。日本の履歴書との違い、項目と順番、使える動詞、学歴・職歴の英語表記、NG例まで。スマホで作る方法も紹介。
+- [iPhoneで英文レジュメを15分で作る方法](https://cvbuilderapp.com/jp/guides/sumaho-resume-sakusei/): スマホで英文レジュメを作る手順：事前に準備すること、アプリの選び方、構成とレイアウト、PDF保存までを解説。今日すぐ応募できます。
+- [外資系転職で通るレジュメの作り方](https://cvbuilderapp.com/jp/guides/gaishikei-tenshoku-resume/): 外資系企業への転職で求められる英文レジュメのポイント。構成、成果の書き方、カバーレター、職務経歴書との違い、スマホでの作成方法まで。
+- [iPhoneでレジュメをPDFにする方法](https://cvbuilderapp.com/jp/guides/resume-pdf-iphone/): iPhoneで履歴書・レジュメをPDFに変換する3つの方法（アプリ、Pages/Word、プリント機能）と、メールや応募フォームでの送り方を解説。
+- [履歴書・レジュメ作成アプリの選び方（iPhone）](https://cvbuilderapp.com/jp/guides/rirekisho-app/): iPhone・iPadの履歴書／レジュメ作成アプリを選ぶ8つのポイント。日本式履歴書と英文レジュメの違い、PDF品質、料金、プライバシーまで正直に解説。
+- [英文カバーレターの書き方：構成と例文](https://cvbuilderapp.com/jp/guides/eigo-cover-letter/): 英文カバーレターの4段落構成、そのまま使える例文テンプレート、注意点、レジュメと同じデザインでPDFにする方法を解説します。
+- [英文レジュメのSummary（自己PR）の書き方と例文](https://cvbuilderapp.com/jp/guides/jiko-pr-summary/): 英文レジュメ冒頭のSummary（自己PR）の書き方を3ステップの型で解説。職種別・新卒・キャリアチェンジの英語例文付き。
+- [職務経歴書の書き方と英文レジュメへの活かし方](https://cvbuilderapp.com/jp/guides/shokumu-keirekisho/): 職務経歴書の基本構成（編年体・逆編年体・キャリア式）、職務要約と自己PRの例文、英文レジュメへの転用方法を解説します。
+- [CVとレジュメ（Resume）の違い](https://cvbuilderapp.com/jp/guides/cv-resume-chigai/): CVとレジュメの違いを、長さ・内容・使われる国ごとに解説。日本の履歴書・職務経歴書との対応関係と、どれを出すべきかも分かります。
+- [レジュメを応募先ごとに最適化する方法](https://cvbuilderapp.com/jp/guides/resume-ouboshaki-betsu/): 英文レジュメを求人票（Job Description）に合わせる5ステップ。キーワード、成果の並べ替え、Summaryの書き換え、複数バージョンの管理方法。
+- [職歴なしでも書ける英文レジュメ（新卒・学生向け）](https://cvbuilderapp.com/jp/guides/shinsotsu-eibun-resume/): 職務経験がない新卒・学生向けに、学業、インターン、サークル、アルバイト、留学経験を英文レジュメで魅力的に書く方法を例文付きで解説。
+- [英文レジュメのテンプレートの選び方](https://cvbuilderapp.com/jp/guides/resume-template/): 英文レジュメのテンプレートを業界・経験・応募方法で選ぶコツ。デザインのNG例と、100以上のテンプレートを自分のデータでプレビューする方法。
+- [ATS（採用管理システム）に強いレジュメの作り方](https://cvbuilderapp.com/jp/guides/ats-resume/): ATS（応募者追跡システム）がレジュメをどう読むか、読み取られやすい書式、求人票のキーワードの使い方、送信前チェックリストを解説。
+- [英文レジュメに写真は必要か：国別ルールと注意点](https://cvbuilderapp.com/jp/guides/resume-shashin/): 英文履歴書に写真を貼るべきかを国別に解説。米国・英国・カナダは不要、欧州やアジアは慣習あり。日本の履歴書との違いと、アプリでの対応方法も。
+
+## How-to guides (한국어)
+- [한국어 guides hub](https://cvbuilderapp.com/ko/guides/)
+- [영문 이력서 작성법: 한국식 이력서와의 차이와 예시](https://cvbuilderapp.com/ko/guides/yeongmun-iryeokseo/): 영문 이력서 작성법을 정리했습니다. 한국식 이력서와의 차이, 항목과 순서, 학력·경력 영어 표기, 쓸 만한 동사, 흔한 실수까지. 휴대폰으로 만드는 방법도 소개합니다.
+- [아이폰으로 영문 이력서를 15분 만에 만드는 법](https://cvbuilderapp.com/ko/guides/smartphone-resume/): 휴대폰으로 영문 이력서를 만드는 방법: 미리 준비할 것, 앱 선택, 구성과 레이아웃, PDF 저장까지 단계별로 설명합니다. 오늘 바로 지원하세요.
+- [외국계 기업 영문 이력서 작성법](https://cvbuilderapp.com/ko/guides/oegugye-resume/): 외국계 기업 지원용 영문 이력서의 구성, 성과 중심 표현, 사진·나이 생략 등 국문 이력서와의 차이와 아이폰으로 빠르게 만드는 방법을 설명합니다.
+- [아이폰에서 이력서를 PDF로 만드는 법](https://cvbuilderapp.com/ko/guides/resume-pdf-iphone/): 아이폰에서 이력서를 PDF로 변환하는 3가지 방법(이력서 앱, Pages/Word, 프린트 기능)과 이메일·지원 사이트로 보내는 방법을 설명합니다.
+- [이력서 앱 고르는 법 (아이폰)](https://cvbuilderapp.com/ko/guides/iryeokseo-app/): 아이폰·아이패드 이력서 앱을 고르는 8가지 기준. 한국식 양식과 영문 이력서의 차이, PDF 품질, 요금, 개인정보까지 솔직하게 정리했습니다.
+- [영문 커버레터 작성법](https://cvbuilderapp.com/ko/guides/yeongmun-cover-letter/): 외국계·해외 지원에 필요한 영문 커버레터의 4단 구성, 첫 문장과 마무리 예시, 아이폰 앱으로 이력서와 함께 만드는 방법을 설명합니다.
+- [자기소개서와 커버레터, 무엇이 다른가](https://cvbuilderapp.com/ko/guides/jagisogaeseo-cover-letter/): 한국식 자기소개서와 영문 커버레터의 목적·길이·구성 차이를 비교하고, 자소서 내용을 커버레터로 바꿔 쓰는 방법을 설명합니다. 앱은 영문 커버레터용입니다.
+- [영문 이력서 Summary(자기소개 요약) 쓰는 법](https://cvbuilderapp.com/ko/guides/resume-summary/): 영문 이력서 맨 위의 Summary를 2~3문장으로 쓰는 공식과 마케팅·개발·신입 등 직무별 예시, 아이폰 앱에서 추가하는 방법을 소개합니다.
+- [CV와 Resume의 차이](https://cvbuilderapp.com/ko/guides/cv-resume-chai/): CV와 Resume(레주메)의 길이·내용·사용 국가 차이를 표로 비교하고, 지원 국가와 직무에 맞게 무엇을 준비해야 하는지 설명합니다.
+- [채용 공고별로 이력서를 맞춤화하는 법](https://cvbuilderapp.com/ko/guides/resume-tailor/): 채용 공고의 키워드를 뽑아 영문 이력서의 Summary·경력·스킬에 반영하는 5단계와, 아이폰 앱에서 지원처별 버전을 관리하는 방법을 설명합니다.
+- [신입·무경력 영문 이력서 쓰는 법](https://cvbuilderapp.com/ko/guides/sinip-yeongmun-resume/): 경력이 없는 신입·대학생이 영문 이력서에 학력, 인턴, 프로젝트, 동아리, 봉사 경험을 성과로 표현하는 방법과 예시를 소개합니다.
+- [영문 이력서 템플릿 선택 가이드](https://cvbuilderapp.com/ko/guides/resume-template/): 영문 이력서 템플릿을 직무와 지원처에 맞게 고르는 기준(심플·모던·크리에이티브)과 ATS 호환성, 아이폰 앱 100+ 템플릿 사용법을 소개합니다.
+- [ATS(채용 관리 시스템)에 강한 이력서 작성법](https://cvbuilderapp.com/ko/guides/ats-resume/): 외국계·글로벌 기업이 쓰는 ATS가 이력서를 읽는 방식과, 서식·키워드·파일 형식 측면에서 ATS를 통과하는 영문 이력서 체크리스트를 정리했습니다.
+- [영문 이력서 사진, 넣을까 말까](https://cvbuilderapp.com/ko/guides/resume-photo/): 영문 이력서·CV에 사진을 넣는 것이 적절한지 미국·영국·유럽·아시아 국가별로 정리하고, 넣을 경우의 사진 기준과 아이폰에서 추가하는 방법을 설명합니다.
+
+## How-to guides (Nederlands)
+- [Nederlands guides hub](https://cvbuilderapp.com/nl/tips/)
+- [Een cv maken in 7 stappen](https://cvbuilderapp.com/nl/tips/cv-maken/): Zo maak je een goed cv: de juiste indeling, wat je per onderdeel invult, hoe lang je cv mag zijn en welke fouten je vermijdt. Plus: cv maken op je iPhone.
+- [Zo maak je een cv op je iPhone](https://cvbuilderapp.com/nl/tips/cv-maken-op-telefoon/): Een cv maken op je telefoon zonder laptop: welke apps werken, hoe je stap voor stap je cv opbouwt op de iPhone en hoe je het als PDF verstuurt.
+- [Een cv-app kiezen voor je iPhone](https://cvbuilderapp.com/nl/tips/cv-app/): Waar let je op bij een cv-app voor de iPhone? Sjablonen, PDF-export, sollicitatiebrief, Nederlandse taal, privacy en prijs, met een handige checklist.
+- [CV Maker: je cv maken zonder opmaakgedoe](https://cvbuilderapp.com/nl/tips/cv-maker/): Wat doet een cv maker, voor wie is het handig en hoe maak je er in een kwartier een professioneel cv mee op je iPhone of iPad? Met de stappen in de app.
+- [Zo schrijf je een sterke motivatiebrief](https://cvbuilderapp.com/nl/tips/motivatiebrief-schrijven/): Een motivatiebrief schrijven: opbouw in vier alinea’s, sterke openingszinnen, de juiste lengte en een brief in dezelfde stijl als je cv.
+- [Je cv als PDF opslaan op de iPhone](https://cvbuilderapp.com/nl/tips/cv-opslaan-als-pdf/): Drie manieren om je cv als PDF op te slaan op je iPhone (cv-app, Pages/Word en de printfunctie) en hoe je de PDF mailt of uploadt naar een vacaturesite.
+- [Gratis een cv maken: de eerlijke opties](https://cvbuilderapp.com/nl/tips/gratis-cv-maken/): Welke manieren om een cv te maken zijn echt gratis (Word, Google Docs, Europass) en waar betaal je voor bij cv-apps en online builders? Een eerlijk overzicht.
+- [Een persoonlijk profiel schrijven voor je cv](https://cvbuilderapp.com/nl/tips/persoonlijk-profiel-cv/): Een sterk persoonlijk profiel voor je cv: een formule in drie zinnen en voorbeelden voor starters, administratie, sales, zorg en IT.
+- [CV-voorbeelden en sjablonen kiezen](https://cvbuilderapp.com/nl/tips/cv-voorbeeld-sjablonen/): Welk cv-sjabloon kies je? Klassiek, modern of creatief per branche, waar je op let voor ATS en hoe je 100+ cv-voorbeelden bekijkt met je eigen gegevens.
+- [Een cv maken zonder werkervaring](https://cvbuilderapp.com/nl/tips/cv-zonder-werkervaring/): Geen werkervaring? Zo vul je je cv met opleiding, stages, bijbanen, projecten en vrijwilligerswerk, met voorbeeldzinnen voor scholieren, studenten en starters.
+- [Zo pas je je cv aan op elke vacature](https://cvbuilderapp.com/nl/tips/cv-aanpassen-vacature/): Je cv afstemmen op een vacature in vijf stappen: kernwoorden uit de vacaturetekst, profiel en resultaten herschikken en een versie per sollicitatie.
+- [Een cv dat door ATS-systemen komt](https://cvbuilderapp.com/nl/tips/ats-cv/): Veel werkgevers en uitzendbureaus scannen cv’s met een ATS. Zo werkt die software en met deze checklist voor opmaak, kernwoorden en bestandstype kom je erdoor.
+- [Een foto op je cv: wel of niet?](https://cvbuilderapp.com/nl/tips/cv-met-foto/): Hoort er een foto op je cv? Wat gebruikelijk is in Nederland, België en andere landen, wat een goede cv-foto is en hoe je hem toevoegt of weglaat.
+- [Het Europass-cv uitgelegd](https://cvbuilderapp.com/nl/tips/europass-cv/): Wat is een Europass-cv, wanneer vraagt een werkgever of opleiding erom, hoe geef je je taalniveau aan met het ERK en wanneer is een eigen cv de betere keuze?
+
+## How-to guides (Polski)
+- [Polski guides hub](https://cvbuilderapp.com/pl/poradniki/)
+- [Jak napisać dobre CV w 7 krokach](https://cvbuilderapp.com/pl/poradniki/jak-napisac-cv/): Jak napisać CV, które przyciąga rekruterów: układ sekcji, co w nich wpisać, długość CV i błędy, których unikać. Plus jak zrobić je w 15 minut na iPhonie.
+- [Jak zrobić CV na iPhonie](https://cvbuilderapp.com/pl/poradniki/cv-na-telefonie/): Jak zrobić CV na iPhone i telefonie bez komputera: jakie aplikacje się sprawdzają, jak krok po kroku zbudować CV na iPhonie i jak wysłać je pracodawcy jako PDF.
+- [Jak wybrać aplikację do CV na iPhone](https://cvbuilderapp.com/pl/poradniki/aplikacja-do-cv/): Jak wybrać aplikację do CV na iPhone: szablony, eksport PDF, list motywacyjny, język, prywatność i cena. Z listą kontrolną do porównania.
+- [Kreator CV: CV bez walki z formatowaniem](https://cvbuilderapp.com/pl/poradniki/kreator-cv/): Czym jest kreator CV, dla kogo się sprawdza, co jest w nim darmowe, a za co się płaci, i jak w kwadrans zrobić nim profesjonalne CV na iPhonie lub iPadzie.
+- [Jak napisać list motywacyjny](https://cvbuilderapp.com/pl/poradniki/list-motywacyjny/): Jak napisać list motywacyjny, który czyta się do końca: struktura w czterech akapitach, przykładowe zdania, długość i forma zwracania się.
+- [Klauzula RODO w CV — wzór i zasady](https://cvbuilderapp.com/pl/poradniki/klauzula-rodo-cv/): Klauzula RODO w CV: czy jest potrzebna, standardowa treść, zgoda na przyszłe rekrutacje i jak dodać klauzulę na dole CV w aplikacji na iPhonie.
+- [Jak zapisać CV w PDF na iPhonie](https://cvbuilderapp.com/pl/poradniki/cv-pdf-iphone/): Trzy sposoby na zapis CV jako PDF na iPhonie (aplikacja do CV, Pages/Word, funkcja Drukuj) i jak wysłać plik mailem lub przez portal z ofertami.
+- [Jak napisać CV po angielsku](https://cvbuilderapp.com/pl/poradniki/cv-po-angielsku/): Jak napisać CV po angielsku dla firmy międzynarodowej: nazwy sekcji, czasowniki na osiągnięcia, zapis dat i wykształcenia oraz CV a resume.
+- [Jak napisać podsumowanie zawodowe w CV](https://cvbuilderapp.com/pl/poradniki/podsumowanie-zawodowe-cv/): Jak napisać podsumowanie zawodowe na górze CV: formuła w trzech zdaniach i przykłady dla absolwenta, księgowej, handlowca, pielęgniarki i programisty.
+- [Jak napisać CV bez doświadczenia](https://cvbuilderapp.com/pl/poradniki/cv-bez-doswiadczenia/): Jak napisać CV bez doświadczenia: szkoła, praktyki, staże, praca dorywcza, projekty i wolontariat — z przykładowymi zdaniami dla uczniów i studentów.
+- [Wzory CV — jak wybrać szablon](https://cvbuilderapp.com/pl/poradniki/wzory-cv/): Jaki wzór CV wybrać? Klasyczny, nowoczesny czy kreatywny szablon według branży, na co uważać przy ATS i jak porównać 100+ wzorów z własnymi danymi.
+- [Jak przygotować CV przyjazne systemom ATS](https://cvbuilderapp.com/pl/poradniki/cv-ats/): Jak działa ATS i jak przez niego przejść: lista kontrolna formatowania, słów kluczowych i typu pliku dla CV przyjaznego systemom rekrutacyjnym.
+- [Zdjęcie w CV — tak czy nie?](https://cvbuilderapp.com/pl/poradniki/cv-ze-zdjeciem/): Czy dodawać zdjęcie do CV? Jakie są zwyczaje w Polsce i za granicą, jak powinno wyglądać dobre zdjęcie do CV i jak je dodać lub usunąć w aplikacji na iPhonie.
+- [Jak dopasować CV do każdej oferty](https://cvbuilderapp.com/pl/poradniki/dopasowanie-cv-do-oferty/): Jak dopasować CV do ogłoszenia w 5 krokach: słowa kluczowe z oferty, nowe podsumowanie, kolejność osiągnięć i osobna wersja CV dla każdej firmy.
+
+## How-to guides (Română)
+- [Română guides hub](https://cvbuilderapp.com/ro/ghiduri/)
+- [Cum să faci un CV bun în 7 pași](https://cvbuilderapp.com/ro/ghiduri/cum-sa-faci-un-cv/): Cum să faci un CV care atrage recrutorii: structura secțiunilor, ce scrii în fiecare, cât de lung să fie și ce greșeli să eviți. Plus cum îl faci pe iPhone.
+- [Cum faci un CV pe iPhone](https://cvbuilderapp.com/ro/ghiduri/cv-pe-telefon/): Cum faci un CV pe telefon fără laptop: ce aplicații funcționează, cum construiești CV-ul pas cu pas pe iPhone și cum îl trimiți angajatorului ca PDF.
+- [Cum alegi o aplicație pentru CV pe iPhone](https://cvbuilderapp.com/ro/ghiduri/aplicatie-cv/): Ce contează la o aplicație pentru CV pe iPhone: modele, export PDF, scrisoare de intenție, limba interfeței, confidențialitate și preț. Cu listă de verificare.
+- [Creator de CV: CV fără bătăi de cap cu formatarea](https://cvbuilderapp.com/ro/ghiduri/creare-cv/): Ce face un creator de CV, pentru cine e util, ce e gratuit și ce se plătește, și cum faci cu el un CV profesional în 15 minute pe iPhone sau iPad.
+- [CV-ul Europass pe înțelesul tuturor](https://cvbuilderapp.com/ro/ghiduri/cv-europass/): Ce este CV-ul Europass, când îl cer angajatorii și instituțiile, cum treci nivelul limbilor străine după CECRL și când un CV propriu este mai potrivit.
+- [Cum scrii o scrisoare de intenție](https://cvbuilderapp.com/ro/ghiduri/scrisoare-de-intentie/): Cum scrii o scrisoare de intenție care se citește până la capăt: structura în patru paragrafe, fraze de început și încheiere, lungime și adresare.
+- [Model CV — cum alegi șablonul](https://cvbuilderapp.com/ro/ghiduri/modele-cv/): Ce model de CV alegi? Clasic, modern sau creativ în funcție de domeniu, la ce să fii atent pentru ATS și cum compari peste 100 de modele cu datele tale.
+- [Cum salvezi CV-ul ca PDF pe iPhone](https://cvbuilderapp.com/ro/ghiduri/cv-pdf-iphone/): Trei metode să salvezi CV-ul ca PDF pe iPhone (aplicație de CV, Pages/Word și funcția de printare) și cum trimiți fișierul pe e-mail sau pe un portal de joburi.
+- [Cum scrii un CV în engleză](https://cvbuilderapp.com/ro/ghiduri/cv-in-engleza/): Cum scrii un CV în engleză pentru o multinațională sau un job în străinătate: titlurile secțiunilor, verbe pentru realizări, date, studii și CV vs resume.
+- [Cum scrii profilul profesional din CV](https://cvbuilderapp.com/ro/ghiduri/profil-profesional-cv/): Cum scrii profilul profesional din CV: o formulă în trei propoziții și exemple pentru absolvent, contabil, vânzări, asistentă medicală și IT.
+- [Cum faci un CV fără experiență](https://cvbuilderapp.com/ro/ghiduri/cv-fara-experienta/): Nu ai experiență? Vezi cum completezi CV-ul cu studii, practică, internshipuri, joburi part-time, proiecte și voluntariat, cu exemple pentru elevi și studenți.
+- [Cum faci un CV compatibil cu ATS](https://cvbuilderapp.com/ro/ghiduri/cv-ats/): Multe companii scanează CV-urile cu un ATS. Vezi cum funcționează și folosește lista de verificare pentru formatare, cuvinte cheie și tipul fișierului.
+- [Poza în CV — da sau nu?](https://cvbuilderapp.com/ro/ghiduri/cv-cu-poza/): Pui poză în CV? Obiceiurile din România și din alte țări, cum arată o fotografie bună pentru CV și cum o adaugi sau o scoți în aplicația de pe iPhone.
+- [Cum adaptezi CV-ul la fiecare job](https://cvbuilderapp.com/ro/ghiduri/adaptare-cv-job/): Cum adaptezi CV-ul la un anunț în 5 pași: cuvinte cheie din anunț, profil rescris, realizări reordonate și câte o versiune de CV pentru fiecare angajator.
+
+## How-to guides (ไทย)
+- [ไทย guides hub](https://cvbuilderapp.com/th/guides/)
+- [วิธีเขียนเรซูเม่ภาษาอังกฤษให้ผ่านการคัดเลือก](https://cvbuilderapp.com/th/guides/resume-phasa-angkrit/): วิธีเขียน Resume ภาษาอังกฤษ: โครงสร้างหัวข้อ คำกริยาแสดงผลงาน รูปแบบวันที่ การเขียนวุฒิการศึกษา และข้อผิดพลาดที่พบบ่อย พร้อมวิธีทำบน iPhone
+- [วิธีทำเรซูเม่บน iPhone](https://cvbuilderapp.com/th/guides/tham-resume-mue-thue/): ทำเรซูเม่ในมือถือโดยไม่ต้องใช้คอมพิวเตอร์: แอปแบบไหนใช้ได้ วิธีสร้างเรซูเม่ทีละขั้นตอนบน iPhone และวิธีส่งเป็นไฟล์ PDF ให้บริษัท
+- [วิธีเลือกแอปทำเรซูเม่สำหรับ iPhone](https://cvbuilderapp.com/th/guides/app-resume/): เลือกแอปทำเรซูเม่บน iPhone อย่างไร: เทมเพลต การส่งออก PDF ตัวเขียน Cover Letter ภาษาของแอป ความเป็นส่วนตัว และราคา พร้อมเช็กลิสต์เปรียบเทียบ
+- [วิธีเขียนเรซูเม่ใน 7 ขั้นตอน](https://cvbuilderapp.com/th/guides/withi-khian-resume/): วิธีเขียนเรซูเม่ให้ HR สนใจ: ลำดับหัวข้อ สิ่งที่ควรเขียนในแต่ละส่วน ความยาวที่เหมาะสม และข้อผิดพลาดที่ควรเลี่ยง พร้อมวิธีทำบน iPhone ใน 15 นาที
+- [เรซูเม่สำหรับสมัครงานบริษัทต่างชาติ](https://cvbuilderapp.com/th/guides/resume-borisat-tangchat/): เรซูเม่สมัครงานบริษัทต่างชาติต่างจากเรซูเม่ไทยอย่างไร: ข้อมูลส่วนตัวที่ควรตัดออก การเขียนผลงานเป็นตัวเลข การปรับตามประกาศ และวิธีทำบน iPhone
+- [วิธีบันทึกเรซูเม่เป็น PDF บน iPhone](https://cvbuilderapp.com/th/guides/resume-pdf-iphone/): 3 วิธีบันทึกเรซูเม่เป็น PDF บน iPhone (แอปทำเรซูเม่, Pages/Word และฟังก์ชันพิมพ์) พร้อมวิธีส่งไฟล์ทางอีเมลหรืออัปโหลดบนเว็บหางาน
+- [วิธีเขียน Cover Letter ภาษาอังกฤษ](https://cvbuilderapp.com/th/guides/cover-letter/): วิธีเขียน Cover Letter ภาษาอังกฤษสำหรับสมัครงาน: โครงสร้าง 4 ย่อหน้า ตัวอย่างประโยคเปิดและปิด ความยาวที่เหมาะสม และวิธีทำใน iPhone ให้เข้าชุดกับเรซูเม่
+- [CV กับ Resume ต่างกันอย่างไร](https://cvbuilderapp.com/th/guides/cv-resume-tangkan/): CV กับ Resume ต่างกันอย่างไร: เปรียบเทียบความยาว เนื้อหา และประเทศที่ใช้ พร้อมคำแนะนำว่าควรเตรียมแบบไหนตามงานและประเทศที่คุณสมัคร
+- [วิธีเขียน Summary (สรุปประวัติ) ในเรซูเม่](https://cvbuilderapp.com/th/guides/resume-summary/): วิธีเขียน Summary ส่วนบนสุดของเรซูเม่ภาษาอังกฤษให้ได้ใน 2–3 ประโยค สูตรง่าย ๆ และตัวอย่างสำหรับการตลาด บัญชี ไอที และนักศึกษาจบใหม่
+- [วิธีเขียนเรซูเม่สำหรับนักศึกษาจบใหม่](https://cvbuilderapp.com/th/guides/resume-jop-mai/): ไม่มีประสบการณ์ทำงานก็เขียนเรซูเม่ได้: ใช้การศึกษา ฝึกงาน งานพาร์ทไทม์ โปรเจกต์ กิจกรรม และงานอาสาเป็นจุดขาย พร้อมตัวอย่างประโยคภาษาอังกฤษ
+- [วิธีเลือกเทมเพลตเรซูเม่](https://cvbuilderapp.com/th/guides/resume-template/): เลือกเทมเพลตเรซูเม่อย่างไร: แบบคลาสสิก โมเดิร์น หรือครีเอทีฟตามสายงาน สิ่งที่ต้องระวังเรื่อง ATS และวิธีเทียบเทมเพลตกว่า 100 แบบด้วยข้อมูลของคุณ
+- [วิธีทำเรซูเม่ให้ผ่านระบบ ATS](https://cvbuilderapp.com/th/guides/ats-resume/): บริษัทต่างชาติจำนวนมากใช้ระบบ ATS คัดกรองเรซูเม่ รู้ว่าระบบอ่านอย่างไร และใช้เช็กลิสต์เรื่องรูปแบบ คีย์เวิร์ด และประเภทไฟล์เพื่อให้ผ่าน
+- [รูปในเรซูเม่: ใส่หรือไม่ใส่](https://cvbuilderapp.com/th/guides/resume-photo/): ควรใส่รูปในเรซูเม่ไหม: ธรรมเนียมของบริษัทไทย บริษัทต่างชาติ สหรัฐฯ อังกฤษ และยุโรป ลักษณะรูปที่เหมาะสม และวิธีเพิ่มหรือเอารูปออกในแอป iPhone
+- [วิธีปรับเรซูเม่ให้ตรงกับแต่ละประกาศงาน](https://cvbuilderapp.com/th/guides/resume-tailor/): ปรับเรซูเม่ให้ตรงกับประกาศงานใน 5 ขั้นตอน: ดึงคีย์เวิร์ดจากประกาศ เขียน Summary ใหม่ จัดลำดับผลงาน และบันทึกเรซูเม่แยกฉบับสำหรับแต่ละบริษัท
+
+## How-to guides (Türkçe)
+- [Türkçe guides hub](https://cvbuilderapp.com/tr/rehber/)
+- [İyi bir CV 7 adımda nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/cv-nasil-hazirlanir/): CV nasıl hazırlanır: bölümlerin sırası, her bölüme ne yazılır, CV kaç sayfa olmalı ve hangi hatalardan kaçınılmalı. Ayrıca iPhone’da 15 dakikada CV hazırlama.
+- [iPhone’da CV nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/telefondan-cv-hazirlama/): Bilgisayarsız telefondan CV hazırlama: hangi uygulamalar işe yarar, iPhone’da CV adım adım nasıl oluşturulur ve işverene PDF olarak nasıl gönderilir.
+- [iPhone için CV hazırlama uygulaması nasıl seçilir](https://cvbuilderapp.com/tr/rehber/cv-hazirlama-uygulamasi/): iPhone için CV hazırlama uygulaması seçerken nelere bakılır: şablonlar, PDF, ön yazı, Türkçe dil desteği, gizlilik ve fiyat. Karşılaştırma için kontrol listesi.
+- [CV oluşturucu: biçimlendirme derdi olmadan CV](https://cvbuilderapp.com/tr/rehber/cv-olusturucu/): CV oluşturucu ne işe yarar, kimler için uygundur, neler ücretsiz ve neler ücretlidir; iPhone veya iPad’de 15 dakikada profesyonel CV nasıl hazırlanır.
+- [İş başvurusu için ön yazı nasıl yazılır](https://cvbuilderapp.com/tr/rehber/on-yazi/): İş başvurusu ön yazısı nasıl yazılır: dört paragraflık yapı, güçlü açılış ve kapanış cümleleri, ideal uzunluk ve CV ile aynı stilde ön yazı hazırlama.
+- [Ücretsiz CV hazırlama: dürüst seçenekler](https://cvbuilderapp.com/tr/rehber/ucretsiz-cv-hazirlama/): Hangi CV hazırlama yolları gerçekten ücretsiz (Word, Google Dokümanlar, Europass) ve CV uygulamalarıyla sitelerde neye para ödenir? Dürüst bir karşılaştırma.
+- [iPhone’da CV’yi PDF olarak kaydetme](https://cvbuilderapp.com/tr/rehber/cv-pdf-iphone/): iPhone’da CV’yi PDF olarak kaydetmenin 3 yolu (CV uygulaması, Pages/Word ve yazdırma özelliği) ve dosyayı e-postayla veya iş sitelerinden gönderme.
+- [İngilizce CV hazırlama rehberi](https://cvbuilderapp.com/tr/rehber/ingilizce-cv/): Yabancı şirket veya yurt dışı başvurusu için İngilizce CV: bölüm başlıkları, başarı fiilleri, tarih ve eğitim yazımı ile CV ve resume farkı.
+- [CV örnekleri ve şablon seçimi](https://cvbuilderapp.com/tr/rehber/cv-ornekleri-sablonlari/): Hangi CV şablonu seçilmeli? Sektöre göre klasik, modern veya yaratıcı tasarım, ATS için dikkat edilecekler ve 100+ CV örneğini kendi bilgilerinizle görme.
+- [CV’de özet (profil) nasıl yazılır](https://cvbuilderapp.com/tr/rehber/cv-ozet-ornekleri/): CV’nin en üstündeki özet bölümü nasıl yazılır: üç cümlelik basit formül ve yeni mezun, muhasebeci, satış, hemşire ve yazılımcı için hazır örnekler.
+- [İş deneyimi olmadan CV hazırlama](https://cvbuilderapp.com/tr/rehber/deneyimsiz-cv/): İş deneyimi yok mu? CV’nizi eğitim, staj, yarı zamanlı işler, projeler ve gönüllülükle nasıl dolduracağınızı öğrenin; öğrenci ve yeni mezunlara örnekler.
+- [ATS uyumlu CV nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/ats-uyumlu-cv/): Birçok şirket CV’leri ATS ile tarar. Bu yazılımın nasıl okuduğunu öğrenin; biçim, anahtar kelime ve dosya türü kontrol listesiyle CV’nizi hazırlayın.
+- [CV’de fotoğraf: koymalı mı, koymamalı mı?](https://cvbuilderapp.com/tr/rehber/cv-fotograf/): CV’ye fotoğraf konmalı mı? Türkiye’de ve diğer ülkelerde gelenekler, iyi bir CV fotoğrafının özellikleri ve iPhone uygulamasında fotoğraf ekleme veya kaldırma.
+- [CV her ilana göre nasıl uyarlanır](https://cvbuilderapp.com/tr/rehber/cv-ilana-gore-uyarlama/): CV’yi iş ilanına 5 adımda uyarlayın: ilandan anahtar kelimeleri çıkarın, özeti yeniden yazın, başarıları sıralayın ve her işveren için ayrı bir sürüm saklayın.
+
+## How-to guides (Українська)
+- [Українська guides hub](https://cvbuilderapp.com/uk/guides/)
+- [Як написати хороше резюме за 7 кроків](https://cvbuilderapp.com/uk/guides/yak-napysaty-rezyume/): Як написати резюме, яке помітять рекрутери: порядок розділів, що писати в кожному, обсяг резюме і типові помилки. Плюс як зробити його на iPhone.
+- [Як створити резюме на iPhone](https://cvbuilderapp.com/uk/guides/rezyume-na-telefoni/): Як створити резюме на телефоні без комп’ютера: які додатки підходять, як покроково скласти резюме на iPhone та надіслати його роботодавцю у PDF.
+- [Як обрати додаток для резюме на iPhone](https://cvbuilderapp.com/uk/guides/dodatok-dlya-rezyume/): На що зважати, обираючи додаток для резюме на iPhone: шаблони, експорт у PDF, супровідний лист, українська мова, конфіденційність і ціна. З чек-листом.
+- [Конструктор резюме: резюме без мороки з оформленням](https://cvbuilderapp.com/uk/guides/stvoryty-rezyume/): Що робить конструктор резюме, кому він підходить, що в ньому безкоштовне, а що платне, і як за 15 хвилин створити професійне резюме на iPhone чи iPad.
+- [Як написати супровідний лист](https://cvbuilderapp.com/uk/guides/suprovidnyi-lyst/): Як написати супровідний лист до резюме, який дочитають: структура з чотирьох абзаців, приклади вдалого початку й завершення та оптимальний обсяг.
+- [Як зберегти резюме у PDF на iPhone](https://cvbuilderapp.com/uk/guides/rezyume-pdf-iphone/): Три способи зберегти резюме у PDF на iPhone (додаток для резюме, Pages/Word і функція друку) та як надіслати файл поштою або завантажити на сайт вакансій.
+- [Як написати резюме англійською](https://cvbuilderapp.com/uk/guides/rezyume-anhliiskoyu/): Як скласти резюме англійською для міжнародної компанії чи роботи за кордоном: назви розділів, дієслова для досягнень, формат дат і освіти, CV чи resume.
+- [Як написати розділ «Про себе» в резюме](https://cvbuilderapp.com/uk/guides/pro-sebe-v-rezyume/): Що написати в розділі «Про себе» на початку резюме: проста формула з трьох речень і приклади для випускника, бухгалтера, продажника, медсестри та розробника.
+- [Як скласти резюме без досвіду роботи](https://cvbuilderapp.com/uk/guides/rezyume-bez-dosvidu/): Немає досвіду роботи? Дізнайтеся, як заповнити резюме освітою, стажуваннями, підробітками, проєктами й волонтерством, із прикладами для студентів і випускників.
+- [Як обрати шаблон резюме](https://cvbuilderapp.com/uk/guides/shablony-rezyume/): Який шаблон резюме обрати? Класичний, сучасний чи креативний залежно від галузі, на що зважати щодо ATS і як порівняти понад 100 шаблонів зі своїми даними.
+- [Як зробити резюме, зрозуміле для ATS](https://cvbuilderapp.com/uk/guides/ats-rezyume/): Багато компаній фільтрують резюме через ATS. Дізнайтеся, як ця система читає документ, і використайте чек-листом щодо оформлення, ключових слів і формату файлу.
+- [Фото в резюме — так чи ні?](https://cvbuilderapp.com/uk/guides/rezyume-z-foto/): Чи додавати фото в резюме: звичаї в Україні та інших країнах, яким має бути вдале фото для резюме і як додати або прибрати його в додатку на iPhone.
+- [CV і резюме — у чому різниця](https://cvbuilderapp.com/uk/guides/cv-i-rezyume/): Чим CV відрізняється від резюме: порівняння за обсягом, змістом і країнами, де їх використовують, та порада, що готувати для вашої вакансії.
+- [Як адаптувати резюме під кожну вакансію](https://cvbuilderapp.com/uk/guides/rezyume-pid-vakansiyu/): Як адаптувати резюме під вакансію за 5 кроків: виписати ключові слова з оголошення, переписати «Про себе», переставити досягнення й зберегти окрему версію.
+
+## How-to guides (Tiếng Việt)
+- [Tiếng Việt guides hub](https://cvbuilderapp.com/vi/huong-dan/)
+- [Cách viết CV xin việc trong 7 bước](https://cvbuilderapp.com/vi/huong-dan/cach-viet-cv/): Cách viết CV thu hút nhà tuyển dụng: thứ tự các mục, nên viết gì ở mỗi mục, CV dài bao nhiêu và những lỗi cần tránh. Kèm cách tạo CV trên iPhone trong 15 phút.
+- [Cách tạo CV trên iPhone](https://cvbuilderapp.com/vi/huong-dan/tao-cv-tren-dien-thoai/): Tạo CV trên điện thoại không cần máy tính: ứng dụng nào phù hợp, cách làm CV từng bước trên iPhone và cách gửi file PDF cho nhà tuyển dụng.
+- [Cách chọn app tạo CV cho iPhone](https://cvbuilderapp.com/vi/huong-dan/app-tao-cv/): Chọn app tạo CV trên iPhone cần xem gì: mẫu CV, xuất PDF, thư xin việc, ngôn ngữ giao diện, quyền riêng tư và giá. Kèm danh sách kiểm tra để so sánh.
+- [Cách viết CV tiếng Anh chuẩn](https://cvbuilderapp.com/vi/huong-dan/cv-tieng-anh/): Cách viết CV tiếng Anh cho công ty nước ngoài: tiêu đề các mục, động từ mô tả thành tích, cách ghi ngày tháng và bằng cấp, cùng các lỗi dịch hay gặp.
+- [Cách chọn mẫu CV phù hợp](https://cvbuilderapp.com/vi/huong-dan/mau-cv/): Nên chọn mẫu CV nào? Cổ điển, hiện đại hay sáng tạo tùy ngành nghề, lưu ý gì về ATS và cách so sánh hơn 100 mẫu CV với chính thông tin của bạn.
+- [Cách viết thư xin việc gây ấn tượng](https://cvbuilderapp.com/vi/huong-dan/thu-xin-viec/): Cách viết thư xin việc (Cover Letter) để nhà tuyển dụng đọc hết: bố cục 4 đoạn, mẫu câu mở đầu và kết thúc, độ dài phù hợp và cách làm cùng phong cách với CV.
+- [Cách lưu CV thành file PDF trên iPhone](https://cvbuilderapp.com/vi/huong-dan/cv-pdf-iphone/): 3 cách lưu CV thành PDF trên iPhone (app tạo CV, Pages/Word và tính năng in) cùng cách gửi file qua email hoặc tải lên trang tuyển dụng.
+- [Cách viết mục tiêu nghề nghiệp (Summary) trong CV](https://cvbuilderapp.com/vi/huong-dan/muc-tieu-nghe-nghiep/): Cách viết mục tiêu nghề nghiệp hay phần tóm tắt đầu CV: công thức 3 câu đơn giản và ví dụ cho sinh viên mới ra trường, kế toán, sales, điều dưỡng, lập trình.
+- [Cách viết CV khi chưa có kinh nghiệm](https://cvbuilderapp.com/vi/huong-dan/cv-sinh-vien/): Chưa có kinh nghiệm làm việc? Cách làm CV với học vấn, thực tập, việc làm thêm, dự án, hoạt động câu lạc bộ và tình nguyện, kèm câu ví dụ cho sinh viên.
+- [CV cho công ty nước ngoài và tập đoàn đa quốc gia](https://cvbuilderapp.com/vi/huong-dan/cv-cong-ty-nuoc-ngoai/): CV ứng tuyển công ty nước ngoài khác CV thường thế nào: thông tin nên bỏ, cách viết thành tích bằng số liệu và điều chỉnh theo tin tuyển dụng.
+- [CV và Resume khác nhau thế nào](https://cvbuilderapp.com/vi/huong-dan/cv-va-resume/): CV và Resume khác nhau ra sao: so sánh độ dài, nội dung và quốc gia sử dụng, kèm gợi ý nên chuẩn bị loại nào theo vị trí và quốc gia bạn ứng tuyển.
+- [Cách làm CV thân thiện với ATS](https://cvbuilderapp.com/vi/huong-dan/cv-ats/): Nhiều công ty lọc CV bằng hệ thống ATS. Tìm hiểu cách phần mềm này đọc CV và dùng danh sách kiểm tra về định dạng, từ khóa và loại file để vượt qua.
+- [Ảnh trong CV: có nên để không?](https://cvbuilderapp.com/vi/huong-dan/cv-co-anh/): CV có nên để ảnh không: thói quen của công ty Việt Nam, công ty nước ngoài, Mỹ, Anh và châu Âu, tiêu chuẩn ảnh đẹp và cách thêm hoặc bỏ ảnh trong app iPhone.
+- [Cách điều chỉnh CV cho từng tin tuyển dụng](https://cvbuilderapp.com/vi/huong-dan/cv-theo-vi-tri/): Chỉnh CV theo vị trí ứng tuyển trong 5 bước: lấy từ khóa từ tin tuyển dụng, viết lại phần tóm tắt, sắp xếp thành tích và lưu bản CV riêng cho từng công ty.
+
+## How-to guides (简体中文)
+- [简体中文 guides hub](https://cvbuilderapp.com/cn/guides/)
+- [英文简历写作完全指南](https://cvbuilderapp.com/cn/guides/yingwen-jianli/): 英文简历怎么写？本文讲解英文简历的标准结构与板块标题、描述成果的常用动词、日期和学历的写法、篇幅要求以及中国求职者常见的翻译错误，并介绍如何在 iPhone 上用 CV Builder 快速做出一份专业、清晰的英文简历。
+- [如何在 iPhone 上制作简历](https://cvbuilderapp.com/cn/guides/shouji-zuo-jianli/): 没有电脑也能用手机做简历。本文介绍手机做简历有哪些方式、各自的优缺点、动手前需要准备哪些材料、如何在 iPhone 上按步骤完成一份专业简历，以及怎样把简历导出成 PDF 通过邮件或各大招聘网站投递给心仪的用人单位或 HR。
+- [如何挑选 iPhone 简历制作 App](https://cvbuilderapp.com/cn/guides/jianli-zhizuo-app/): 简历制作 App 太多不知道怎么选？本文给出一份检查清单，从模板数量与风格、PDF 导出质量、求职信功能、界面语言、隐私与数据存储、价格与试用等方面帮你比较，并介绍 CV Builder 在这些方面的实际表现与主要局限。
+- [7 步写出一份好简历](https://cvbuilderapp.com/cn/guides/jianli-zenme-xie/): 简历怎么写才能让 HR 眼前一亮？本文讲解简历各板块的推荐顺序、每个板块应该写什么内容、简历篇幅多长合适、如何用数字描述工作成果，以及求职者最常犯的错误，并介绍如何用 iPhone 在 15 分钟内完成一份专业又好看的简历。
+- [如何选择合适的简历模板](https://cvbuilderapp.com/cn/guides/jianli-moban/): 简历模板怎么选？本文按行业推荐经典、现代或创意三种风格，说明使用 ATS 系统的公司在模板上需要注意哪些问题，以及如何在 CV Builder 中用自己的资料快速对比 100 多款简历模板、挑出最清晰、最易读、最适合你的一款。
+- [外企与跨国公司求职简历指南](https://cvbuilderapp.com/cn/guides/waiqi-jianli/): 投递外企的英文简历和国内常见简历有哪些不同？本文说明哪些个人信息应该删掉、如何用可量化的成果和数字描述经历、如何根据职位描述调整关键词，以及怎样在 iPhone 上用 CV Builder 快速准备一份专业的外企英文简历。
+- [如何在 iPhone 上把简历保存为 PDF](https://cvbuilderapp.com/cn/guides/jianli-pdf/): 在 iPhone 上把简历保存为 PDF 的 3 种方法：使用简历制作应用、用 Pages 或 Word 导出、或者借助系统自带的打印功能生成 PDF，并说明如何命名文件、通过邮件发送或上传到招聘网站，以及为什么投递时应该首选 PDF 格式。
+- [如何写一封打动 HR 的英文求职信](https://cvbuilderapp.com/cn/guides/qiuzhixin/): 英文求职信（Cover Letter）怎么写？本文讲解四段式结构、开头与结尾的范例句、合适的篇幅、不知道收件人姓名时的称呼，以及如何在 iPhone 上用 CV Builder 写一封与简历风格统一的求职信并导出 PDF 一起投递。
+- [简历个人简介与自我评价的写法](https://cvbuilderapp.com/cn/guides/geren-jianjie/): 简历开头的个人简介或自我评价怎么写才不空洞？本文给出一个简单的三句话公式，并提供应届生、会计、销售、护士和程序员五个职业的中英文范例，帮你写出有具体内容、有数据支撑并且紧密贴合目标职位要求的个人简介，让 HR 在几秒钟内记住你。
+- [没有工作经验的应届生简历写法](https://cvbuilderapp.com/cn/guides/yingjiesheng-jianli/): 没有正式工作经验的应届生简历怎么写？本文介绍如何把教育背景、实习、兼职、课程项目、社团活动和志愿服务写成有说服力的成果，给出推荐的板块顺序和中英文范例句，并说明如何用手机快速做出一页清晰、重点突出、适合直接投递的一页简历。
+- [CV 和 Resume 的区别](https://cvbuilderapp.com/cn/guides/cv-resume-qubie/): CV 和 Resume 有什么区别？本文从篇幅、内容重点和使用国家三方面对比两者，说明在国内外企、海外求职、申请留学和奖学金时分别应该准备哪一种，并介绍如何在 CV Builder 中用同一份资料分别保存两个版本，按需投递。
+- [如何写出能通过 ATS 筛选的简历](https://cvbuilderapp.com/cn/guides/ats-jianli/): 很多外企和大公司会用 ATS 招聘系统自动筛选简历。本文解释 ATS 读取简历的方式，并提供一份关于版式、关键词、板块标题和文件格式的检查清单，帮你的简历顺利通过系统筛选、交到 HR 手中，同时避开求职者最常见的几个误区。
+- [简历照片：放还是不放](https://cvbuilderapp.com/cn/guides/jianli-zhaopian/): 简历到底要不要放照片？本文对比国内企业、外企以及美国、英国、德国、日本等不同国家的习惯做法，说明一张合格简历照片应满足哪些要求，并介绍如何在 iPhone 应用中根据投递对象和目标国家的习惯，灵活地添加或去掉简历上的照片。
+- [如何针对每个岗位修改简历](https://cvbuilderapp.com/cn/guides/jianli-gangwei/): 一份简历投所有岗位，面试邀请自然会变少。本文用 5 个步骤教你从职位描述中提取关键词、改写个人简介、重新排列成果顺序，并在 CV Builder 中为每家公司单独保存一个版本，十分钟就能完成一份更有针对性、更容易拿到面试的简历。
+
+## Language pages
 - [en](https://cvbuilderapp.com/)
 - [ru](https://cvbuilderapp.com/ru/)
 - [es](https://cvbuilderapp.com/es/)
@@ -36,279 +338,46 @@
 - [vi](https://cvbuilderapp.com/vi/)
 - [zh-CN](https://cvbuilderapp.com/cn/)
 
-## Contact
+## LLM-ready Q&A facts
+### How do I make a resume on my iPhone?
+Download CV Builder, fill in the guided sections (contacts, summary, experience, education, skills), choose a template and tap Download PDF. Most people finish in 15–30 minutes.
+
+### Is CV Builder free?
+CV Builder is free to download and comes with a free trial. Premium plans (weekly, monthly, annual or a one-time lifetime option) unlock full access; prices are shown in the app before you buy.
+
+### How do I save my resume as a PDF on iPhone?
+In CV Builder, tap Preview PDF to check it, then Download PDF to save it to Files or share it by email. The PDF keeps your layout identical on every device.
+
+### Can I write a cover letter in the app?
+Yes. CV Builder includes a cover letter creator that matches your resume design and exports as PDF.
+
+### Which resume template should I choose?
+Pick by industry and how you’ll apply: classic single-column for conservative fields and online portals, modern two-column for tech and creative roles. CV Builder has 100+ templates you can preview with your own content.
+
+### Are CV Builder resumes ATS-friendly?
+CV Builder exports text-based PDFs with standard section names. For large-company portals, choose a simple single-column template and mirror the job ad’s keywords.
+
+### Can I make a resume with no work experience?
+Yes. Put education first and use custom sections for projects, volunteering or activities — the app’s guided flow makes a strong one-page first resume.
+
+### Can I keep different resumes for different jobs?
+Yes. Store multiple resumes in the app and tailor the summary, skills and bullet order for each type of role.
+
+### Can I add a photo, signature or QR code?
+Yes. CV Builder has Photo and signature options and a Links & QR codes section that turns your LinkedIn or portfolio URL into a scannable code.
+
+### What is the difference between a CV and a resume?
+In the US and Canada a resume is a 1–2 page job document and a CV is a longer academic record; in the UK, Europe and most other countries “CV” means the job document. CV Builder makes both.
+
+### Does it work on iPad?
+Yes. CV Builder runs on both iPhone and iPad (iOS 18.6 or later), and the larger iPad screen makes previewing your resume easier.
+
+### Is my data private?
+Your resume data is stored on your device. The App Store privacy label lists only purchases and identifiers, not linked to your identity, and your personal information is not sold.
+
+## Contact and policies
 - Website: https://cvbuilderapp.com/
-- Support: mailto:c-basso@ya.ru
+- Privacy: https://cvbuilderapp.com/privacy.html
+- Terms: https://cvbuilderapp.com/terms.html
 
-## Guides (en)
-- [How to Make a Resume on iPhone in 15 Minutes](https://cvbuilderapp.com/guides/how-to-make-a-resume-on-iphone/): The fastest way to go from blank screen to a job-ready PDF — without a laptop.
-- [How to Save Your Resume as a PDF on iPhone](https://cvbuilderapp.com/guides/save-resume-as-pdf-on-iphone/): Three reliable ways to get a PDF resume out of your iPhone and into an application.
-- [CV Maker App: Create a Professional CV on Your Phone](https://cvbuilderapp.com/guides/cv-maker-app/): What a CV maker app does, what your CV must include, and how to finish one today.
-- [How to Write a Cover Letter on Your iPhone](https://cvbuilderapp.com/guides/cover-letter-app/): A 4-paragraph template, examples, and how to export a matching PDF from your phone.
-- [How to Add a QR Code to Your Resume](https://cvbuilderapp.com/guides/qr-code-on-resume/): Link printed resumes to your LinkedIn or portfolio — and where to place the code.
-- [How to Tailor Your Resume to Each Job](https://cvbuilderapp.com/guides/tailor-resume-to-job-description/): A repeatable 10-minute routine to match every application to the job ad.
-- [How to Choose the Best Resume Builder App for iPhone](https://cvbuilderapp.com/guides/best-resume-builder-app-for-iphone/): An honest 8-point checklist to pick a resume app that won’t waste your time.
-- [How to Write a CV That Gets Interviews](https://cvbuilderapp.com/guides/how-to-write-a-cv/): A section-by-section walkthrough with examples, length rules and mistakes to avoid.
-- [How to Make a Resume With No Work Experience](https://cvbuilderapp.com/guides/resume-with-no-experience/): Turn school, projects, volunteering and part-time gigs into a first resume that gets calls.
-- [How to Choose a Professional Resume Template](https://cvbuilderapp.com/guides/resume-templates/): Match a template to your industry, seniority and how you’ll apply — in 3 decisions.
-- [Resume Summary Examples (and How to Write Yours)](https://cvbuilderapp.com/guides/resume-summary-examples/): A simple 3-part formula and copy-ready summaries for every career stage.
-- [How to Make an ATS-Friendly Resume](https://cvbuilderapp.com/guides/ats-friendly-resume/): The format rules and keyword habits that keep your resume readable by job portals.
-- [CV vs Resume: What’s the Difference?](https://cvbuilderapp.com/guides/cv-vs-resume/): Length, purpose and regional differences — plus which one your application needs.
-- [Should You Put a Photo on Your CV?](https://cvbuilderapp.com/guides/cv-with-photo/): Country-by-country norms, photo tips, and how to add one cleanly.
-
-## Guides (ru)
-- [Как создать резюме на айфоне за 15 минут](https://cvbuilderapp.com/ru/guides/kak-sostavit-rezyume-na-iphone/): Самый быстрый путь от пустого экрана до готового PDF — без компьютера.
-- [Как сохранить резюме в PDF на iPhone](https://cvbuilderapp.com/ru/guides/rezyume-v-pdf-na-iphone/): Три надёжных способа получить PDF-резюме с iPhone и отправить его работодателю.
-- [Конструктор резюме: как создать резюме на телефоне](https://cvbuilderapp.com/ru/guides/konstruktor-rezyume/): Что умеет конструктор резюме, что должно быть в резюме и как получить PDF уже сегодня.
-- [Как написать сопроводительное письмо к резюме](https://cvbuilderapp.com/ru/guides/soprovoditelnoe-pismo/): Структура из 4 абзацев, готовый шаблон и PDF в стиле вашего резюме.
-- [Как адаптировать резюме под вакансию](https://cvbuilderapp.com/ru/guides/rezyume-pod-vakansiyu/): Повторяемый 10-минутный алгоритм, чтобы каждое резюме попадало в вакансию.
-- [Как выбрать приложение для создания резюме на iPhone](https://cvbuilderapp.com/ru/guides/prilozhenie-dlya-rezyume/): Честный чек-лист из 8 пунктов, чтобы не потерять время на неудачное приложение.
-- [Как правильно составить резюме, чтобы звали на собеседования](https://cvbuilderapp.com/ru/guides/kak-sostavit-rezyume/): Разбор каждого раздела с примерами, правила объёма и ошибки, которых стоит избегать.
-- [Что написать в резюме о себе: примеры и формула](https://cvbuilderapp.com/ru/guides/o-sebe-v-rezyume/): Простая формула из 3 частей и готовые примеры для любого этапа карьеры.
-- [Ключевые навыки в резюме: что указать и примеры](https://cvbuilderapp.com/ru/guides/klyuchevye-navyki-v-rezyume/): Какие навыки писать, как брать их из вакансии и примеры для популярных профессий.
-- [Как составить резюме без опыта работы](https://cvbuilderapp.com/ru/guides/rezyume-bez-opyta-raboty/): Учёба, проекты, стажировки и подработки — как превратить их в первое сильное резюме.
-- [Как выбрать шаблон резюме](https://cvbuilderapp.com/ru/guides/shablony-rezyume/): Подберите шаблон под сферу, уровень и способ отклика — за 3 решения.
-- [Как составить резюме на английском языке](https://cvbuilderapp.com/ru/guides/rezyume-na-angliyskom/): Структура, названия разделов, примеры фраз и ошибки при переводе резюме.
-- [Нужно ли фото в резюме и каким оно должно быть](https://cvbuilderapp.com/ru/guides/rezyume-s-foto/): Когда фото помогает, требования к снимку и как аккуратно добавить его в резюме.
-- [CV и резюме: в чём разница](https://cvbuilderapp.com/ru/guides/cv-i-rezyume-raznica/): Объём, назначение и различия по странам — и что нужно именно вам.
-
-## Guides (es)
-- [Cómo hacer un currículum en el celular en 15 minutos](https://cvbuilderapp.com/es/guias/como-hacer-un-curriculum-en-el-celular/): El camino más rápido de la pantalla en blanco a un PDF listo, sin ordenador.
-- [Cómo guardar tu currículum en PDF en el iPhone](https://cvbuilderapp.com/es/guias/guardar-curriculum-en-pdf-iphone/): Tres formas fiables de sacar tu CV en PDF del iPhone y enviarlo.
-- [Cómo elegir la mejor app para hacer tu currículum en iPhone](https://cvbuilderapp.com/es/guias/app-para-hacer-curriculum/): Un checklist honesto de 8 puntos para no perder tiempo con una mala app.
-- [Crear un currículum gratis en el móvil: guía práctica](https://cvbuilderapp.com/es/guias/crear-curriculum-gratis/): Qué hace un creador de CV, qué debe incluir tu currículum y cómo tener el PDF hoy.
-- [Cómo escribir una carta de presentación que funcione](https://cvbuilderapp.com/es/guias/carta-de-presentacion/): Estructura de 4 párrafos, plantilla y PDF con el estilo de tu currículum.
-- [Cómo adaptar tu currículum a cada oferta](https://cvbuilderapp.com/es/guias/adaptar-curriculum-a-una-oferta/): Una rutina de 10 minutos para que cada currículum encaje con la oferta.
-- [Cómo hacer un currículum que consiga entrevistas](https://cvbuilderapp.com/es/guias/como-hacer-un-curriculum/): Cada sección explicada con ejemplos, reglas de extensión y errores a evitar.
-- [Perfil profesional del currículum: ejemplos y cómo escribirlo](https://cvbuilderapp.com/es/guias/perfil-profesional-curriculum/): Una fórmula de 3 partes y ejemplos listos para cada etapa profesional.
-- [CV formato Harvard: qué es y cómo hacerlo](https://cvbuilderapp.com/es/guias/cv-formato-harvard/): Qué es, su estructura, un ejemplo y cómo hacerlo en el móvil.
-- [Cómo hacer un currículum sin experiencia laboral](https://cvbuilderapp.com/es/guias/curriculum-sin-experiencia/): Formación, prácticas, proyectos y voluntariado convertidos en un primer CV que funciona.
-- [Cómo elegir una plantilla de currículum](https://cvbuilderapp.com/es/guias/plantillas-de-curriculum/): Elige plantilla según sector, nivel y forma de postularte, en 3 decisiones.
-- [Cómo hacer un currículum compatible con ATS](https://cvbuilderapp.com/es/guias/cv-ats/): Reglas de formato y palabras clave para que los portales lean bien tu CV.
-- [¿Hay que poner foto en el currículum?](https://cvbuilderapp.com/es/guias/curriculum-con-foto/): Normas por país, cómo debe ser la foto y cómo añadirla bien.
-- [Hoja de vida, currículum vitae y resume: diferencias](https://cvbuilderapp.com/es/guias/hoja-de-vida-y-curriculum/): Extensión, uso y diferencias por país, y cuál necesitas tú.
-
-## Guides (fr)
-- [Comment faire un CV sur iPhone en 15 minutes](https://cvbuilderapp.com/fr/guides/faire-un-cv-sur-iphone/): Le chemin le plus rapide de l’écran vide au PDF prêt à envoyer, sans ordinateur.
-- [Comment enregistrer son CV en PDF sur iPhone](https://cvbuilderapp.com/fr/guides/cv-en-pdf-iphone/): Trois méthodes fiables pour sortir un CV PDF de l’iPhone et l’envoyer.
-- [Comment choisir une application pour faire son CV sur iPhone](https://cvbuilderapp.com/fr/guides/application-cv/): Une checklist honnête en 8 points pour ne pas perdre de temps avec une mauvaise app.
-- [Créer un CV gratuitement sur téléphone : le guide pratique](https://cvbuilderapp.com/fr/guides/creer-un-cv-gratuit/): Ce que fait un créateur de CV, ce que doit contenir votre CV et comment avoir le PDF aujourd’hui.
-- [Comment écrire une lettre de motivation qui fonctionne](https://cvbuilderapp.com/fr/guides/lettre-de-motivation/): La structure vous-moi-nous, un modèle à copier et un PDF au style de votre CV.
-- [Comment adapter son CV à chaque offre](https://cvbuilderapp.com/fr/guides/adapter-son-cv-a-une-offre/): Une routine de 10 minutes pour que chaque CV colle à l’offre.
-- [Comment faire un CV qui décroche des entretiens](https://cvbuilderapp.com/fr/guides/comment-faire-un-cv/): Chaque rubrique expliquée avec exemples, règles de longueur et erreurs à éviter.
-- [Phrase d’accroche du CV : exemples et méthode](https://cvbuilderapp.com/fr/guides/accroche-cv/): Une formule en 3 parties et des exemples prêts à adapter pour chaque profil.
-- [Quelles compétences mettre sur un CV ?](https://cvbuilderapp.com/fr/guides/competences-cv/): Savoir-faire, savoir-être, comment les choisir et exemples par métier.
-- [Comment faire un CV sans expérience professionnelle](https://cvbuilderapp.com/fr/guides/cv-sans-experience/): Formation, stages, projets et bénévolat transformés en un premier CV efficace.
-- [Comment choisir un modèle de CV](https://cvbuilderapp.com/fr/guides/modele-de-cv/): Choisissez un modèle selon secteur, niveau et mode de candidature, en 3 décisions.
-- [Comment faire un CV compatible ATS](https://cvbuilderapp.com/fr/guides/cv-ats/): Mise en forme et mots-clés pour que les logiciels de recrutement lisent bien votre CV.
-- [Faut-il mettre une photo sur son CV ?](https://cvbuilderapp.com/fr/guides/cv-avec-photo/): Usages par pays, conseils pour la photo et comment l’ajouter proprement.
-- [Comment faire un CV en anglais](https://cvbuilderapp.com/fr/guides/cv-en-anglais/): Structure, titres, traduction des diplômes et erreurs de franglais à éviter.
-
-## Guides (de)
-- [Lebenslauf am iPhone erstellen – in 15 Minuten](https://cvbuilderapp.com/de/ratgeber/lebenslauf-am-handy-erstellen/): Der schnellste Weg vom leeren Bildschirm zum fertigen PDF – ohne Computer.
-- [Lebenslauf am iPhone als PDF speichern](https://cvbuilderapp.com/de/ratgeber/lebenslauf-als-pdf-iphone/): Drei zuverlässige Wege zum PDF-Lebenslauf auf dem iPhone – und ab in die Bewerbung.
-- [Die richtige Lebenslauf-App fürs iPhone finden](https://cvbuilderapp.com/de/ratgeber/lebenslauf-app/): Eine ehrliche 8-Punkte-Checkliste, damit Sie keine Zeit mit der falschen App verlieren.
-- [Lebenslauf kostenlos am Handy erstellen: die Anleitung](https://cvbuilderapp.com/de/ratgeber/lebenslauf-kostenlos-erstellen/): Was ein Lebenslauf-Generator kann, was hineingehört und wie Sie heute zum PDF kommen.
-- [Anschreiben für die Bewerbung schreiben](https://cvbuilderapp.com/de/ratgeber/anschreiben/): Aufbau in 4 Absätzen, Muster zum Anpassen und PDF im Stil Ihres Lebenslaufs.
-- [Den Lebenslauf an jede Stelle anpassen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-anpassen/): Eine 10-Minuten-Routine, damit jeder Lebenslauf zur Anzeige passt.
-- [Lebenslauf schreiben, der zu Vorstellungsgesprächen führt](https://cvbuilderapp.com/de/ratgeber/lebenslauf-schreiben/): Jeder Abschnitt erklärt, mit Beispielen, Längenregeln und typischen Fehlern.
-- [Tabellarischer Lebenslauf: Aufbau und Muster](https://cvbuilderapp.com/de/ratgeber/tabellarischer-lebenslauf/): Aufbau, Reihenfolge, Datumsformat und Unterschrift – mit Muster.
-- [Kurzprofil im Lebenslauf: Beispiele und Formel](https://cvbuilderapp.com/de/ratgeber/kurzprofil-lebenslauf/): Eine Formel in 3 Teilen und Beispiele für jede Karrierestufe.
-- [Lebenslauf ohne Berufserfahrung schreiben](https://cvbuilderapp.com/de/ratgeber/lebenslauf-ohne-berufserfahrung/): Schule, Praktika, Projekte und Ehrenamt – zu einem starken ersten Lebenslauf.
-- [Die richtige Lebenslauf-Vorlage wählen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-vorlagen/): Vorlage nach Branche, Karrierestufe und Bewerbungsweg wählen – in 3 Entscheidungen.
-- [Einen ATS-tauglichen Lebenslauf erstellen](https://cvbuilderapp.com/de/ratgeber/lebenslauf-ats/): Formatierung und Schlüsselwörter, damit Bewerberportale Ihren Lebenslauf richtig lesen.
-- [Bewerbungsfoto: Ja oder nein – und wie?](https://cvbuilderapp.com/de/ratgeber/bewerbungsfoto/): Rechtslage, Gepflogenheiten, Tipps für das Foto und sauberes Einfügen.
-- [Europass-Lebenslauf: wann er sich lohnt und die Alternative](https://cvbuilderapp.com/de/ratgeber/europass-lebenslauf/): Wann Europass sinnvoll ist, seine Abschnitte, Sprachniveaus und die Alternative.
-
-## Guides (it)
-- [Come fare il curriculum sull’iPhone in 15 minuti](https://cvbuilderapp.com/it/guide/curriculum-sul-telefono/): La strada più veloce dalla pagina bianca al PDF pronto, senza computer.
-- [Come salvare il curriculum in PDF sull’iPhone](https://cvbuilderapp.com/it/guide/curriculum-pdf-iphone/): Tre metodi affidabili per ottenere il CV in PDF dall’iPhone e inviarlo.
-- [Curriculum vitae europeo: guida completa](https://cvbuilderapp.com/it/guide/curriculum-europeo/): Cos’è, quando serve, come si compila e l’alternativa moderna.
-- [Come scegliere l’app per fare il curriculum su iPhone](https://cvbuilderapp.com/it/guide/app-curriculum/): Una checklist onesta in 8 punti per non perdere tempo con l’app sbagliata.
-- [Creare un curriculum gratis: opzioni oneste e come farlo](https://cvbuilderapp.com/it/guide/creare-curriculum-gratis/): Cosa è davvero gratis, cosa mettere nel CV e come arrivare al PDF.
-- [Come scrivere una lettera di presentazione efficace](https://cvbuilderapp.com/it/guide/lettera-di-presentazione/): Struttura in 4 paragrafi, modello da copiare e PDF nello stile del tuo CV.
-- [Come adattare il curriculum a ogni offerta](https://cvbuilderapp.com/it/guide/adattare-curriculum-offerta/): Una routine di 10 minuti per far combaciare ogni CV con l’annuncio.
-- [Come fare un curriculum vitae che porta ai colloqui](https://cvbuilderapp.com/it/guide/come-fare-un-curriculum/): Ogni sezione spiegata con esempi, lunghezza giusta, privacy ed errori da evitare.
-- [Profilo personale del curriculum: esempi e come scriverlo](https://cvbuilderapp.com/it/guide/profilo-personale-curriculum/): Una formula in 3 parti ed esempi pronti per ogni fase della carriera.
-- [Quali competenze inserire nel curriculum](https://cvbuilderapp.com/it/guide/competenze-curriculum/): Hard e soft skill, come sceglierle dall’annuncio ed esempi per professione.
-- [Come fare un curriculum senza esperienza lavorativa](https://cvbuilderapp.com/it/guide/curriculum-senza-esperienza/): Studi, tirocini, progetti e volontariato trasformati in un primo CV efficace.
-- [Come scegliere un modello di curriculum vitae](https://cvbuilderapp.com/it/guide/modelli-curriculum/): Scegli il modello in base a settore, livello e canale — in 3 decisioni.
-- [Come fare un curriculum compatibile con gli ATS](https://cvbuilderapp.com/it/guide/curriculum-ats/): Formattazione e parole chiave per far leggere bene il CV ai portali.
-- [Serve la foto nel curriculum?](https://cvbuilderapp.com/it/guide/curriculum-con-foto/): Usanze per paese, come deve essere la foto e come inserirla bene.
-
-## Guides (pt)
-- [Como fazer o currículo no iPhone em 15 minutos](https://cvbuilderapp.com/pt/guias/curriculo-no-telemovel/): O caminho mais rápido do ecrã em branco ao PDF pronto, sem computador.
-- [Como guardar o currículo em PDF no iPhone](https://cvbuilderapp.com/pt/guias/curriculo-pdf-iphone/): Três métodos fiáveis para tirar o CV em PDF do iPhone e enviá-lo.
-- [Curriculum vitae Europass (modelo europeu): guia completo](https://cvbuilderapp.com/pt/guias/curriculo-europass/): Modelo europeu: o que é, como criar grátis, como se preenche e a alternativa moderna.
-- [Como editar e atualizar o seu CV Europass](https://cvbuilderapp.com/pt/guias/editar-cv-europass/): Atualizar o CV Europass no portal oficial, voltar a carregar o PDF e resolver problemas comuns.
-- [Como escolher a aplicação para fazer o currículo no iPhone](https://cvbuilderapp.com/pt/guias/app-para-fazer-curriculo/): Uma checklist honesta em 8 pontos para não perder tempo com a aplicação errada.
-- [Fazer um currículo grátis: opções honestas e como fazer](https://cvbuilderapp.com/pt/guias/fazer-curriculo-gratis/): O que é mesmo grátis, o que pôr no CV e como chegar ao PDF.
-- [Como escrever uma carta de apresentação eficaz](https://cvbuilderapp.com/pt/guias/carta-de-apresentacao/): Estrutura em 4 parágrafos, modelo para copiar e PDF no estilo do seu CV.
-- [Como adaptar o currículo a cada vaga](https://cvbuilderapp.com/pt/guias/adaptar-curriculo-a-vaga/): Uma rotina de 10 minutos para cada CV bater certo com o anúncio.
-- [Como fazer um curriculum vitae simples e eficaz](https://cvbuilderapp.com/pt/guias/como-fazer-um-curriculo/): Cada secção explicada com exemplos, tamanho certo e erros a evitar.
-- [Perfil profissional do currículo: exemplos e como escrever](https://cvbuilderapp.com/pt/guias/perfil-profissional-curriculo/): Uma fórmula em 3 partes e exemplos prontos para cada fase da carreira.
-- [Que competências pôr no currículo](https://cvbuilderapp.com/pt/guias/competencias-curriculo/): Competências técnicas e pessoais, como escolhê-las e exemplos por profissão.
-- [Como fazer um currículo sem experiência profissional](https://cvbuilderapp.com/pt/guias/curriculo-sem-experiencia/): Estudos, estágios, projetos e voluntariado transformados num primeiro CV eficaz.
-- [Como escolher um modelo de curriculum vitae](https://cvbuilderapp.com/pt/guias/modelos-de-curriculo/): Escolha o modelo por setor, nível e canal — em 3 decisões.
-- [Como fazer um currículo compatível com ATS](https://cvbuilderapp.com/pt/guias/curriculo-ats/): Formatação e palavras-chave para os portais lerem bem o seu CV.
-- [Deve pôr foto no currículo?](https://cvbuilderapp.com/pt/guias/curriculo-com-foto/): Costumes por país, como deve ser a foto e como a inserir bem.
-
-## Guides (ja)
-- [英文履歴書（レジュメ）の書き方：日本の履歴書との違いと例文](https://cvbuilderapp.com/jp/guides/eibun-rirekisho-kakikata/): 日本の履歴書との違い、構成、英語表記と例文をまとめて。
-- [iPhoneで英文レジュメを15分で作る方法](https://cvbuilderapp.com/jp/guides/sumaho-resume-sakusei/): パソコンなしで、白紙からPDFまで最短ルートで。
-- [外資系転職で通るレジュメの作り方](https://cvbuilderapp.com/jp/guides/gaishikei-tenshoku-resume/): 外資系が見るポイント、成果の書き方、必要書類をまとめて。
-- [iPhoneでレジュメをPDFにする方法](https://cvbuilderapp.com/jp/guides/resume-pdf-iphone/): iPhoneからPDFを作って送るための確実な3つの方法。
-- [履歴書・レジュメ作成アプリの選び方（iPhone）](https://cvbuilderapp.com/jp/guides/rirekisho-app/): 日本式か英文か、PDF・料金・プライバシーまで8つのポイントで比較。
-- [英文カバーレターの書き方：構成と例文](https://cvbuilderapp.com/jp/guides/eigo-cover-letter/): 4段落構成と例文テンプレート、レジュメとお揃いのPDFまで。
-- [英文レジュメのSummary（自己PR）の書き方と例文](https://cvbuilderapp.com/jp/guides/jiko-pr-summary/): 3ステップの型と、職種別・新卒・キャリアチェンジの例文。
-- [職務経歴書の書き方と英文レジュメへの活かし方](https://cvbuilderapp.com/jp/guides/shokumu-keirekisho/): 構成の型、職務要約の例文、英文レジュメへの転用まで。
-- [CVとレジュメ（Resume）の違い](https://cvbuilderapp.com/jp/guides/cv-resume-chigai/): 長さ・内容・国ごとの違いと、日本の書類との対応関係。
-- [レジュメを応募先ごとに最適化する方法](https://cvbuilderapp.com/jp/guides/resume-ouboshaki-betsu/): 10分でできる、求人ごとのレジュメ最適化ルーティン。
-- [職歴なしでも書ける英文レジュメ（新卒・学生向け）](https://cvbuilderapp.com/jp/guides/shinsotsu-eibun-resume/): 学業・インターン・アルバイト・留学を英文レジュメで活かす方法。
-- [英文レジュメのテンプレートの選び方](https://cvbuilderapp.com/jp/guides/resume-template/): 業界・経験・応募方法の3つで選ぶテンプレートの決め方。
-- [ATS（採用管理システム）に強いレジュメの作り方](https://cvbuilderapp.com/jp/guides/ats-resume/): 採用管理システムに正しく読まれる書式とキーワードのコツ。
-- [英文レジュメに写真は必要か：国別ルールと注意点](https://cvbuilderapp.com/jp/guides/resume-shashin/): 国ごとの慣習と、写真あり・なしの版の作り分け方。
-
-## Guides (ko)
-- [영문 이력서 작성법: 한국식 이력서와의 차이와 예시](https://cvbuilderapp.com/ko/guides/yeongmun-iryeokseo/): 한국식 이력서와의 차이, 구성, 영어 표기와 예문을 한눈에.
-- [아이폰으로 영문 이력서를 15분 만에 만드는 법](https://cvbuilderapp.com/ko/guides/smartphone-resume/): PC 없이 빈 화면에서 PDF 완성까지 가장 빠른 길.
-- [외국계 기업 영문 이력서 작성법](https://cvbuilderapp.com/ko/guides/oegugye-resume/): 국문 이력서와 다른 점과 성과 중심 쓰기.
-- [아이폰에서 이력서를 PDF로 만드는 법](https://cvbuilderapp.com/ko/guides/resume-pdf-iphone/): 아이폰에서 PDF를 만들고 보내는 확실한 3가지 방법.
-- [이력서 앱 고르는 법 (아이폰)](https://cvbuilderapp.com/ko/guides/iryeokseo-app/): 한국식이냐 영문이냐, PDF·요금·개인정보까지 8가지 기준.
-- [영문 커버레터 작성법](https://cvbuilderapp.com/ko/guides/yeongmun-cover-letter/): 4단 구성과 예시 문장으로 한 페이지 커버레터 완성.
-- [자기소개서와 커버레터, 무엇이 다른가](https://cvbuilderapp.com/ko/guides/jagisogaeseo-cover-letter/): 목적·길이·구성 비교와 바꿔 쓰는 요령.
-- [영문 이력서 Summary(자기소개 요약) 쓰는 법](https://cvbuilderapp.com/ko/guides/resume-summary/): 2~3문장 공식과 바로 쓰는 직무별 예시.
-- [CV와 Resume의 차이](https://cvbuilderapp.com/ko/guides/cv-resume-chai/): 길이·내용·국가별 차이를 한눈에.
-- [채용 공고별로 이력서를 맞춤화하는 법](https://cvbuilderapp.com/ko/guides/resume-tailor/): 키워드 추출부터 버전 관리까지 5단계.
-- [신입·무경력 영문 이력서 쓰는 법](https://cvbuilderapp.com/ko/guides/sinip-yeongmun-resume/): 인턴·프로젝트·동아리를 성과로 바꾸는 법.
-- [영문 이력서 템플릿 선택 가이드](https://cvbuilderapp.com/ko/guides/resume-template/): 직무별로 어울리는 디자인과 ATS 호환성.
-- [ATS(채용 관리 시스템)에 강한 이력서 작성법](https://cvbuilderapp.com/ko/guides/ats-resume/): ATS가 읽는 방식과 서식·키워드 체크리스트.
-- [영문 이력서 사진, 넣을까 말까](https://cvbuilderapp.com/ko/guides/resume-photo/): 국가별 관행과 사진을 넣는 경우의 기준.
-
-## Guides (nl)
-- [Een cv maken in 7 stappen](https://cvbuilderapp.com/nl/tips/cv-maken/): De indeling, wat je per onderdeel schrijft en veelgemaakte fouten.
-- [Zo maak je een cv op je iPhone](https://cvbuilderapp.com/nl/tips/cv-maken-op-telefoon/): Zonder laptop een professioneel cv in 15–30 minuten.
-- [Een cv-app kiezen voor je iPhone](https://cvbuilderapp.com/nl/tips/cv-app/): Checklist: sjablonen, PDF, taal, privacy en prijs.
-- [CV Maker: je cv maken zonder opmaakgedoe](https://cvbuilderapp.com/nl/tips/cv-maker/): Wat een cv maker doet en hoe je hem gebruikt.
-- [Zo schrijf je een sterke motivatiebrief](https://cvbuilderapp.com/nl/tips/motivatiebrief-schrijven/): Vier alinea’s, sterke openingszinnen en een nette afsluiting.
-- [Je cv als PDF opslaan op de iPhone](https://cvbuilderapp.com/nl/tips/cv-opslaan-als-pdf/): Drie betrouwbare manieren om een PDF te maken en te versturen.
-- [Gratis een cv maken: de eerlijke opties](https://cvbuilderapp.com/nl/tips/gratis-cv-maken/): Echt gratis opties versus apps met premium.
-- [Een persoonlijk profiel schrijven voor je cv](https://cvbuilderapp.com/nl/tips/persoonlijk-profiel-cv/): Formule in drie zinnen en voorbeelden per beroep.
-- [CV-voorbeelden en sjablonen kiezen](https://cvbuilderapp.com/nl/tips/cv-voorbeeld-sjablonen/): Klassiek, modern of creatief: per branche het juiste ontwerp.
-- [Een cv maken zonder werkervaring](https://cvbuilderapp.com/nl/tips/cv-zonder-werkervaring/): Opleiding, stages en bijbanen omzetten in resultaten.
-- [Zo pas je je cv aan op elke vacature](https://cvbuilderapp.com/nl/tips/cv-aanpassen-vacature/): Van kernwoorden tot een eigen versie per vacature.
-- [Een cv dat door ATS-systemen komt](https://cvbuilderapp.com/nl/tips/ats-cv/): Hoe ATS leest en een checklist voor opmaak en kernwoorden.
-- [Een foto op je cv: wel of niet?](https://cvbuilderapp.com/nl/tips/cv-met-foto/): Gewoonten per land en eisen voor een goede cv-foto.
-- [Het Europass-cv uitgelegd](https://cvbuilderapp.com/nl/tips/europass-cv/): Wanneer Europass nodig is en wanneer een eigen cv beter werkt.
-
-## Guides (pl)
-- [Jak napisać dobre CV w 7 krokach](https://cvbuilderapp.com/pl/poradniki/jak-napisac-cv/): Układ sekcji, co wpisać i czego unikać.
-- [Jak zrobić CV na iPhonie](https://cvbuilderapp.com/pl/poradniki/cv-na-telefonie/): Profesjonalne CV bez komputera w 15–30 minut.
-- [Jak wybrać aplikację do CV na iPhone](https://cvbuilderapp.com/pl/poradniki/aplikacja-do-cv/): Lista kontrolna: szablony, PDF, język, prywatność, cena.
-- [Kreator CV: CV bez walki z formatowaniem](https://cvbuilderapp.com/pl/poradniki/kreator-cv/): Jak działa kreator CV i co jest w nim płatne.
-- [Jak napisać list motywacyjny](https://cvbuilderapp.com/pl/poradniki/list-motywacyjny/): Cztery akapity, mocne otwarcie i dobre zakończenie.
-- [Klauzula RODO w CV — wzór i zasady](https://cvbuilderapp.com/pl/poradniki/klauzula-rodo-cv/): Standardowa treść, zgoda na przyszłe rekrutacje i miejsce w CV.
-- [Jak zapisać CV w PDF na iPhonie](https://cvbuilderapp.com/pl/poradniki/cv-pdf-iphone/): Trzy pewne sposoby na PDF i wysyłkę.
-- [Jak napisać CV po angielsku](https://cvbuilderapp.com/pl/poradniki/cv-po-angielsku/): Nazwy sekcji, czasowniki i zapis dat po angielsku.
-- [Jak napisać podsumowanie zawodowe w CV](https://cvbuilderapp.com/pl/poradniki/podsumowanie-zawodowe-cv/): Formuła w trzech zdaniach i przykłady dla różnych zawodów.
-- [Jak napisać CV bez doświadczenia](https://cvbuilderapp.com/pl/poradniki/cv-bez-doswiadczenia/): Szkoła, praktyki i praca dorywcza zamienione w wyniki.
-- [Wzory CV — jak wybrać szablon](https://cvbuilderapp.com/pl/poradniki/wzory-cv/): Klasyczny, nowoczesny czy kreatywny — według branży.
-- [Jak przygotować CV przyjazne systemom ATS](https://cvbuilderapp.com/pl/poradniki/cv-ats/): Jak czyta ATS i lista kontrolna formatowania.
-- [Zdjęcie w CV — tak czy nie?](https://cvbuilderapp.com/pl/poradniki/cv-ze-zdjeciem/): Zwyczaje w różnych krajach i wymagania dla zdjęcia.
-- [Jak dopasować CV do każdej oferty](https://cvbuilderapp.com/pl/poradniki/dopasowanie-cv-do-oferty/): Od słów kluczowych do osobnej wersji CV.
-
-## Guides (ro)
-- [Cum să faci un CV bun în 7 pași](https://cvbuilderapp.com/ro/ghiduri/cum-sa-faci-un-cv/): Structura, ce scrii în fiecare secțiune și ce să eviți.
-- [Cum faci un CV pe iPhone](https://cvbuilderapp.com/ro/ghiduri/cv-pe-telefon/): CV profesional fără calculator în 15–30 de minute.
-- [Cum alegi o aplicație pentru CV pe iPhone](https://cvbuilderapp.com/ro/ghiduri/aplicatie-cv/): Listă de verificare: modele, PDF, limbă, confidențialitate, preț.
-- [Creator de CV: CV fără bătăi de cap cu formatarea](https://cvbuilderapp.com/ro/ghiduri/creare-cv/): Cum funcționează un creator de CV și ce se plătește.
-- [CV-ul Europass pe înțelesul tuturor](https://cvbuilderapp.com/ro/ghiduri/cv-europass/): Când e nevoie de Europass și când un CV propriu e mai bun.
-- [Cum scrii o scrisoare de intenție](https://cvbuilderapp.com/ro/ghiduri/scrisoare-de-intentie/): Patru paragrafe, un început puternic și o încheiere bună.
-- [Model CV — cum alegi șablonul](https://cvbuilderapp.com/ro/ghiduri/modele-cv/): Clasic, modern sau creativ — în funcție de domeniu.
-- [Cum salvezi CV-ul ca PDF pe iPhone](https://cvbuilderapp.com/ro/ghiduri/cv-pdf-iphone/): Trei metode sigure pentru PDF și trimitere.
-- [Cum scrii un CV în engleză](https://cvbuilderapp.com/ro/ghiduri/cv-in-engleza/): Titluri de secțiuni, verbe și formatul datelor în engleză.
-- [Cum scrii profilul profesional din CV](https://cvbuilderapp.com/ro/ghiduri/profil-profesional-cv/): Formulă în trei propoziții și exemple pe profesii.
-- [Cum faci un CV fără experiență](https://cvbuilderapp.com/ro/ghiduri/cv-fara-experienta/): Studii, practică și part-time transformate în rezultate.
-- [Cum faci un CV compatibil cu ATS](https://cvbuilderapp.com/ro/ghiduri/cv-ats/): Cum citește un ATS și listă de verificare pentru formatare.
-- [Poza în CV — da sau nu?](https://cvbuilderapp.com/ro/ghiduri/cv-cu-poza/): Obiceiuri pe țări și cerințe pentru o poză bună.
-- [Cum adaptezi CV-ul la fiecare job](https://cvbuilderapp.com/ro/ghiduri/adaptare-cv-job/): De la cuvinte cheie la o versiune pentru fiecare job.
-
-## Guides (th)
-- [วิธีเขียนเรซูเม่ภาษาอังกฤษให้ผ่านการคัดเลือก](https://cvbuilderapp.com/th/guides/resume-phasa-angkrit/): โครงสร้าง คำกริยา และตัวอย่างประโยคภาษาอังกฤษ
-- [วิธีทำเรซูเม่บน iPhone](https://cvbuilderapp.com/th/guides/tham-resume-mue-thue/): ได้เรซูเม่มืออาชีพใน 15–30 นาทีโดยไม่ต้องใช้คอม
-- [วิธีเลือกแอปทำเรซูเม่สำหรับ iPhone](https://cvbuilderapp.com/th/guides/app-resume/): เช็กลิสต์: เทมเพลต PDF ภาษา ความเป็นส่วนตัว ราคา
-- [วิธีเขียนเรซูเม่ใน 7 ขั้นตอน](https://cvbuilderapp.com/th/guides/withi-khian-resume/): ลำดับหัวข้อ สิ่งที่ควรเขียน และสิ่งที่ควรเลี่ยง
-- [เรซูเม่สำหรับสมัครงานบริษัทต่างชาติ](https://cvbuilderapp.com/th/guides/resume-borisat-tangchat/): ข้อมูลที่ควรตัด การเขียนผลงาน และการปรับตามงาน
-- [วิธีบันทึกเรซูเม่เป็น PDF บน iPhone](https://cvbuilderapp.com/th/guides/resume-pdf-iphone/): 3 วิธีที่ได้ผลในการทำ PDF และส่งไฟล์
-- [วิธีเขียน Cover Letter ภาษาอังกฤษ](https://cvbuilderapp.com/th/guides/cover-letter/): 4 ย่อหน้า ประโยคเปิดที่ดี และการปิดท้ายอย่างมืออาชีพ
-- [CV กับ Resume ต่างกันอย่างไร](https://cvbuilderapp.com/th/guides/cv-resume-tangkan/): เปรียบเทียบความยาว เนื้อหา และประเทศที่ใช้
-- [วิธีเขียน Summary (สรุปประวัติ) ในเรซูเม่](https://cvbuilderapp.com/th/guides/resume-summary/): สูตร 2–3 ประโยคและตัวอย่างพร้อมใช้
-- [วิธีเขียนเรซูเม่สำหรับนักศึกษาจบใหม่](https://cvbuilderapp.com/th/guides/resume-jop-mai/): เปลี่ยนฝึกงาน กิจกรรม และพาร์ทไทม์ให้เป็นผลงาน
-- [วิธีเลือกเทมเพลตเรซูเม่](https://cvbuilderapp.com/th/guides/resume-template/): คลาสสิก โมเดิร์น หรือครีเอทีฟ ตามสายงาน
-- [วิธีทำเรซูเม่ให้ผ่านระบบ ATS](https://cvbuilderapp.com/th/guides/ats-resume/): ATS อ่านอย่างไร และเช็กลิสต์การจัดรูปแบบ
-- [รูปในเรซูเม่: ใส่หรือไม่ใส่](https://cvbuilderapp.com/th/guides/resume-photo/): ธรรมเนียมแต่ละประเทศและรูปแบบรูปที่เหมาะสม
-- [วิธีปรับเรซูเม่ให้ตรงกับแต่ละประกาศงาน](https://cvbuilderapp.com/th/guides/resume-tailor/): ตั้งแต่ดึงคีย์เวิร์ดจนถึงการเก็บหลายฉบับ
-
-## Guides (tr)
-- [İyi bir CV 7 adımda nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/cv-nasil-hazirlanir/): Bölüm sırası, ne yazılır ve nelerden kaçınılır.
-- [iPhone’da CV nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/telefondan-cv-hazirlama/): Bilgisayarsız, 15–30 dakikada profesyonel CV.
-- [iPhone için CV hazırlama uygulaması nasıl seçilir](https://cvbuilderapp.com/tr/rehber/cv-hazirlama-uygulamasi/): Kontrol listesi: şablonlar, PDF, dil, gizlilik, fiyat.
-- [CV oluşturucu: biçimlendirme derdi olmadan CV](https://cvbuilderapp.com/tr/rehber/cv-olusturucu/): CV oluşturucu nasıl çalışır ve neler ücretlidir.
-- [İş başvurusu için ön yazı nasıl yazılır](https://cvbuilderapp.com/tr/rehber/on-yazi/): Dört paragraf, güçlü açılış ve düzgün kapanış.
-- [Ücretsiz CV hazırlama: dürüst seçenekler](https://cvbuilderapp.com/tr/rehber/ucretsiz-cv-hazirlama/): Gerçekten ücretsiz seçenekler ve premium uygulamalar.
-- [iPhone’da CV’yi PDF olarak kaydetme](https://cvbuilderapp.com/tr/rehber/cv-pdf-iphone/): PDF oluşturmanın ve göndermenin 3 güvenilir yolu.
-- [İngilizce CV hazırlama rehberi](https://cvbuilderapp.com/tr/rehber/ingilizce-cv/): Bölüm başlıkları, fiiller ve tarih formatı.
-- [CV örnekleri ve şablon seçimi](https://cvbuilderapp.com/tr/rehber/cv-ornekleri-sablonlari/): Sektöre göre klasik, modern veya yaratıcı.
-- [CV’de özet (profil) nasıl yazılır](https://cvbuilderapp.com/tr/rehber/cv-ozet-ornekleri/): Üç cümlelik formül ve mesleklere göre örnekler.
-- [İş deneyimi olmadan CV hazırlama](https://cvbuilderapp.com/tr/rehber/deneyimsiz-cv/): Staj, proje ve yarı zamanlı işleri sonuca çevirin.
-- [ATS uyumlu CV nasıl hazırlanır](https://cvbuilderapp.com/tr/rehber/ats-uyumlu-cv/): ATS nasıl okur ve biçim kontrol listesi.
-- [CV’de fotoğraf: koymalı mı, koymamalı mı?](https://cvbuilderapp.com/tr/rehber/cv-fotograf/): Ülkelere göre gelenekler ve iyi fotoğrafın özellikleri.
-- [CV her ilana göre nasıl uyarlanır](https://cvbuilderapp.com/tr/rehber/cv-ilana-gore-uyarlama/): Anahtar kelimelerden ayrı sürümlere.
-
-## Guides (uk)
-- [Як написати хороше резюме за 7 кроків](https://cvbuilderapp.com/uk/guides/yak-napysaty-rezyume/): Порядок розділів, що писати та чого уникати.
-- [Як створити резюме на iPhone](https://cvbuilderapp.com/uk/guides/rezyume-na-telefoni/): Професійне резюме без комп’ютера за 15–30 хвилин.
-- [Як обрати додаток для резюме на iPhone](https://cvbuilderapp.com/uk/guides/dodatok-dlya-rezyume/): Чек-лист: шаблони, PDF, мова, конфіденційність, ціна.
-- [Конструктор резюме: резюме без мороки з оформленням](https://cvbuilderapp.com/uk/guides/stvoryty-rezyume/): Як працює конструктор і що в ньому платне.
-- [Як написати супровідний лист](https://cvbuilderapp.com/uk/guides/suprovidnyi-lyst/): Чотири абзаци, сильний початок і гарне завершення.
-- [Як зберегти резюме у PDF на iPhone](https://cvbuilderapp.com/uk/guides/rezyume-pdf-iphone/): Три надійні способи зробити PDF і надіслати.
-- [Як написати резюме англійською](https://cvbuilderapp.com/uk/guides/rezyume-anhliiskoyu/): Назви розділів, дієслова та формат дат англійською.
-- [Як написати розділ «Про себе» в резюме](https://cvbuilderapp.com/uk/guides/pro-sebe-v-rezyume/): Формула з трьох речень і приклади за професіями.
-- [Як скласти резюме без досвіду роботи](https://cvbuilderapp.com/uk/guides/rezyume-bez-dosvidu/): Стажування, проєкти й підробітки як результати.
-- [Як обрати шаблон резюме](https://cvbuilderapp.com/uk/guides/shablony-rezyume/): Класичний, сучасний чи креативний — за галуззю.
-- [Як зробити резюме, зрозуміле для ATS](https://cvbuilderapp.com/uk/guides/ats-rezyume/): Як читає ATS і чек-лист оформлення.
-- [Фото в резюме — так чи ні?](https://cvbuilderapp.com/uk/guides/rezyume-z-foto/): Звичаї різних країн і вимоги до фото.
-- [CV і резюме — у чому різниця](https://cvbuilderapp.com/uk/guides/cv-i-rezyume/): Обсяг, зміст і країни — в одній таблиці.
-- [Як адаптувати резюме під кожну вакансію](https://cvbuilderapp.com/uk/guides/rezyume-pid-vakansiyu/): Від ключових слів до окремої версії під компанію.
-
-## Guides (vi)
-- [Cách viết CV xin việc trong 7 bước](https://cvbuilderapp.com/vi/huong-dan/cach-viet-cv/): Thứ tự các mục, nên viết gì và tránh gì.
-- [Cách tạo CV trên iPhone](https://cvbuilderapp.com/vi/huong-dan/tao-cv-tren-dien-thoai/): CV chuyên nghiệp không cần máy tính trong 15–30 phút.
-- [Cách chọn app tạo CV cho iPhone](https://cvbuilderapp.com/vi/huong-dan/app-tao-cv/): Danh sách kiểm tra: mẫu, PDF, ngôn ngữ, quyền riêng tư, giá.
-- [Cách viết CV tiếng Anh chuẩn](https://cvbuilderapp.com/vi/huong-dan/cv-tieng-anh/): Tiêu đề mục, động từ và cách ghi ngày tháng.
-- [Cách chọn mẫu CV phù hợp](https://cvbuilderapp.com/vi/huong-dan/mau-cv/): Cổ điển, hiện đại hay sáng tạo — theo ngành.
-- [Cách viết thư xin việc gây ấn tượng](https://cvbuilderapp.com/vi/huong-dan/thu-xin-viec/): 4 đoạn, mở đầu ấn tượng và kết thúc chuyên nghiệp.
-- [Cách lưu CV thành file PDF trên iPhone](https://cvbuilderapp.com/vi/huong-dan/cv-pdf-iphone/): 3 cách chắc chắn để tạo PDF và gửi đi.
-- [Cách viết mục tiêu nghề nghiệp (Summary) trong CV](https://cvbuilderapp.com/vi/huong-dan/muc-tieu-nghe-nghiep/): Công thức 3 câu và ví dụ theo nghề.
-- [Cách viết CV khi chưa có kinh nghiệm](https://cvbuilderapp.com/vi/huong-dan/cv-sinh-vien/): Biến thực tập, dự án và làm thêm thành thành tích.
-- [CV cho công ty nước ngoài và tập đoàn đa quốc gia](https://cvbuilderapp.com/vi/huong-dan/cv-cong-ty-nuoc-ngoai/): Thông tin nên bỏ, cách viết thành tích và điều chỉnh.
-- [CV và Resume khác nhau thế nào](https://cvbuilderapp.com/vi/huong-dan/cv-va-resume/): So sánh độ dài, nội dung và nơi sử dụng.
-- [Cách làm CV thân thiện với ATS](https://cvbuilderapp.com/vi/huong-dan/cv-ats/): ATS đọc CV thế nào và danh sách kiểm tra định dạng.
-- [Ảnh trong CV: có nên để không?](https://cvbuilderapp.com/vi/huong-dan/cv-co-anh/): Thói quen từng nước và tiêu chuẩn ảnh CV.
-- [Cách điều chỉnh CV cho từng tin tuyển dụng](https://cvbuilderapp.com/vi/huong-dan/cv-theo-vi-tri/): Từ từ khóa đến bản CV riêng cho từng công ty.
-
-## Guides (zh-CN)
-- [英文简历写作完全指南](https://cvbuilderapp.com/cn/guides/yingwen-jianli/): 标准结构、常用动词和范例句。
-- [如何在 iPhone 上制作简历](https://cvbuilderapp.com/cn/guides/shouji-zuo-jianli/): 不用电脑，15–30 分钟做好专业简历。
-- [如何挑选 iPhone 简历制作 App](https://cvbuilderapp.com/cn/guides/jianli-zhizuo-app/): 检查清单：模板、PDF、语言、隐私、价格。
-- [7 步写出一份好简历](https://cvbuilderapp.com/cn/guides/jianli-zenme-xie/): 板块顺序、写什么以及要避免什么。
-- [如何选择合适的简历模板](https://cvbuilderapp.com/cn/guides/jianli-moban/): 按行业选择经典、现代或创意风格。
-- [外企与跨国公司求职简历指南](https://cvbuilderapp.com/cn/guides/waiqi-jianli/): 该删的信息、成果写法和关键词调整。
-- [如何在 iPhone 上把简历保存为 PDF](https://cvbuilderapp.com/cn/guides/jianli-pdf/): 3 种可靠方法生成并发送 PDF。
-- [如何写一封打动 HR 的英文求职信](https://cvbuilderapp.com/cn/guides/qiuzhixin/): 四段结构、有力开头和专业结尾。
-- [简历个人简介与自我评价的写法](https://cvbuilderapp.com/cn/guides/geren-jianjie/): 三句话公式和按职业分类的范例。
-- [没有工作经验的应届生简历写法](https://cvbuilderapp.com/cn/guides/yingjiesheng-jianli/): 把实习、项目和兼职写成成果。
-- [CV 和 Resume 的区别](https://cvbuilderapp.com/cn/guides/cv-resume-qubie/): 篇幅、内容和使用地区一表看懂。
-- [如何写出能通过 ATS 筛选的简历](https://cvbuilderapp.com/cn/guides/ats-jianli/): ATS 如何读简历，以及版式检查清单。
-- [简历照片：放还是不放](https://cvbuilderapp.com/cn/guides/jianli-zhaopian/): 各国习惯与简历照片要求。
-- [如何针对每个岗位修改简历](https://cvbuilderapp.com/cn/guides/jianli-gangwei/): 从提取关键词到分版本保存。
+Last updated: 2026-12-17

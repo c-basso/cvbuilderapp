@@ -1,0 +1,88 @@
+{
+  "priority": 4,
+  "en": "best-resume-builder-app-for-iphone",
+  "keyword": "app per fare il curriculum",
+  "eyebrow": "Come scegliere",
+  "nav_label": "App per il curriculum",
+  "cluster": "main",
+  "title": "App per fare il curriculum su iPhone: 8 criteri per scegliere",
+  "h1": "Come scegliere l’app per fare il curriculum su iPhone",
+  "description": "Cosa distingue una buona app per il curriculum su iPhone e iPad: PDF, modelli, lettera, privacy e prezzi chiari. Checklist onesta in 8 punti.",
+  "card_summary": "Una checklist onesta in 8 punti per non perdere tempo con l’app sbagliata.",
+  "lede": "Su App Store ci sono centinaia di app per il curriculum. Negli screenshot si somigliano, ma cambiano molto al momento di esportare il PDF. Con questa checklist scegli in cinque minuti.",
+  "tldr": [
+    "Indispensabile: PDF pulito, modelli che reggono testi lunghi, modifica successiva.",
+    "Utile: lettera di presentazione, foto e firma, QR code, più curriculum.",
+    "Verifica dove finiscono i dati e se i prezzi sono chiari prima di compilare tutto.",
+    "Prova con i tuoi dati reali e guarda l’anteprima PDF."
+  ],
+  "sections": [
+    {
+      "id": "checklist",
+      "heading": "La checklist in 8 punti",
+      "html": "<ol><li><b>Qualità del PDF.</b> Testo reale, non immagine.</li><li><b>Modelli.</b> Classici e moderni.</li><li><b>Sezioni guidate.</b> Profilo, esperienza, istruzione, competenze.</li><li><b>Sezioni personalizzate.</b> Corsi, volontariato, consenso privacy.</li><li><b>Lettera di presentazione</b> nello stesso stile.</li><li><b>Più curriculum</b> per offerte diverse.</li><li><b>Privacy.</b> Meglio se i dati restano sul dispositivo.</li><li><b>Prezzi chiari prima di iniziare.</b> Molte app (compresa la nostra) richiedono l’accesso premium per esportare: verifica prova gratuita e opzione una tantum prima di investire tempo.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "segnali",
+      "heading": "Segnali d’allarme",
+      "html": "<ul><li>Filigrana o paywall scoperti solo all’esportazione.</li><li>Modelli che tagliano il testo.</li><li>Nessuna modifica successiva.</li><li>Registrazione e cloud obbligatori prima di provare.</li></ul>"
+    },
+    {
+      "id": "iphone-ipad",
+      "heading": "iPhone o iPad?",
+      "html": "<p>Entrambi. Sull’iPhone modifichi e ti candidi ovunque; sull’iPad l’anteprima è più grande e puoi aprire l’annuncio accanto con Split View.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Come risponde CV Builder alla checklist",
+    "intro": "CV Builder (su App Store: «Curriculum Vitae Crea CV PDF»):",
+    "outro": "Voto 4,7★ da 96 valutazioni su App Store Italia. Funziona su iPhone e iPad.",
+    "items": [
+      {
+        "name": "PDF",
+        "text": "«Scaricare PDF» con un tocco per CV e lettera, «Anteprima PDF» prima."
+      },
+      {
+        "name": "100+ modelli",
+        "text": "Dal minimalista al classico."
+      },
+      {
+        "name": "Sezioni guidate e personalizzate",
+        "text": "Introduzione, Profilo, Foto, Contatti, Educazione, Esperienza di lavoro, Competenze, Lingue, Certificazioni, Riferimenti, Link e codici QR, Sezioni personalizzate."
+      },
+      {
+        "name": "Lettera, foto e firma",
+        "text": "Tutto nella stessa app."
+      },
+      {
+        "name": "Più curriculum, dati sul dispositivo",
+        "text": "Download gratuito con prova; l’accesso completo (inclusa l’esportazione) è premium, anche a vita."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/it/screenshot-1.webp",
+    "alt": "App per creare il curriculum vitae su iPhone: galleria di oltre 100 modelli di CV con pulsanti Anteprima PDF"
+  },
+  "faq": [
+    {
+      "question": "Qual è la migliore app per il curriculum su iPhone?",
+      "answer": "Quella che esporta un PDF con testo reale, offre molti modelli, salva più versioni e tutela i dati. CV Builder lo fa con oltre 100 modelli."
+    },
+    {
+      "question": "Le app per il curriculum sono gratis?",
+      "answer": "Si scaricano e provano gratis, ma l’accesso completo — spesso anche il download del PDF — è a pagamento. Controlla prima prova gratuita e prezzi."
+    },
+    {
+      "question": "Funziona su iPad?",
+      "answer": "Sì, CV Builder funziona su iPhone e iPad."
+    }
+  ],
+  "related": [
+    "curriculum-sul-telefono",
+    "creare-curriculum-gratis",
+    "modelli-curriculum"
+  ]
+}

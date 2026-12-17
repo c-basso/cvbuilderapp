@@ -1,0 +1,71 @@
+{
+  "priority": 14,
+  "en": "tailor-resume-to-job-description",
+  "keyword": "cv ilana göre uyarlama",
+  "eyebrow": "Yazım",
+  "nav_label": "CV’yi ilana uyarlama",
+  "cluster": "more",
+  "title": "CV’nizi İş İlanına Göre 5 Adımda Uyarlayın",
+  "h1": "CV her ilana göre nasıl uyarlanır",
+  "description": "CV’yi iş ilanına 5 adımda uyarlayın: ilandan anahtar kelimeleri çıkarın, özeti yeniden yazın, başarıları sıralayın ve her işveren için ayrı bir sürüm saklayın.",
+  "card_summary": "Anahtar kelimelerden ayrı sürümlere.",
+  "lede": "Her ilana aynı CV’yi göndermek daha az mülakat daveti demektir. On dakikada pozisyona uyarlayın.",
+  "tldr": [
+    "İlandan 5–10 anahtar kelime çıkarın.",
+    "Özeti uyarlayın.",
+    "İlgili başarıları yukarı taşıyın.",
+    "Her işveren için bir sürüm saklayın."
+  ],
+  "sections": [
+    {
+      "id": "adimlar",
+      "heading": "5 adım",
+      "html": "<ol><li>İlandaki gereklilikleri ve anahtar kelimeleri işaretleyin.</li><li>CV’de eksik olanları bulun.</li><li>Özeti yeniden yazın.</li><li>Her işteki başarıları yeniden sıralayın.</li><li>Becerileri güncelleyin.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "durust",
+      "heading": "Dürüst olun",
+      "html": "<p>Olmayan deneyimi eklemeyin. Amaç, işverenle aynı kelimeleri kullanmaktır.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder’da sürümler",
+    "intro": "Birden fazla CV saklayın; ana sürümü kaybetmeden özet ve becerileri her ilana göre uyarlayın.",
+    "outro": "PDF dışa aktarma premium plandadır (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Yeni sürüm",
+        "text": "Şirket adıyla adlandırın."
+      },
+      {
+        "name": "Özet ve beceriler",
+        "text": "Anahtar kelimelerle."
+      },
+      {
+        "name": "PDF’i indirin",
+        "text": "Ve başvurun."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Giriş, özet, fotoğraf, iletişim, eğitim ve iş deneyimi bölümleriyle kolay CV düzenleyicisi"
+  },
+  "faq": [
+    {
+      "question": "Her seferinde CV’yi değiştirmeli miyim?",
+      "answer": "En azından özet ve becerileri — evet."
+    },
+    {
+      "question": "Anahtar kelimede aşırıya kaçılır mı?",
+      "answer": "Evet. Liste halinde değil, cümle içinde kullanın."
+    }
+  ],
+  "related": [
+    "ats-uyumlu-cv",
+    "cv-ozet-ornekleri",
+    "on-yazi"
+  ]
+}

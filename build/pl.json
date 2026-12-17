@@ -1,195 +1,370 @@
 {
   "meta": {
-    "lang": "pl",
-    "title": "Kreator CV - profesjonalne CV online | 100+ szablonów CV",
-    "description": "Stwórz profesjonalne CV online z aplikacją Kreator CV. Wybieraj spośród 100+ szablonów, korzystaj z podpowiedzi i eksportuj CV do PDF na iPhone i iPad.",
-    "keywords": "kreator cv, cv online, curriculum vitae, szablon cv, jak napisać cv, cv pdf, resume builder, profesjonalne cv, wzór cv",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/pl/",
-    "og_title": "Kreator CV | 100+ szablonów profesjonalnego CV",
-    "og_description": "Twórz profesjonalne CV online z aplikacją Kreator CV. Skorzystaj z 100+ szablonów, wskazówek dotyczących treści i eksportu do PDF na iPhone lub iPadzie.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "Kreator CV na iPhone — aplikacja do CV | 100+ szablonów, PDF",
+    "description": "Zrób CV na telefonie w 15 minut: ponad 100 szablonów, sekcje krok po kroku, zdjęcie i kod QR, list motywacyjny oraz eksport do PDF jednym stuknięciem.",
+    "og_title": "CV Builder — aplikacja do tworzenia CV na iPhonie",
+    "twitter_title": "CV Builder — aplikacja do tworzenia CV na iPhonie",
     "og_locale": "pl_PL",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/pl/",
-    "twitter_title": "Kreator CV | 100+ szablonów profesjonalnego CV",
-    "twitter_description": "Stwórz profesjonalne CV online z aplikacją Kreator CV. Wybieraj spośród 100+ szablonów, korzystaj z podpowiedzi i eksportuj CV do PDF na iPhone i iPad.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/pl/",
-    "geo_region": "PL",
-    "geo_placename": "Poland"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/pl/app/id1630645768",
+    "badge": "/assets/images/download-pl.svg",
+    "name": "CV Maker - Resume Creator Pro",
+    "subtitle": "Professional Templates & PDF"
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "nav_main": "Menu główne",
+    "nav": {
+      "screenshots": "Zrzuty ekranu",
+      "how": "Jak to działa",
+      "guides": "Poradniki",
+      "faq": "Pytania"
+    },
+    "get_app": "Pobierz",
+    "badge_alt": "Pobierz w App Store",
+    "badge_label": "Pobierz CV Builder w App Store",
+    "sticky_sub": "Za darmo w App Store",
+    "sticky_btn": "Pobierz",
+    "inline_cta_1": "Zapomnij o formatowaniu: stwórz CV w CV Builder.",
+    "inline_cta_2": "Gotowe? Zrób swoje CV na iPhonie już teraz.",
+    "inline_cta_sub": "100+ szablonów · iPhone i iPad · Pobieranie za darmo",
+    "aside_sub": "100+ szablonów · List motywacyjny · PDF",
+    "updated": "Aktualizacja:",
+    "by_team": "Zespół CV Builder",
+    "quick_answer": "W skrócie",
+    "on_this_page": "Na tej stronie",
+    "faq_heading": "Najczęstsze pytania",
+    "related_heading": "Przeczytaj też",
+    "read_guide": "Czytaj poradnik"
   },
   "hero": {
-    "logo_alt": "Logo aplikacji Kreator CV",
-    "logo_text": "Kreator CV",
-    "title": "Stwórz profesjonalne CV w kilka minut",
-    "subtitle": "Aplikacja do tworzenia CV na iPhone i iPad",
-    "subheadline": "Kreator CV pomaga szybko przygotować profesjonalne CV do pracy, stażu lub zmiany branży. Korzystaj z 100+ szablonów, praktycznych wskazówek i eksportu PDF, aby łatwiej wysyłać aplikacje.",
-    "cta_url": "https://apps.apple.com/pl/app/id1630645768",
-    "download_text": "Pobierz Kreator CV",
-    "download_alt": "Pobierz Kreator CV z App Store",
-    "qr_alt": "Zeskanuj kod QR, aby pobrać Kreator CV",
-    "qr_cta_text": "Zeskanuj telefonem, aby pobrać",
-    "learn_more_text": "Dowiedz się więcej o Kreatorze CV",
-    "phone_text": "Dotknij, aby stworzyć profesjonalne CV"
+    "eyebrow": "Aplikacja do CV na iPhone i iPad",
+    "h1": "Zrób CV <em>na iPhonie</em> w 15 minut",
+    "lede": "CV Builder to kreator CV, który formatuje dokument za Ciebie: ponad 100 profesjonalnych szablonów, sekcje krok po kroku, dopasowany list motywacyjny i eksport do PDF jednym stuknięciem. Treść wpiszesz po polsku lub angielsku.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "Jak to działa",
+    "chips_label": "Funkcje",
+    "chips": [
+      "100+ szablonów",
+      "Eksport do PDF",
+      "List motywacyjny",
+      "Zdjęcie i kod QR",
+      "Dane na urządzeniu"
+    ],
+    "float_pdf": "CV.pdf",
+    "float_pdf_sub": "Gotowe jednym stuknięciem",
+    "intent_link": {
+      "guide": "cv-na-telefonie",
+      "text": "Pełny poradnik: jak zrobić CV na telefonie"
+    }
   },
-  "features": {
-    "title": "Najważniejsze funkcje do tworzenia skutecznego CV",
-    "subtitle": "Od wyboru szablonu po eksport PDF - wszystko, czego potrzebujesz do przygotowania nowoczesnego CV, znajduje się w jednej aplikacji.",
+  "download": {
+    "heading": "Pobierz CV Builder za darmo z App Store",
+    "listed": "W App Store: „CV Maker - Resume Creator Pro” · Professional Templates & PDF",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Za darmo</strong> · zakupy w aplikacji",
+      "Interfejs: <strong>angielski</strong>"
+    ],
+    "icon_alt": "Ikona aplikacji CV Builder",
+    "qr_alt": "Kod QR do pobrania CV Builder z App Store",
+    "qr_label": "Zeskanuj iPhonem"
+  },
+  "screenshots": {
+    "eyebrow": "W aplikacji",
+    "heading": "Kreator CV stworzony na telefon",
+    "lede": "Od galerii szablonów do gotowego PDF, wszystko jedną ręką: bez komputera i bez walki z formatowaniem. Interfejs aplikacji jest po angielsku.",
+    "aria": "Zrzuty ekranu aplikacji, przewiń poziomo",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "Szybkie tworzenie CV krok po kroku",
-        "description": "Przejrzysty układ pomaga uporządkować doświadczenie, edukację i umiejętności bez problemów z formatowaniem.",
-        "icon": "⚡"
-      },
-      {
+        "n": 1,
         "title": "Ponad 100 szablonów CV",
-        "description": "Wybierz nowoczesny, klasyczny lub prosty szablon i dopasuj kolory oraz czcionki do swojego stylu zawodowego.",
-        "icon": "🎨"
+        "text": "Profesjonalne projekty dla każdej branży i poziomu. Przed wyborem otwórz podgląd PDF (interfejs po angielsku).",
+        "alt": "Aplikacja do tworzenia CV na iPhone: galeria ponad 100 szablonów CV z przyciskami Preview PDF",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "Wskazówki i przykłady treści",
-        "description": "Skorzystaj z praktycznych podpowiedzi dotyczących podsumowania zawodowego, doświadczenia i osiągnięć, aby pisać jaśniej i konkretniej.",
-        "icon": "💡"
+        "n": 2,
+        "title": "CV gotowe do wysłania",
+        "text": "Zdjęcie, dane kontaktowe, linki i kod QR od razu na swoim miejscu. Jedno stuknięcie i PDF gotowy.",
+        "alt": "Gotowe CV ze zdjęciem, doświadczeniem zawodowym, umiejętnościami i kodem QR w aplikacji CV Builder",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "Zdjęcie, podpis i QR kod",
-        "description": "Dodaj zdjęcie, podpis lub QR kod prowadzący do LinkedIn albo portfolio, aby CV było bardziej kompletne i nowoczesne.",
-        "icon": "📱"
+        "n": 3,
+        "title": "Dopasowany list motywacyjny",
+        "text": "Napisz list motywacyjny w tej samej aplikacji i wyeksportuj go do PDF w stylu swojego CV.",
+        "alt": "Edytor listu motywacyjnego w aplikacji CV Builder z przyciskiem Download PDF na iPhonie",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "Eksport CV do PDF",
-        "description": "Zapisz gotowe CV jako PDF i wykorzystaj je do wysyłki mailowej, aplikacji online albo druku. Układ pozostaje czytelny na różnych urządzeniach.",
-        "icon": "📄"
+        "n": 4,
+        "title": "Wszystkie potrzebne sekcje",
+        "text": "Umiejętności, języki, certyfikaty, referencje, linki i kody QR oraz własne sekcje, np. klauzula RODO.",
+        "alt": "Dodatkowe sekcje CV: Skills, Links and QR codes, Languages, Certifications, References, Custom Sections",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "Tworzenie listu motywacyjnego",
-        "description": "Przygotuj list motywacyjny w tej samej stylistyce co CV, aby zbudować spójny pakiet dokumentów aplikacyjnych.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Prosty edytor",
+        "text": "Każda sekcja pokazuje procent wypełnienia, a Ty zapisujesz kilka CV pod różne oferty.",
+        "alt": "Prosty edytor CV z sekcjami Intro, Summary, Photo, Contacts, Education i Work Experience",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Najczęściej zadawane pytania o Kreator CV",
-    "subtitle": "Odpowiedzi na pytania o tworzenie CV, szablony, PDF oraz działanie aplikacji na iPhone i iPad.",
+  "steps": {
+    "eyebrow": "Jak to działa",
+    "heading": "CV w PDF w 4 krokach",
+    "intro": "Edytor prowadzi Cię przez każdą sekcję, więc nie pominiesz niczego, na co patrzą rekruterzy.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Dlaczego warto używać tej aplikacji do tworzenia CV?",
-        "answer": "Łączy ona gotowe szablony, pomoc w pisaniu i szybki eksport PDF. Dzięki temu łatwiej przygotować profesjonalne CV bez skomplikowanej edycji."
+        "name": "Wpisz swoje dane",
+        "text": "Sekcje krok po kroku — Intro, Summary, Photo, Contacts, Education, Work Experience — z procentem wypełnienia."
       },
       {
-        "question": "Czy mogę korzystać z aplikacji bez doświadczenia w projektowaniu?",
-        "answer": "Tak. Wystarczy wybrać szablon i uzupełnić swoje dane, a aplikacja zadba o przejrzysty układ dokumentu."
+        "name": "Dodaj to, co Cię wyróżnia",
+        "text": "Umiejętności, języki, certyfikaty, referencje, linki i kody QR, podpis lub własne sekcje (np. klauzula RODO)."
       },
       {
-        "question": "W jakim formacie mogę zapisać CV?",
-        "answer": "CV można zapisać jako PDF. To wygodny format do aplikowania online, wysyłania maili i drukowania."
+        "name": "Wybierz spośród 100+ szablonów",
+        "text": "Zmieniaj projekt, kiedy chcesz, i sprawdzaj wynik w podglądzie PDF."
       },
       {
-        "question": "Czy szablony pasują do różnych branż?",
-        "answer": "Tak. Szablony sprawdzają się zarówno w IT, marketingu, finansach, edukacji, jak i na stanowiskach juniorskich oraz specjalistycznych."
-      },
-      {
-        "question": "Czy aplikacja działa na iPhone i iPadzie?",
-        "answer": "Tak. Kreator CV został zoptymalizowany pod oba urządzenia, więc możesz pracować nad CV mobilnie."
-      },
-      {
-        "question": "Czym różni się od innych kreatorów CV?",
-        "answer": "Poza samymi szablonami oferuje też podpowiedzi do treści, eksport PDF i możliwość przygotowania spójnego listu motywacyjnego."
+        "name": "Pobierz PDF i aplikuj",
+        "text": "Jedno stuknięcie i PDF gotowy do wysłania lub druku. Dołącz dopasowany list motywacyjny."
       }
     ]
   },
-  "app_info": {
-    "name": "Kreator CV",
-    "alternate_name": "Generator CV",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "PLN"
+  "guides": {
+    "eyebrow": "Poradniki",
+    "title": "Poradniki dla Twojego CV",
+    "lede": "Odpowiedzi krok po kroku na najczęściej wyszukiwane pytania o CV i sposób, jak rozwiązać je w CV Builder.",
+    "labels": {
+      "home": "Strona główna",
+      "guides": "Poradniki",
+      "reading_time": "{n} min czytania"
+    },
+    "hub": {
+      "title": "Poradniki CV: jak napisać CV, wzory i przykłady | CV Builder",
+      "description": "Poradniki krok po kroku: CV na telefonie, zapis do PDF, klauzula RODO, CV po angielsku, list motywacyjny, podsumowanie zawodowe i CV bez doświadczenia.",
+      "eyebrow": "Poradniki CV",
+      "h1": "Poradniki: jak napisać dobre CV",
+      "lede": "Odpowiedzi krok po kroku na pytania, które kandydaci najczęściej wpisują w Google, od CV na telefonie po klauzulę RODO. Każdy poradnik kończy się opisem, jak zrobić to w CV Builder.",
+      "cta": "Twórz CV w trakcie czytania."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Poradniki"
+      },
+      {
+        "id": "more",
+        "title": "Więcej poradników"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "Pytania",
+    "heading": "Najczęstsze pytania o tworzenie CV",
+    "learn_more_label": "Dowiedz się więcej",
+    "learn_more_aria": "Dowiedz się więcej:"
+  },
+  "cta": {
+    "eyebrow": "Twoja następna praca zaczyna się tutaj",
+    "heading": "Zrób CV teraz, aplikuj jeszcze dziś",
+    "text": "Pobierz CV Builder za darmo, wybierz szablon i w kilka minut wyeksportuj pierwszy PDF."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/pl/app/id1630645768",
-    "cta_text": "Pobierz Kreator CV",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Polityka prywatności",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Warunki korzystania",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Wsparcie",
-    "copyright": "© 2025 c-basso. All rights reserved. | Kreator CV | Profesjonalne CV online"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/pl/app/id1630645768",
-    "text": "📱 Pobierz Kreator CV"
-  },
-  "geo": {
-    "facts": {
-      "title": "Najważniejsze fakty",
-      "badge": "Ostatnia aktualizacja: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "szablonów"
-        },
-        {
-          "value": "PDF",
-          "label": "eksport PDF"
-        },
-        {
-          "value": "iPhone i iPad",
-          "label": "urządzenia mobilne"
-        },
-        {
-          "value": "17",
-          "label": "języków"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Jak wypada CV Builder",
-      "subtitle": "Neutralne porównanie: gdzie wyspecjalizowana aplikacja ma przewagę, a gdzie prostsze alternatywy nadal mogą wystarczyć.",
-      "columns": {
-        "category": "Kategoria",
-        "primary": "CV Builder",
-        "secondary": "Edytor dokumentów",
-        "tertiary": "Pliki szablonów"
+    "about": "Aplikacja do tworzenia CV na iPhonie i iPadzie: ponad 100 szablonów, list motywacyjny i eksport do PDF jednym stuknięciem. W App Store: „CV Maker - Resume Creator Pro”.",
+    "app_heading": "Aplikacja",
+    "download": "Pobierz w App Store",
+    "all_guides": "Wszystkie poradniki",
+    "support": "Pomoc",
+    "privacy": "Polityka prywatności",
+    "terms": "Warunki korzystania",
+    "languages_heading": "Języki",
+    "copyright": "© {year} c-basso. CV Builder — aplikacja do tworzenia CV na iPhone i iPad.",
+    "apple_mark": "App Store jest znakiem usługowym Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Szablony w zestawie",
-          "primary": "100+",
-          "secondary": "Ręcznie",
-          "tertiary": "Różnie"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Strona główna",
+    "faq": [
+      {
+        "question": "Jak zrobić CV na telefonie?",
+        "answer": "Pobierz CV Builder, wypełnij sekcje (kontakt, podsumowanie, doświadczenie, wykształcenie, umiejętności), wybierz szablon i pobierz PDF. Zajmuje to 15–30 minut.",
+        "guide": "cv-na-telefonie"
+      },
+      {
+        "question": "Czy aplikacja jest po polsku?",
+        "answer": "Nie. Interfejs jest po angielsku, ale treść CV wpisujesz w dowolnym języku, także po polsku. Nagłówki sekcji sprawdź w podglądzie PDF przed wysłaniem.",
+        "guide": "aplikacja-do-cv"
+      },
+      {
+        "question": "Czy mogę zrobić CV za darmo?",
+        "answer": "Pobranie i wypróbowanie aplikacji jest bezpłatne, z darmowym okresem próbnym. Pełny dostęp do szablonów i eksportu PDF wymaga subskrypcji lub zakupu jednorazowego; cenę zobaczysz w aplikacji przed płatnością.",
+        "guide": "kreator-cv"
+      },
+      {
+        "question": "Jak napisać dobre CV?",
+        "answer": "Dane kontaktowe, krótkie podsumowanie zawodowe, doświadczenie od najnowszego z wynikami w liczbach, wykształcenie, umiejętności i języki. Maksymalnie 1–2 strony.",
+        "guide": "jak-napisac-cv"
+      },
+      {
+        "question": "Czy w CV potrzebna jest klauzula RODO?",
+        "answer": "Pracodawcy często o nią proszą. Dodaj aktualną klauzulę z ogłoszenia na końcu CV; w aplikacji użyjesz do tego własnej sekcji.",
+        "guide": "klauzula-rodo-cv"
+      },
+      {
+        "question": "Jak zapisać CV jako PDF na iPhonie?",
+        "answer": "W CV Builder otwórz podgląd PDF i pobierz plik. Zapiszesz go w aplikacji Pliki albo od razu wyślesz mailem.",
+        "guide": "cv-pdf-iphone"
+      },
+      {
+        "question": "Czy mogę napisać list motywacyjny w aplikacji?",
+        "answer": "Tak. CV Builder ma edytor listu motywacyjnego w stylu Twojego CV z eksportem do PDF.",
+        "guide": "list-motywacyjny"
+      },
+      {
+        "question": "Jak napisać CV bez doświadczenia?",
+        "answer": "Na górze umieść wykształcenie, dodaj praktyki, staże, projekty i wolontariat. Jedna strona wystarczy.",
+        "guide": "cv-bez-doswiadczenia"
+      },
+      {
+        "question": "Jak napisać CV po angielsku?",
+        "answer": "Aplikacja ma angielski interfejs i standardowe nagłówki, więc dobrze sprawdza się przy CV po angielsku dla firm międzynarodowych.",
+        "guide": "cv-po-angielsku"
+      },
+      {
+        "question": "Czy dodawać zdjęcie do CV?",
+        "answer": "W Polsce zdjęcie jest częste, ale nieobowiązkowe. Do firm z USA czy Wielkiej Brytanii lepiej je pominąć.",
+        "guide": "cv-ze-zdjeciem"
+      },
+      {
+        "question": "Gdzie są przechowywane moje dane?",
+        "answer": "Dane CV zostają na Twoim urządzeniu. Deweloper nie sprzedaje Twoich danych osobowych.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker - Resume Creator Pro",
+          "Kreator CV",
+          "CV Maker"
+        ],
+        "description": "Aplikacja do tworzenia CV i listu motywacyjnego na iPhone i iPad z ponad 100 szablonami i eksportem do PDF.",
+        "inLanguage": "pl",
+        "installUrl": "https://apps.apple.com/pl/app/id1630645768",
+        "offers": {
+          "priceCurrency": "PLN"
         },
-        {
-          "label": "Praca mobilna",
-          "primary": "iPhone i iPad",
-          "secondary": "Ogólne",
-          "tertiary": "Zależy od pliku"
-        },
-        {
-          "label": "Eksport PDF",
-          "primary": "W zestawie",
-          "secondary": "Zależy od edytora",
-          "tertiary": "Zależy od źródła"
-        },
-        {
-          "label": "Listy motywacyjne",
-          "primary": "W zestawie",
-          "secondary": "Osobno",
-          "tertiary": "Osobno"
-        },
-        {
-          "label": "Najlepsze zastosowanie",
-          "primary": "Szybkiego stworzenia pełnego CV",
-          "secondary": "Edycji istniejącego dokumentu",
-          "tertiary": "Startu od gotowego układu"
-        }
-      ]
+        "featureList": [
+          "Ponad 100 szablonów CV",
+          "Edytor krok po kroku",
+          "Eksport do PDF jednym stuknięciem",
+          "List motywacyjny",
+          "Zdjęcie i podpis",
+          "Linki i kody QR",
+          "Wiele wersji CV",
+          "Dane zapisane na urządzeniu"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "Aplikacja do tworzenia CV na iPhone i iPad oraz darmowe poradniki, jak je napisać."
+      }
     }
   }
 }

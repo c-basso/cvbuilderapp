@@ -1,195 +1,375 @@
 {
   "meta": {
-    "lang": "de",
-    "title": "CV Maker Free - Beste CV Maker App | Lebenslauf erstellen kostenlos | 100+ CV Templates",
-    "description": "Erstellen Sie professionelle Lebensläufe mit über 100 Vorlagen, Expertentipps und PDF-Export auf iPhone und iPad.",
-    "keywords": "cv maker free, cv maker online, lebenslauf, free online cv maker, resume maker, europass cv, cv template, german cv, europass cv maker, cv maker login, best cv maker, lebenslauf erstellen, cv maker for free, cv maker kündigen, cv maker free download, resume maker free, cv ats maker, cv builder, pdf editor, lebenslauf kostenlos, lebenslauf erstellen kostenlos, cv maker deutschland",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/de/",
-    "og_title": "CV Maker Free - Beste CV Maker App | Lebenslauf erstellen kostenlos",
-    "og_description": "CV Maker Free - die beste CV Maker App zum kostenlosen Erstellen von professionellen Lebensläufen. 100+ CV Templates, Experten-Tipps und PDF-Export.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "Lebenslauf erstellen am iPhone – Lebenslauf-App | 100+ Vorlagen, PDF",
+    "description": "Lebenslauf am Handy in 15 Minuten erstellen: über 100 Vorlagen, geführte Abschnitte, Foto, Unterschrift, Anschreiben und PDF-Export für Ihre Bewerbung.",
+    "og_title": "CV Builder – die App, um Ihren Lebenslauf am iPhone zu erstellen",
+    "twitter_title": "CV Builder – die App, um Ihren Lebenslauf am iPhone zu erstellen",
     "og_locale": "de_DE",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/de/",
-    "twitter_title": "CV Maker Free - Beste CV Maker App | Lebenslauf erstellen kostenlos",
-    "twitter_description": "CV Maker Free - die beste CV Maker App zum kostenlosen Erstellen von professionellen Lebensläufen. 100+ CV Templates, Experten-Tipps und PDF-Export. Lebenslauf erstellen mit Europass CV Maker.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/de/",
-    "geo_region": "DE",
-    "geo_placename": "Germany"
+    "preload_image": "/assets/appstore/de/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/de/app/id1630645768",
+    "badge": "/assets/images/download-de.svg",
+    "name": "Lebenslauf & CV Erstellen",
+    "subtitle": "Bewerbung, Vorlagen & PDF"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "nav_main": "Hauptmenü",
+    "nav": {
+      "screenshots": "Screenshots",
+      "how": "So funktioniert’s",
+      "guides": "Ratgeber",
+      "faq": "FAQ"
+    },
+    "get_app": "Laden",
+    "badge_alt": "Laden im App Store",
+    "badge_label": "CV Builder im App Store laden",
+    "sticky_sub": "Kostenlos im App Store",
+    "sticky_btn": "Laden",
+    "inline_cta_1": "Kein Ärger mit der Formatierung: Erstellen Sie ihn in CV Builder.",
+    "inline_cta_2": "Bereit? Erstellen Sie Ihren Lebenslauf jetzt auf dem iPhone.",
+    "inline_cta_sub": "100+ Vorlagen · iPhone & iPad · Kostenloser Download",
+    "aside_sub": "100+ Vorlagen · Anschreiben · PDF",
+    "updated": "Aktualisiert am",
+    "by_team": "Team CV Builder",
+    "quick_answer": "Kurz & knapp",
+    "on_this_page": "Inhalt",
+    "faq_heading": "Häufige Fragen",
+    "related_heading": "Weitere Ratgeber",
+    "read_guide": "Ratgeber lesen"
   },
   "hero": {
-    "logo_alt": "CV Maker App - Professioneller Lebenslauf und CV Creator Logo",
-    "logo_text": "CV Maker",
-    "title": "CV Maker Free - Professionelle Lebensläufe kostenlos erstellen",
-    "subtitle": "Beste CV Maker App für iPhone und iPad",
-    "subheadline": "Erstellen Sie in wenigen Minuten einen professionellen Lebenslauf mit über 100 Vorlagen, klaren Schreibhinweisen und einfachem PDF-Export. Passen Sie Layout und Stil auf iPhone oder iPad an und bewerben Sie sich mit einem überzeugenden, sofort einsatzbereiten CV.",
-    "cta_url": "https://apps.apple.com/de/app/id1630645768",
-    "download_text": "CV Maker App herunterladen",
-    "download_alt": "CV Maker App im App Store herunterladen",
-    "qr_alt": "QR-Code scannen, um CV Maker App herunterzuladen",
-    "qr_cta_text": "Mit dem Handy scannen zum Herunterladen",
-    "learn_more_text": "Mehr über CV Maker erfahren",
-    "phone_text": "Tippen Sie, um Ihren professionellen Lebenslauf zu erstellen"
+    "eyebrow": "Lebenslauf-App für iPhone und iPad",
+    "h1": "Lebenslauf erstellen <em>am iPhone</em> – in 15 Minuten",
+    "lede": "CV Builder ist die App, die Ihren Lebenslauf für Sie gestaltet: über 100 professionelle Vorlagen, geführte Abschnitte, passendes Anschreiben und PDF-Export mit einem Tipp.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "So funktioniert’s",
+    "chips_label": "Funktionen",
+    "chips": [
+      "100+ Vorlagen",
+      "PDF-Export",
+      "Anschreiben",
+      "Foto & Unterschrift",
+      "Daten auf dem Gerät"
+    ],
+    "float_pdf": "Lebenslauf.pdf",
+    "float_pdf_sub": "Fertig mit 1 Tipp",
+    "intent_link": {
+      "guide": "lebenslauf-am-handy-erstellen",
+      "text": "Kompletter Ratgeber: Lebenslauf am Handy erstellen"
+    }
   },
-  "features": {
-    "title": "Warum CV Maker Free wählen? Alles, was Sie für einen herausragenden Lebenslauf brauchen",
-    "subtitle": "Einfache Tools und professionelle Vorlagen helfen Ihnen, einen Lebenslauf zu erstellen, den Arbeitgeber schnell erfassen.",
+  "download": {
+    "heading": "CV Builder kostenlos im App Store laden",
+    "listed": "Im App Store: „Lebenslauf & CV Erstellen“ · Bewerbung, Vorlagen & PDF",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Kostenlos</strong> · In-App-Käufe",
+      "<strong>9</strong> Sprachen in der App"
+    ],
+    "icon_alt": "App-Symbol von CV Builder",
+    "qr_alt": "QR-Code zum Laden von CV Builder im App Store",
+    "qr_label": "Mit dem iPhone scannen"
+  },
+  "screenshots": {
+    "eyebrow": "In der App",
+    "heading": "Ein Lebenslauf-Editor, gemacht fürs Handy",
+    "lede": "Von der Vorlagengalerie bis zum fertigen PDF – alles mit einer Hand, ohne Computer und ohne Formatierungsfrust.",
+    "aria": "App-Screenshots, horizontal scrollen",
+    "dir": "/assets/appstore/de/",
     "items": [
       {
-        "title": "Schnelle und einfache CV-Erstellung",
-        "description": "Die intuitive Schritt-für-Schritt-Anleitung von CV Maker Free hilft Ihnen, in nur wenigen Minuten einen vollständigen, professionellen Lebenslauf zu erstellen. Keine Formatierungsprobleme oder Design-Erfahrung erforderlich – füllen Sie einfach Ihre Informationen aus, wählen Sie ein CV Template und Sie sind bereit, sich zu bewerben. Perfekt für Anfänger und erfahrene Fachkräfte, die unseren CV Maker Online nutzen. Lebenslauf erstellen kostenlos war noch nie so einfach.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "Über 100 Lebenslauf-Vorlagen",
+        "text": "Professionelle Designs für jede Branche und Karrierestufe – jede Vorlage vorab als „Vorschau PDF“ ansehen.",
+        "alt": "Lebenslauf-App auf dem iPhone: Galerie mit über 100 Lebenslauf-Vorlagen und Vorschau-PDF-Buttons",
+        "src": "/assets/appstore/de/screenshot-1.webp",
+        "src_sm": "/assets/appstore/de/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ Professionelle CV Templates",
-        "description": "Durchsuchen Sie die umfangreiche Sammlung von CV Templates und Lebenslauf-Vorlagen von CV Maker Free, die für verschiedene Branchen, Karrierestufen und Jobtypen entwickelt wurden. Ob Sie ein Absolvent, Fachkraft oder Führungskraft sind, CV Maker Free hat das perfekte CV Template. Passen Sie Farben, Schriftarten und Layout an, um Ihrem persönlichen Markenimage und Branchenstandards zu entsprechen. Ideal für German CV und Europass CV Format.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Ein fertiger Lebenslauf zum Versenden",
+        "text": "Foto, Kontaktdaten, Links und QR-Code sind schon platziert. „PDF herunterladen“ tippen – fertig.",
+        "alt": "Fertiger Lebenslauf mit Bewerbungsfoto, Berufserfahrung, Fertigkeiten und QR-Code, erstellt mit der App CV Builder",
+        "src": "/assets/appstore/de/screenshot-2.webp",
+        "src_sm": "/assets/appstore/de/screenshot-2-sm.webp"
       },
       {
-        "title": "Experten-Tipps und CV-Beispiele",
-        "description": "Erhalten Sie professionelle Anleitung von CV Maker Free, wie Sie effektiv über Ihre Berufserfahrung, Fähigkeiten und Erfolge schreiben. Erfahren Sie, was Arbeitgeber suchen, mit echten CV-Beispielen, die Ihnen zeigen, was funktioniert. Die Tipps von CV Maker Free helfen Ihnen, Ihre Stärken hervorzuheben und sich von anderen Kandidaten abzuheben. Best CV Maker für optimale Ergebnisse.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Passendes Anschreiben",
+        "text": "Schreiben Sie Ihr Anschreiben in derselben App und exportieren Sie es als PDF im Stil Ihres Lebenslaufs.",
+        "alt": "Anschreiben-Editor in der App CV Builder mit Button PDF herunterladen auf dem iPhone",
+        "src": "/assets/appstore/de/screenshot-3.webp",
+        "src_sm": "/assets/appstore/de/screenshot-3-sm.webp"
       },
       {
-        "title": "Personalisieren Sie Ihren Lebenslauf",
-        "description": "Machen Sie Ihren Lebenslauf mit CV Maker Free einzigartig, indem Sie Ihr professionelles Foto, digitale Unterschrift und QR-Codes hinzufügen, die direkt zu Ihrem LinkedIn-Profil oder Online-Portfolio verlinken. Diese modernen Details helfen Ihnen, sich abzuheben und machen es Arbeitgebern leicht, mehr über Sie zu erfahren. CV Maker Online macht Personalisierung einfach.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Alle wichtigen Abschnitte",
+        "text": "Fertigkeiten, Sprachen, Zertifizierungen, Referenzen, Links und QR-Codes sowie eigene Abschnitte.",
+        "alt": "Zusätzliche Lebenslauf-Abschnitte: Fertigkeiten, Links und QR-Codes, Sprachen, Zertifizierungen, Verweise, eigene Abschnitte",
+        "src": "/assets/appstore/de/screenshot-4.webp",
+        "src_sm": "/assets/appstore/de/screenshot-4-sm.webp"
       },
       {
-        "title": "Als hochwertiges PDF herunterladen",
-        "description": "Exportieren Sie Ihren Lebenslauf von CV Maker Free als druckfertiges, hochwertiges PDF, das professionell auf Bildschirm und Papier aussieht. Perfekt zum E-Mail-Versand an Arbeitgeber, Hochladen auf Jobseiten oder Drucken für Vorstellungsgespräche. Ihr Lebenslauf behält seine Formatierung und professionelle Erscheinung auf allen Plattformen. CV Maker Free Download als PDF verfügbar.",
-        "icon": "📄"
-      },
-      {
-        "title": "Anschreiben-Builder enthalten",
-        "description": "Vervollständigen Sie Ihre Bewerbung mit dem integrierten Anschreiben-Builder von CV Maker Free. Wir bieten professionelle Anschreiben-Beispiele und Templates, die zu Ihrem Lebenslauf-Stil passen. Erstellen Sie passende Dokumente für ein vollständiges, kohärentes Bewerbungspaket, das Personalverantwortliche beeindruckt. Resume Maker Free für komplette Bewerbungen.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Einfacher Editor",
+        "text": "Jeder Abschnitt zeigt, wie vollständig er ist – und Sie können mehrere Lebensläufe für verschiedene Stellen speichern.",
+        "alt": "Einfacher Lebenslauf-Editor mit Einführung, Überblick, Foto, Kontakte, Ausbildung und Berufserfahrung in Prozent",
+        "src": "/assets/appstore/de/screenshot-5.webp",
+        "src_sm": "/assets/appstore/de/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Häufig gestellte Fragen zu CV Maker Free",
-    "subtitle": "Alles Wichtige, um einen professionellen und bewerbungsstarken Lebenslauf zu erstellen.",
+  "steps": {
+    "eyebrow": "So funktioniert’s",
+    "heading": "Ihr Lebenslauf als PDF in 4 Schritten",
+    "intro": "Der geführte Editor zeigt, was in jeden Abschnitt gehört – so vergessen Sie nichts, worauf Personaler achten.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Was macht CV Maker Free zur besten CV Maker App?",
-        "answer": "CV Maker Free zeichnet sich als beste CV Maker App mit über 100 professionellen CV Templates, Experten-Schreibtipps, einfachen Anpassungsoptionen und nahtlosem PDF-Export aus. Wir haben CV Maker Free speziell für iPhone- und iPad-Nutzer entwickelt, die professionelle Lebensläufe schnell und einfach mit unserem CV Maker Online erstellen möchten. Lebenslauf erstellen kostenlos war noch nie so einfach. Best CV Maker für optimale Ergebnisse."
+        "name": "Daten eingeben",
+        "text": "Geführte Abschnitte – Einführung, Überblick, Foto, Kontakte, Ausbildung, Berufserfahrung – zeigen, was fehlt."
       },
       {
-        "question": "Kann ich CV Maker Free ohne Design-Erfahrung nutzen?",
-        "answer": "Absolut! CV Maker Free ist für jeden konzipiert, unabhängig von Design-Erfahrung. Unsere Schritt-für-Schritt-Anleitung und vorgefertigten CV Templates machen es einfach, in wenigen Minuten einen professionell aussehenden Lebenslauf zu erstellen. CV Maker Online macht den Prozess einfach und intuitiv. Free Online CV Maker für alle Nutzer."
+        "name": "Das Besondere ergänzen",
+        "text": "Fertigkeiten, Sprachen, Zertifizierungen, Referenzen, Links und QR-Codes, Unterschrift oder eigene Abschnitte."
       },
       {
-        "question": "In welchem Dateiformat kann ich meinen Lebenslauf herunterladen?",
-        "answer": "Sie können Ihren Lebenslauf von CV Maker Free als hochwertige PDF-Datei herunterladen, die perfekt zum Drucken, E-Mail-Versand an Arbeitgeber oder Hochladen auf Bewerbungswebsites geeignet ist. Das PDF behält alle Formatierungen bei und sieht auf jedem Gerät professionell aus. CV Maker Free Download als PDF verfügbar."
+        "name": "Eine von 100+ Vorlagen wählen",
+        "text": "Design jederzeit wechseln und mit „Vorschau PDF“ Ihre echten Inhalte sehen."
       },
       {
-        "question": "Sind die CV Templates für alle Branchen geeignet?",
-        "answer": "Ja, die Sammlung von CV Maker Free umfasst CV Templates und Lebenslauf-Vorlagen, die für verschiedene Branchen entwickelt wurden, einschließlich Technologie, Gesundheitswesen, Finanzen, Bildung, Marketing und mehr. Jedes CV Template kann an Ihre spezifischen Branchenanforderungen und Ihren persönlichen Stil angepasst werden. Ideal für German CV und Europass CV Format. CV ATS Maker für optimale ATS-Kompatibilität."
-      },
-      {
-        "question": "Funktioniert CV Maker Free auf iPhone und iPad?",
-        "answer": "Ja, CV Maker Free ist für iPhone- und iPad-Geräte optimiert. Sie können Ihren Lebenslauf auf jedem iOS-Gerät mit CV Maker Online erstellen und bearbeiten, was es bequem macht, an Ihrem Lebenslauf zu arbeiten, wo immer Sie sind. CV Maker Login für nahtlose Synchronisation."
-      },
-      {
-        "question": "Was ist der Unterschied zwischen CV Maker Free und anderen Resume Builders?",
-        "answer": "CV Maker Free ist die beste CV Maker App, weil sie leistungsstarke Funktionen mit Benutzerfreundlichkeit kombiniert. Im Gegensatz zu einfachen Resume Builders bietet CV Maker Free über 100 professionelle CV Templates, Experten-Tipps, CV-Beispiele und nahtlosen PDF-Export. CV Maker Online macht es einfach, professionelle Lebensläufe zu erstellen, die Arbeitgeber beeindrucken. Resume Maker Free Alternative mit mehr Funktionen. CV Maker For Free ohne versteckte Kosten."
+        "name": "PDF herunterladen und bewerben",
+        "text": "Ein Tipp – und Ihr PDF ist bereit zum Versenden oder Drucken. Passendes Anschreiben dazu."
       }
     ]
   },
-  "app_info": {
-    "name": "CV Maker",
-    "alternate_name": "Lebenslauf-Ersteller",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "EUR"
+  "guides": {
+    "eyebrow": "Ratgeber",
+    "title": "Ratgeber für Ihren Lebenslauf",
+    "lede": "Schritt-für-Schritt-Antworten auf die meistgesuchten Fragen – und wie es in CV Builder geht.",
+    "labels": {
+      "home": "Startseite",
+      "guides": "Ratgeber",
+      "reading_time": "{n} Min. Lesezeit"
+    },
+    "hub": {
+      "title": "Lebenslauf-Ratgeber: schreiben, Muster & Vorlagen | CV Builder",
+      "description": "Ratgeber Schritt für Schritt: Lebenslauf am Handy erstellen, als PDF speichern, tabellarischer Lebenslauf, Kurzprofil, Anschreiben, Bewerbungsfoto und mehr.",
+      "eyebrow": "Lebenslauf-Ratgeber",
+      "h1": "Ratgeber: Lebenslauf und Bewerbung",
+      "lede": "Schritt-für-Schritt-Antworten auf die Fragen, die Bewerberinnen und Bewerber am häufigsten suchen – vom Lebenslauf am Handy bis zum tabellarischen Lebenslauf. Jeder Ratgeber endet mit der Umsetzung in CV Builder.",
+      "cta": "Erstellen Sie Ihren Lebenslauf, während Sie lesen."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Ratgeber"
+      },
+      {
+        "id": "more",
+        "title": "Weitere Ratgeber"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "heading": "Häufige Fragen zum Lebenslauf erstellen",
+    "learn_more_label": "Mehr erfahren",
+    "learn_more_aria": "Mehr erfahren:"
+  },
+  "cta": {
+    "eyebrow": "Ihr nächster Job beginnt hier",
+    "heading": "Jetzt Lebenslauf erstellen – heute noch bewerben",
+    "text": "Laden Sie CV Builder kostenlos, wählen Sie eine Vorlage und exportieren Sie Ihr erstes PDF in wenigen Minuten."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/de/app/id1630645768",
-    "cta_text": "CV Maker App herunterladen",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Datenschutzerklärung",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Nutzungsbedingungen",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Support",
-    "copyright": "© 2025 c-basso. Alle Rechte vorbehalten. | CV Maker Free - Beste CV Maker App | Professioneller Lebenslauf Builder & CV Maker | Lebenslauf erstellen kostenlos"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/de/app/id1630645768",
-    "text": "📱 CV Maker App herunterladen"
-  },
-  "geo": {
-    "facts": {
-      "title": "Wichtige Fakten",
-      "badge": "Zuletzt aktualisiert: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "Vorlagen"
-        },
-        {
-          "value": "PDF",
-          "label": "PDF-Export"
-        },
-        {
-          "value": "iPhone und iPad",
-          "label": "mobile Geräte"
-        },
-        {
-          "value": "17",
-          "label": "Sprachen"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Wie sich CV Builder einordnet",
-      "subtitle": "Ein neutraler Vergleich: Wo eine spezialisierte App stärker ist und wo einfachere Alternativen noch ausreichen können.",
-      "columns": {
-        "category": "Kategorie",
-        "primary": "CV Builder",
-        "secondary": "Dokumenteneditor",
-        "tertiary": "Vorlagendateien"
+    "about": "Die App, um Ihren Lebenslauf auf iPhone und iPad zu erstellen: über 100 Vorlagen, Anschreiben und PDF-Export mit einem Tipp. Im App Store: „Lebenslauf & CV Erstellen“.",
+    "app_heading": "App",
+    "download": "Im App Store laden",
+    "all_guides": "Alle Ratgeber",
+    "support": "Support",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "languages_heading": "Sprachen",
+    "copyright": "© {year} c-basso. CV Builder – Lebenslauf-App für iPhone und iPad.",
+    "apple_mark": "App Store ist eine Dienstleistungsmarke der Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Vorlagen enthalten",
-          "primary": "100+",
-          "secondary": "Manuell",
-          "tertiary": "Variiert"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Startseite",
+    "faq": [
+      {
+        "question": "Wie erstelle ich einen Lebenslauf am Handy?",
+        "answer": "Laden Sie CV Builder, füllen Sie die geführten Abschnitte aus (Kontakte, Überblick, Berufserfahrung, Ausbildung, Fertigkeiten), wählen Sie eine Vorlage und tippen Sie auf „PDF herunterladen“. Das dauert meist 15–30 Minuten.",
+        "guide": "lebenslauf-am-handy-erstellen"
+      },
+      {
+        "question": "Kann ich einen Lebenslauf kostenlos erstellen?",
+        "answer": "CV Builder ist kostenlos zum Download und bietet ein kostenloses Probeabo. Vollen Zugriff auf alle Vorlagen gibt es per Abo oder Einmalkauf auf Lebenszeit; die Preise sehen Sie in der App vor dem Kauf.",
+        "guide": "lebenslauf-kostenlos-erstellen"
+      },
+      {
+        "question": "Wie speichere ich meinen Lebenslauf als PDF auf dem iPhone?",
+        "answer": "In CV Builder „Vorschau PDF“ öffnen, prüfen und „PDF herunterladen“ tippen – dann in „Dateien“ sichern oder per E-Mail senden.",
+        "guide": "lebenslauf-als-pdf-iphone"
+      },
+      {
+        "question": "Was ist ein tabellarischer Lebenslauf?",
+        "answer": "Der Standard in Deutschland: Stationen in Tabellenform mit Zeitangaben links, meist antichronologisch, abgeschlossen mit Ort, Datum und Unterschrift.",
+        "guide": "tabellarischer-lebenslauf"
+      },
+      {
+        "question": "Was schreibe ich ins Kurzprofil?",
+        "answer": "2–4 Sätze: Beruf und Erfahrung, Ihr wichtigster messbarer Erfolg und was Sie dem Unternehmen bieten. In der App ist das der Abschnitt „Überblick“.",
+        "guide": "kurzprofil-lebenslauf"
+      },
+      {
+        "question": "Kann ich in der App ein Anschreiben erstellen?",
+        "answer": "Ja. CV Builder enthält einen Anschreiben-Editor im Design Ihres Lebenslaufs, exportierbar als PDF.",
+        "guide": "anschreiben"
+      },
+      {
+        "question": "Brauche ich ein Bewerbungsfoto?",
+        "answer": "In Deutschland ist es üblich, aber nach dem AGG nicht verpflichtend. Die App hat einen Abschnitt „Foto“ und eine Unterschrift.",
+        "guide": "bewerbungsfoto"
+      },
+      {
+        "question": "Wie schreibe ich einen Lebenslauf ohne Berufserfahrung?",
+        "answer": "Stellen Sie die Ausbildung nach vorn und ergänzen Sie Praktika, Projekte oder Ehrenamt über „Eigene Abschnitte“. Eine Seite genügt.",
+        "guide": "lebenslauf-ohne-berufserfahrung"
+      },
+      {
+        "question": "Welche Lebenslauf-Vorlage passt zu mir?",
+        "answer": "Klassisch einspaltig für Banken, Verwaltung und Recht; modern mit Akzentfarbe für IT, Marketing und Design. Über 100 Vorlagen mit Ihren Daten in der Vorschau.",
+        "guide": "lebenslauf-vorlagen"
+      },
+      {
+        "question": "Ist mein Lebenslauf ATS-tauglich?",
+        "answer": "CV Builder exportiert PDFs mit echtem Text und Standard-Überschriften. Für große Bewerberportale wählen Sie eine schlichte Vorlage und nutzen die Schlüsselwörter der Stellenanzeige.",
+        "guide": "lebenslauf-ats"
+      },
+      {
+        "question": "Kann ich mehrere Lebensläufe für verschiedene Stellen speichern?",
+        "answer": "Ja. Speichern Sie einen Lebenslauf pro Stellenart und passen Sie Kurzprofil, Fertigkeiten und Reihenfolge an.",
+        "guide": "lebenslauf-anpassen"
+      },
+      {
+        "question": "Wo werden meine Daten gespeichert?",
+        "answer": "Ihre Lebenslaufdaten werden auf Ihrem Gerät gespeichert. Der Entwickler verkauft keine personenbezogenen Daten.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "Lebenslauf & CV Erstellen",
+          "Lebenslauf-App",
+          "CV Maker"
+        ],
+        "description": "App zum Erstellen von Lebenslauf und CV auf iPhone und iPad mit über 100 Vorlagen, Anschreiben und PDF-Export.",
+        "inLanguage": "de",
+        "installUrl": "https://apps.apple.com/de/app/id1630645768",
+        "offers": {
+          "priceCurrency": "EUR"
         },
-        {
-          "label": "Mobiler Ablauf",
-          "primary": "iPhone und iPad",
-          "secondary": "Allgemein",
-          "tertiary": "Abhängig von der Datei"
-        },
-        {
-          "label": "PDF-Export",
-          "primary": "Enthalten",
-          "secondary": "Abhängig vom Editor",
-          "tertiary": "Abhängig von der Quelle"
-        },
-        {
-          "label": "Anschreiben",
-          "primary": "Enthalten",
-          "secondary": "Getrennt",
-          "tertiary": "Getrennt"
-        },
-        {
-          "label": "Am besten geeignet für",
-          "primary": "Schnelle Erstellung eines kompletten Lebenslaufs",
-          "secondary": "Bearbeitung eines vorhandenen Dokuments",
-          "tertiary": "Start mit einem Layout"
-        }
-      ]
+        "featureList": [
+          "Über 100 Lebenslauf-Vorlagen",
+          "Geführter Editor",
+          "PDF-Export mit einem Tipp",
+          "Anschreiben",
+          "Foto und Unterschrift",
+          "Links und QR-Codes",
+          "Mehrere Lebensläufe",
+          "Daten auf dem Gerät gespeichert"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "App zum Erstellen Ihres Lebenslaufs auf iPhone und iPad sowie kostenlose Bewerbungsratgeber."
+      }
     }
   }
 }

@@ -1,0 +1,79 @@
+{
+  "priority": 4,
+  "en": "cv-maker-app",
+  "keyword": "creare cv",
+  "eyebrow": "Aplicații",
+  "nav_label": "Creare CV",
+  "cluster": "main",
+  "title": "Creare CV pe iPhone: un CV profesional în câteva minute",
+  "h1": "Creator de CV: CV fără bătăi de cap cu formatarea",
+  "description": "Ce face un creator de CV, pentru cine e util, ce e gratuit și ce se plătește, și cum faci cu el un CV profesional în 15 minute pe iPhone sau iPad.",
+  "card_summary": "Cum funcționează un creator de CV și ce se plătește.",
+  "lede": "Un creator de CV transformă textul tău într-un document îngrijit. Tu te ocupi de conținut, aplicația de aspect.",
+  "tldr": [
+    "Completezi secțiuni, formatarea e automată.",
+    "Schimbi modelul fără să rescrii.",
+    "Export în PDF.",
+    "Descărcare gratuită, exportul de obicei plătit."
+  ],
+  "sections": [
+    {
+      "id": "ce",
+      "heading": "Ce face un creator de CV?",
+      "html": "<ul><li>Te ghidează prin secțiunile standard.</li><li>Aplică modele cu margini și fonturi consecvente.</li><li>Creează un PDF care arată la fel peste tot.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "gratuit",
+      "heading": "Există creare CV gratuit?",
+      "html": "<p>Complet gratuite sunt editoarele de text (Google Docs, Pages) și Europass. Aplicațiile și site-urile de CV te lasă de obicei să încerci editorul gratuit, iar exportul sau o parte din modele sunt plătite.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Cum funcționează CV Builder",
+    "intro": "În App Store-ul din România aplicația apare ca „CV Maker - Resume Creator Pro”. Interfața este în engleză.",
+    "outro": "Descărcarea și editorul sunt gratuite; exportul PDF și toate modelele necesită premium (cu perioadă de probă gratuită).",
+    "items": [
+      {
+        "name": "Completează secțiunile",
+        "text": "Pas cu pas."
+      },
+      {
+        "name": "Alege un model",
+        "text": "Peste 100."
+      },
+      {
+        "name": "Poză și cod QR",
+        "text": "Opțional."
+      },
+      {
+        "name": "Descarcă PDF-ul",
+        "text": "Dintr-o atingere."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV complet cu poză, experiență profesională, competențe și cod QR creat în aplicația CV Builder"
+  },
+  "faq": [
+    {
+      "question": "CV Maker sau CV Builder?",
+      "answer": "Este aceeași aplicație: în App Store apare ca „CV Maker - Resume Creator Pro”."
+    },
+    {
+      "question": "Merge pe iPad?",
+      "answer": "Da, pe iPhone și iPad."
+    },
+    {
+      "question": "Cum anulez perioada de probă?",
+      "answer": "Din Configurări pe iPhone → numele tău → Abonamente."
+    }
+  ],
+  "related": [
+    "aplicatie-cv",
+    "modele-cv",
+    "scrisoare-de-intentie"
+  ]
+}

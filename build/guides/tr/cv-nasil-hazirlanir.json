@@ -1,0 +1,84 @@
+{
+  "priority": 1,
+  "en": "how-to-write-a-cv",
+  "keyword": "cv nasıl hazırlanır",
+  "eyebrow": "Temel",
+  "nav_label": "CV nasıl hazırlanır",
+  "cluster": "main",
+  "title": "CV Nasıl Hazırlanır? Bölümler, Örnekler ve Sık Yapılan Hatalar",
+  "h1": "İyi bir CV 7 adımda nasıl hazırlanır",
+  "description": "CV nasıl hazırlanır: bölümlerin sırası, her bölüme ne yazılır, CV kaç sayfa olmalı ve hangi hatalardan kaçınılmalı. Ayrıca iPhone’da 15 dakikada CV hazırlama.",
+  "card_summary": "Bölüm sırası, ne yazılır ve nelerden kaçınılır.",
+  "lede": "İşe alımcı bir CV’ye yalnızca birkaç saniye bakar. Net bir düzen ve somut sonuçlar o saniyeleri sizin lehinize çevirir.",
+  "tldr": [
+    "Sıra: iletişim → özet → iş deneyimi → eğitim → beceriler → diller.",
+    "Deneyim en yeniden eskiye, rakamlarla.",
+    "1–2 sayfa.",
+    "Her zaman PDF gönderin."
+  ],
+  "sections": [
+    {
+      "id": "bolumler",
+      "heading": "Standart CV bölümleri",
+      "html": "<ol><li><b>İletişim bilgileri</b>: ad soyad, telefon, e-posta, şehir, LinkedIn.</li><li><b>Özet</b>: 2–4 cümle.</li><li><b>İş deneyimi</b>: en yeniden başlayarak.</li><li><b>Eğitim</b>.</li><li><b>Beceriler ve yabancı diller</b>.</li><li>İsteğe bağlı: sertifikalar, referanslar; erkek adaylar için askerlik durumu.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "sonuc",
+      "heading": "Görev değil, sonuç yazın",
+      "html": "<p>“Sosyal medyadan sorumluydum” yerine “Instagram takipçilerini 12 ayda %120 artırdım” yazın. Fiille başlayın ve rakam kullanın.</p>",
+      "app_after": true
+    },
+    {
+      "id": "hatalar",
+      "heading": "Sık yapılan hatalar",
+      "html": "<ul><li>Yazım hataları.</li><li>Profesyonel olmayan e-posta adresi.</li><li>Gereksiz kişisel bilgiler (kan grubu, TC kimlik no).</li><li>Her ilana aynı CV.</li></ul>"
+    }
+  ],
+  "steps": {
+    "heading": "CV’nizi CV Builder’da hazırlayın",
+    "intro": "Uygulama sizi tüm bölümlerden geçirir ve profesyonel biçimlendirmeyi otomatik uygular. Uygulama Türkçe kullanılabilir.",
+    "outro": "PDF dışa aktarma dahil tüm özellikler premium plandadır (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Bölümleri doldurun",
+        "text": "Doluluk oranını görün."
+      },
+      {
+        "name": "Şablon seçin",
+        "text": "100’den fazla tasarım."
+      },
+      {
+        "name": "PDF önizleme",
+        "text": "Kenar boşlukları ve sayfalar."
+      },
+      {
+        "name": "PDF’i indirin",
+        "text": "Başvuruya hazır."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Giriş, özet, fotoğraf, iletişim, eğitim ve iş deneyimi bölümleriyle kolay CV düzenleyicisi"
+  },
+  "faq": [
+    {
+      "question": "CV kaç sayfa olmalı?",
+      "answer": "Yeni mezunlar için 1 sayfa, deneyimliler için en fazla 2 sayfa."
+    },
+    {
+      "question": "Doğum tarihi yazılmalı mı?",
+      "answer": "Zorunlu değil. Ad, telefon, e-posta ve şehir yeterli."
+    },
+    {
+      "question": "Askerlik durumu yazılmalı mı?",
+      "answer": "Türkiye’de erkek adaylar için sıkça beklenir; “tamamlandı” veya “tecilli” gibi kısa yazın."
+    }
+  ],
+  "related": [
+    "telefondan-cv-hazirlama",
+    "cv-ozet-ornekleri",
+    "cv-ornekleri-sablonlari"
+  ]
+}

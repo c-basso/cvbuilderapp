@@ -1,0 +1,79 @@
+{
+  "priority": 6,
+  "en": "save-resume-as-pdf-on-iphone",
+  "keyword": "cv opslaan als pdf",
+  "eyebrow": "iPhone",
+  "nav_label": "CV als PDF",
+  "cluster": "main",
+  "title": "CV opslaan als PDF op je iPhone: 3 manieren",
+  "h1": "Je cv als PDF opslaan op de iPhone",
+  "description": "Drie manieren om je cv als PDF op te slaan op je iPhone (cv-app, Pages/Word en de printfunctie) en hoe je de PDF mailt of uploadt naar een vacaturesite.",
+  "card_summary": "Drie betrouwbare manieren om een PDF te maken en te versturen.",
+  "lede": "Werkgevers verwachten je cv als PDF: dan ziet het er op elk apparaat hetzelfde uit. Zo maak je er een op je iPhone.",
+  "tldr": [
+    "Cv-app: PDF downloaden, het netst.",
+    "Pages / Word: Deel → Exporteer → PDF.",
+    "Elke app: Deel → Druk af → knijp in het voorbeeld → Bewaar in Bestanden.",
+    "Bestandsnaam: Voornaam-Achternaam-CV.pdf."
+  ],
+  "sections": [
+    {
+      "id": "waarom",
+      "heading": "Waarom PDF?",
+      "html": "<ul><li>Lettertypen en opmaak blijven intact.</li><li>Opent zonder Word.</li><li>De tekst blijft leesbaar voor ATS-systemen.</li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "pages",
+      "heading": "Manier 2: Pages of Word",
+      "html": "<ol><li><b>Pages</b>: document → <i>•••</i> → <i>Exporteer</i> → <i>PDF</i>.</li><li><b>Word</b>: <i>•••</i> → <i>Exporteren</i> → PDF.</li></ol>"
+    },
+    {
+      "id": "print",
+      "heading": "Manier 3: via Afdrukken",
+      "html": "<ol><li>Open het document en tik op Deel → <i>Druk af</i>.</li><li>Spreid twee vingers op het voorbeeld: het opent als PDF.</li><li>Deel → <i>Bewaar in Bestanden</i>.</li></ol>"
+    }
+  ],
+  "steps": {
+    "heading": "Manier 1: PDF-export in CV Builder (aanbevolen)",
+    "intro": "Een cv uit CV Builder wordt met één tik een PDF die geschikt is voor scherm en print.",
+    "outro": "PDF-export hoort bij het premiumabonnement (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Cv openen",
+        "text": "Kies de versie die je verstuurt."
+      },
+      {
+        "name": "PDF-voorbeeld",
+        "text": "Controleer marges en pagina’s."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "Hoge kwaliteit, met echte tekst."
+      },
+      {
+        "name": "Bewaren of delen",
+        "text": "Bestanden, Mail of berichten."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Kant-en-klaar cv met foto, werkervaring, vaardigheden en QR-code gemaakt in de CV Builder-app"
+  },
+  "faq": [
+    {
+      "question": "Waar staat de PDF op mijn iPhone?",
+      "answer": "In de app Bestanden, onder Op mijn iPhone of iCloud Drive."
+    },
+    {
+      "question": "PDF of Word versturen?",
+      "answer": "PDF, tenzij de vacature uitdrukkelijk om Word vraagt."
+    }
+  ],
+  "related": [
+    "cv-maken-op-telefoon",
+    "ats-cv",
+    "motivatiebrief-schrijven"
+  ]
+}

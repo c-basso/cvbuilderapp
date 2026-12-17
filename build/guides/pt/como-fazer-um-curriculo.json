@@ -1,0 +1,107 @@
+{
+  "priority": 9,
+  "en": "how-to-write-a-cv",
+  "keyword": "como fazer um curriculum vitae",
+  "eyebrow": "Guia",
+  "nav_label": "Como fazer um currículo",
+  "cluster": "more",
+  "title": "Como fazer um curriculum vitae simples: guia com exemplos (2026)",
+  "h1": "Como fazer um curriculum vitae simples e eficaz",
+  "description": "Como fazer um curriculum vitae simples passo a passo: formato, o que escrever em cada secção, exemplos, tamanho certo e erros comuns.",
+  "card_summary": "Cada secção explicada com exemplos, tamanho certo e erros a evitar.",
+  "lede": "Um bom currículo responde depressa a uma pergunta: esta pessoa consegue fazer o trabalho? Veja como escrever cada secção para que o recrutador encontre a resposta em 10 segundos.",
+  "tldr": [
+    "Formato cronológico inverso; Europass quando pedido.",
+    "Ordem: dados pessoais → perfil → experiência → educação → competências e línguas.",
+    "Resultados, não tarefas: verbo + atividade + resultado mensurável.",
+    "1–2 páginas, uma fonte, datas uniformes, PDF."
+  ],
+  "sections": [
+    {
+      "id": "formato",
+      "heading": "Passo 1: escolha o formato",
+      "html": "<table><thead><tr><th>Formato</th><th>Para quem</th></tr></thead><tbody><tr><td>Cronológico inverso</td><td>A maioria</td></tr><tr><td>Funcional</td><td>Mudança de área, interrupções</td></tr><tr><td>Europass</td><td>Concursos, bolsas, estrangeiro — veja <a href=\"/pt/guias/curriculo-europass/\">Europass</a></td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "dados",
+      "heading": "Passo 2: dados pessoais",
+      "html": "<p>Nome, função pretendida, telemóvel, e-mail, cidade, LinkedIn. Número de identificação, estado civil e morada completa não são necessários.</p>"
+    },
+    {
+      "id": "perfil",
+      "heading": "Passo 3: perfil profissional",
+      "html": "<p>Três frases: quem é, em que se destaca, o que procura.</p><div class=\"example\"><b>Exemplo:</b> Gestora de clientes com 6 anos em SaaS B2B. Mantive 96% de uma carteira de 2,1 M€ e criei o processo de onboarding da equipa. Procuro liderar uma equipa de apoio ao cliente.</div><p>Mais: <a href=\"/pt/guias/perfil-profissional-curriculo/\">perfil profissional</a>.</p>"
+    },
+    {
+      "id": "experiencia",
+      "heading": "Passo 4: experiência com resultados",
+      "html": "<p>Por função: datas, cargo, empresa, cidade e 3–5 pontos com a fórmula <b>verbo + atividade + resultado</b>.</p><div class=\"example\"><b>Tarefa:</b> Gestão de reclamações.<br><b>Resultado:</b> Resolvi mais de 40 reclamações por semana e reduzi o tempo médio de resposta de 3 dias para 1.</div>"
+    },
+    {
+      "id": "educacao",
+      "heading": "Passo 5: educação",
+      "html": "<p>Curso, instituição, anos, média se for boa. Estudantes: antes da experiência — veja <a href=\"/pt/guias/curriculo-sem-experiencia/\">sem experiência</a>.</p>"
+    },
+    {
+      "id": "competencias",
+      "heading": "Passo 6: competências e línguas",
+      "html": "<p>6–10 competências do anúncio, línguas com nível QECR e certificados. Veja <a href=\"/pt/guias/competencias-curriculo/\">competências</a>.</p>"
+    },
+    {
+      "id": "erros",
+      "heading": "Erros comuns",
+      "html": "<ul><li>O mesmo CV para tudo: <a href=\"/pt/guias/adaptar-curriculo-a-vaga/\">adapte-o</a>.</li><li>Parágrafos em vez de listas.</li><li>Interrupções longas sem explicação.</li><li>Gralhas e datas inconsistentes.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Faça o currículo passo a passo no CV Builder",
+    "intro": "O CV Builder segue exatamente esta estrutura.",
+    "items": [
+      {
+        "name": "Introdução e Contactos",
+        "text": "Nome, função e contactos."
+      },
+      {
+        "name": "Resumo",
+        "text": "O perfil em três frases."
+      },
+      {
+        "name": "Experiência de trabalho e Educação",
+        "text": "A percentagem mostra o que falta."
+      },
+      {
+        "name": "Habilidades, Línguas, Certificados",
+        "text": "Mais Recomendações ou secções personalizadas."
+      },
+      {
+        "name": "Modelo e PDF",
+        "text": "Escolha entre 100+ modelos e toque em «Descarregar PDF»."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/pt/screenshot-5.webp",
+    "alt": "Editor de currículo fácil de usar com introdução, resumo, foto, contactos, educação e experiência de trabalho"
+  },
+  "faq": [
+    {
+      "question": "Quantas páginas deve ter um currículo?",
+      "answer": "1 página para estudantes e juniores, até 2 para perfis experientes."
+    },
+    {
+      "question": "O que não pôr no currículo?",
+      "answer": "Salário anterior, motivos de saída, número de identificação, estado civil e passatempos sem relação com a função."
+    },
+    {
+      "question": "Europass ou currículo moderno?",
+      "answer": "Europass quando pedido; para empresas privadas um CV moderno e claro costuma resultar melhor."
+    }
+  ],
+  "related": [
+    "curriculo-europass",
+    "perfil-profissional-curriculo",
+    "competencias-curriculo"
+  ]
+}

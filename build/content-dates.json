@@ -1,0 +1,1369 @@
+{
+  "pages": {
+    "guide:cn:ats-jianli": {
+      "hash": "a8171ed2c53e0126085665fcb147b5f15d35b598",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:cv-resume-qubie": {
+      "hash": "f8a9158ae049b1e2ed242dfbc48b8572a94b67c9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:geren-jianjie": {
+      "hash": "3754d4ac08044267eee0394c1922b8922a65bf33",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-gangwei": {
+      "hash": "38c2a13ad13d439ca90c789bf371991af88660f6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-moban": {
+      "hash": "6ed14f7d78ede18baad6add9b07d934cc40a1eed",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-pdf": {
+      "hash": "ea16c33947bc3ff72a8adc7fb6a17b8a8ab94364",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-zenme-xie": {
+      "hash": "97c8334dde14af966e1e9be5fb4b11ae4df16eb6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-zhaopian": {
+      "hash": "0ab8dc0f9353a8ed1b9c91f1a8a329dbdae510e0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:jianli-zhizuo-app": {
+      "hash": "5ed6eb6b77c39862638e45450b168b52a731a1ef",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:qiuzhixin": {
+      "hash": "fbca5f42a9a969f3207cfd34b3771c5c8339781c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:shouji-zuo-jianli": {
+      "hash": "08505ee63222c04708e70a82f01a7026f37c7c31",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:waiqi-jianli": {
+      "hash": "3c5e38043490b7b5f89b7a4bb3e3b4d77e8a620a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:yingjiesheng-jianli": {
+      "hash": "e683ffba0ca57ad9b4895e5eff05e3e94b4fac4e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:cn:yingwen-jianli": {
+      "hash": "8efceeebee04dd9b100745e1f4db2b513313a695",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:anschreiben": {
+      "hash": "9f0f5f83ba5c17fe326deeda4b0c7cd628d9ebb8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:bewerbungsfoto": {
+      "hash": "390b80ffaa6c1e87a7d8be12298a1a1943b1f250",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:europass-lebenslauf": {
+      "hash": "aca55971f82e5d0b9cab62d670e4b3a76b34ef52",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:kurzprofil-lebenslauf": {
+      "hash": "9ae8d974bf4dd22e1c4143459de8040694ac7702",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-als-pdf-iphone": {
+      "hash": "971e2e8a67ffb2e4bb5779bb10d56404eaedd4c4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-am-handy-erstellen": {
+      "hash": "ef081c7312c56ec67648fc648d79a33b2a79ce71",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-anpassen": {
+      "hash": "d7e2ded47d85b38c4ce01c027085d763fa2a247a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-app": {
+      "hash": "9a151663d0f0906e402fa0a029a57db4b14493f4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-ats": {
+      "hash": "2cc44ec00f4259694504d30b137b80b9590017a8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-kostenlos-erstellen": {
+      "hash": "ec14af547f9d0b6e2c34ab2bbb047cd0c187b254",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-ohne-berufserfahrung": {
+      "hash": "08e4c2693a0886224e2e084ffd5f2d2aa7da4355",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-schreiben": {
+      "hash": "f4c86ca3d23473a544bcfb5c6d4e6663a2fdff3f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:lebenslauf-vorlagen": {
+      "hash": "1ae1169204fb91fd60726600bfe94e52f701cbb5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:de:tabellarischer-lebenslauf": {
+      "hash": "f5b597b7948ac2c2d16117e47ccea7503590b64d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:ats-friendly-resume": {
+      "hash": "efd1569d430bf79d2f6d671440fe53c3d2bbda1c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:best-resume-builder-app-for-iphone": {
+      "hash": "f26f51fed22f570af789511e0dc1daa29d06f038",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:cover-letter-app": {
+      "hash": "2b8aefac4c1e36ef92e05ed7414cea93e745a303",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:cv-maker-app": {
+      "hash": "24798edf33218fc235996aaaf0af44636f3ac7da",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:cv-vs-resume": {
+      "hash": "62bb459992d996ce51aef88bc06179f4a6e42704",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:cv-with-photo": {
+      "hash": "180767590f67981d716071299f27369bfd60f279",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:how-to-make-a-resume-on-iphone": {
+      "hash": "335767e8c8a3b1fad412008d1f5f775607f3079f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:how-to-write-a-cv": {
+      "hash": "7d1c8afee7cc18cb93f2d86bd3e130e8a42fa153",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:qr-code-on-resume": {
+      "hash": "fb78c4f999919110753c6038aabdd457103db5fe",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:resume-summary-examples": {
+      "hash": "903d8905fb3ee322a42d27035e328e9cdee16086",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:resume-templates": {
+      "hash": "8930b08f5ea06cfb4fbf98d8a64c78a0a9e0f0a5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:resume-with-no-experience": {
+      "hash": "759f62912fdc25ec63f492733e077f3e88f0a292",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:save-resume-as-pdf-on-iphone": {
+      "hash": "a0bbe0ebe55d516c73580ed1d6777a5b06f7e8e0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:en:tailor-resume-to-job-description": {
+      "hash": "13774318b4b1adcaff81e539809c02999e5a2992",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:adaptar-curriculum-a-una-oferta": {
+      "hash": "e6a94e622f218e450655e8bed2a23453ea218c97",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:app-para-hacer-curriculum": {
+      "hash": "5548a60d3b7e868af21d78e8725dd1c40c21811e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:carta-de-presentacion": {
+      "hash": "fb63652f12dfe2c0a26a07a14d78e5490ba4aeb0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:como-hacer-un-curriculum": {
+      "hash": "d8561ef3b57942f49f7d0ad72d56b5e0ab0c65fd",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:como-hacer-un-curriculum-en-el-celular": {
+      "hash": "39531ca5c936b3df82b2504db463655941ba1a0f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:crear-curriculum-gratis": {
+      "hash": "5e59c6e0d21b2a448dc4d76d5310691ace3b9a69",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:curriculum-con-foto": {
+      "hash": "3ab06f18c5f4b57daa26a45937aedcfcb24893b3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:curriculum-sin-experiencia": {
+      "hash": "bd2417587d77662eaac89a9d77a3d65afa953770",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:cv-ats": {
+      "hash": "d008f7fa62bcdc35680ae543025e75cab9b8e13a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:cv-formato-harvard": {
+      "hash": "fa4b106091e75592c01138227b8f876f78cbf8be",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:guardar-curriculum-en-pdf-iphone": {
+      "hash": "f64e4e297067aca298ed6fe4f2540f87c7134733",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:hoja-de-vida-y-curriculum": {
+      "hash": "42cd417a8f88bfa1d798d01467d1226f26373bb6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:perfil-profesional-curriculum": {
+      "hash": "5bfbaa5adebd7092080e963cd7c8fbee7f7b4576",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:es:plantillas-de-curriculum": {
+      "hash": "5eab73662629c8dbce68b7d8ff6bf6b5c9d4e313",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:accroche-cv": {
+      "hash": "7d87fa2be6615a11e7c3ecd6618aee4b362b6768",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:adapter-son-cv-a-une-offre": {
+      "hash": "1e6c399ef084fefdbff2890ee6749baf9b144823",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:application-cv": {
+      "hash": "1661f5e70b52e0ebcd7b59990d4da28dfa69b685",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:comment-faire-un-cv": {
+      "hash": "e0d61e4481a252bff2150d915cdf96f5b674e776",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:competences-cv": {
+      "hash": "c8d0ae299870a2cc0cb49bc26cd7a08bc31efa52",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:creer-un-cv-gratuit": {
+      "hash": "5025d4bc51a9992d76a2be684522a3b40d044ca1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:cv-ats": {
+      "hash": "9c1a8a89b81189fbb7ae2e8c32ffe72ec562a225",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:cv-avec-photo": {
+      "hash": "b6e3db82dda83d7c8ae3531b76a3a176658182e3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:cv-en-anglais": {
+      "hash": "ad294ae14bb9faa4ae3adeadf59fb877dc6d584a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:cv-en-pdf-iphone": {
+      "hash": "4d266e65e3d18f9bc99cd8fe9fab82c0a7f26972",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:cv-sans-experience": {
+      "hash": "67e4a56acf4d3d1fbcb87796154c214bcf5fa7c4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:faire-un-cv-sur-iphone": {
+      "hash": "331540390353fdd7ffae5028dadd423ff678838a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:lettre-de-motivation": {
+      "hash": "b5889e285640ed4432e6d2ecdb6e259e0d0c76c9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:fr:modele-de-cv": {
+      "hash": "780ab2d901e9052e20804130ff90e313de6cf789",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:adattare-curriculum-offerta": {
+      "hash": "1ec140634dfb248f4ef8c2ebbc4aca68d420090b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:app-curriculum": {
+      "hash": "d40c61c068e0bc2b252469926316f6fa0f33851a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:come-fare-un-curriculum": {
+      "hash": "7b711f90bfdba72529149b1e1349802afafcfe93",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:competenze-curriculum": {
+      "hash": "1002be81c6757f3bc13567690bf0a111e49dba1e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:creare-curriculum-gratis": {
+      "hash": "ac295b12cfb06602d011f6d219577859a2075a77",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-ats": {
+      "hash": "04017d4cacfce3a00cdb67eb4e7042d70b4599da",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-con-foto": {
+      "hash": "2cc39bdea3ea859478635097bf7c84788fc19ae6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-europeo": {
+      "hash": "7f06b864cf804dfbe4152090bb92c2ef5f5b487f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-pdf-iphone": {
+      "hash": "0a77be99b9135333bd8519c80f727ef701f6b5c4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-senza-esperienza": {
+      "hash": "689e6a94d94dbc4a01f124e5bd85b293dbd71ccb",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:curriculum-sul-telefono": {
+      "hash": "31430f197dd3e571d6e575035b17c351b87a97eb",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:lettera-di-presentazione": {
+      "hash": "f76e79cdfa3130d65ce125ee8949080a5c1596f5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:modelli-curriculum": {
+      "hash": "19f8087fde5fe3555b14cb10fe3da9deaea361aa",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:it:profilo-personale-curriculum": {
+      "hash": "b022e84697b556c4a0c49359f9f290086ad0091f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:ats-resume": {
+      "hash": "cee9f2597c3c7faf584dcf435a1e733f506c008f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:cv-resume-chigai": {
+      "hash": "f692a74a8ce479900e380dd8550c8a3f6d463612",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:eibun-rirekisho-kakikata": {
+      "hash": "570d76b26d4a1208e41ab1499af173cbfb2a31c5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:eigo-cover-letter": {
+      "hash": "3e43d4db6add25607ed364fe6e574c3d32186edf",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:gaishikei-tenshoku-resume": {
+      "hash": "954b6eeab4f5a6576b0973d69fc644d1b5cc9683",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:jiko-pr-summary": {
+      "hash": "edc4fd662602195b4386393913993f720d38d67c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:resume-ouboshaki-betsu": {
+      "hash": "590b16c01ca70538e6b462a64eb37c5e2b8e9168",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:resume-pdf-iphone": {
+      "hash": "b11050a11bfa5a8ec73352133551998ec38f26af",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:resume-shashin": {
+      "hash": "980c5eefc2a038b64943d8dc7a39edce4b072eb9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:resume-template": {
+      "hash": "3840993533b4016bfd1e3cd8bfacb2d68f1da801",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:rirekisho-app": {
+      "hash": "76ce981d1db139a562beecb55a774481663f318d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:shinsotsu-eibun-resume": {
+      "hash": "6ff029281d6efd31286e8d2160a03ed0747b09da",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:shokumu-keirekisho": {
+      "hash": "05c0b99507de6ab7737dbbb02c2aa6396163695e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:jp:sumaho-resume-sakusei": {
+      "hash": "5ae8a6d5aaafdf1b4bcc46162c53c5000a58ebf3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:ats-resume": {
+      "hash": "314ddee9442e3980dcf38e9556ae4826e71675a3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:cv-resume-chai": {
+      "hash": "d9f41ca120298e33ce168b71aa80b84994777ba1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:iryeokseo-app": {
+      "hash": "654dcb5e95fa1c6c98d61fe01c42e4692b74bbbd",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:jagisogaeseo-cover-letter": {
+      "hash": "362ab519f6e390af0315c4855d6d4580a6fb7ffe",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:oegugye-resume": {
+      "hash": "f2deaea6b6fdf62a00e0ffa9051909883ea58bb1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:resume-pdf-iphone": {
+      "hash": "8ad5ebdd83e60945eca0b6192c98bb492f3f41c4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:resume-photo": {
+      "hash": "6f5267aeed767317f9ec2d232d4e8c1af5a5bf8e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:resume-summary": {
+      "hash": "0218de041d51b21f3c71c92634ec125d5d91340b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:resume-tailor": {
+      "hash": "a10c26d6c644fb5427f57d13791a6f1c092e171f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:resume-template": {
+      "hash": "54d6dc3c7db540ca4781bad3def191fad6c14e23",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:sinip-yeongmun-resume": {
+      "hash": "69b127920a89412113f824ea736ac2795774fc19",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:smartphone-resume": {
+      "hash": "cf8c0f348694b56272f3ec0a0d5c92b1cc89fd77",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:yeongmun-cover-letter": {
+      "hash": "fd114b0b8a744d1643531109c57c310065348392",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ko:yeongmun-iryeokseo": {
+      "hash": "16de0c0943564448671b7484230e0c1984def169",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:ats-cv": {
+      "hash": "083c03b84cfb53a2883e4c9631cd8e3c4b42e669",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-aanpassen-vacature": {
+      "hash": "5da0fb2e18ec570c3079fa6b16091e3b8fce286b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-app": {
+      "hash": "74ffb26ec064e79b0384e8bb0160f0de544638ec",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-maken": {
+      "hash": "19b60ccfb80b52fa9fdd4c28558c1a4e128bafa3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-maken-op-telefoon": {
+      "hash": "ad07551d6cdcf5dfd5ffc03eef7f9fdc8b0de10d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-maker": {
+      "hash": "a2fbe5b7e2c677b9d2b5d6615ebd1170cf64aa7f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-met-foto": {
+      "hash": "99babb9253c0aad02b42ec70181b035a2f3da97c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-opslaan-als-pdf": {
+      "hash": "9180b7c34663582807ff51542f9dcd37c1933340",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-voorbeeld-sjablonen": {
+      "hash": "805549a6494b786fa218b0b8d779888c53acae2c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:cv-zonder-werkervaring": {
+      "hash": "95e4277fe899ee9a81c9f19a235f980de64f86e8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:europass-cv": {
+      "hash": "eac312bbd317205bf132c0f0fee6db37df9f1e2c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:gratis-cv-maken": {
+      "hash": "8eb5776a139e120b02fcc0ca71eb60e6a5e2bb69",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:motivatiebrief-schrijven": {
+      "hash": "5631e1ee36d945755641cad1898b8db4e8f0ec42",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:nl:persoonlijk-profiel-cv": {
+      "hash": "4567184793b833aba08b36ec24c315edba93c958",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:aplikacja-do-cv": {
+      "hash": "2ba197d4abb12b8612fecfde3ba7a472f3cf8b88",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-ats": {
+      "hash": "2d4c68437c3ed41f28f0c8d096175775818c32ca",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-bez-doswiadczenia": {
+      "hash": "5a499ccc78e62ceefb1c16c67ae1702a518753c0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-na-telefonie": {
+      "hash": "eae10f16bc41aafdb6c7e37deb98b438f78c99d9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-pdf-iphone": {
+      "hash": "1f931e3029276a97d8055ce1830dfce428e51000",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-po-angielsku": {
+      "hash": "fc1780781b961df135fed64e8882b54fccf37a09",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:cv-ze-zdjeciem": {
+      "hash": "f48f3586611c045bf07c28b9854a9b459a9c852d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:dopasowanie-cv-do-oferty": {
+      "hash": "55ae8bd14eea8f0eb506a7a15b6d5080d87cd894",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:jak-napisac-cv": {
+      "hash": "00f5b4dd6c8db3f058bb9cf0bc9b740dfacec1ee",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:klauzula-rodo-cv": {
+      "hash": "4dbcbd0a1b8a34b419c6f0ff0dcd2405e48893b1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:kreator-cv": {
+      "hash": "0784c1d9d395c078fde68dceedd1d2971c1ce66e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:list-motywacyjny": {
+      "hash": "df61d72e4a5f2c7df206e793f8bf08ca292d845e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:podsumowanie-zawodowe-cv": {
+      "hash": "9c2842bd15cb0f08fe650fa880437067b6f4566f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pl:wzory-cv": {
+      "hash": "052f7f078f8842f94fee12f7e5721e764a353c35",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:adaptar-curriculo-a-vaga": {
+      "hash": "e3f2c4199376425ec10273ca98b0e393174fe4d5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:app-para-fazer-curriculo": {
+      "hash": "126c26d1369ea8c95d133c21aad9dc0d12bb41c6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:carta-de-apresentacao": {
+      "hash": "ea9987ddcb2b9693b96eb6db5a11021b0bf19464",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:como-fazer-um-curriculo": {
+      "hash": "6752615bcb89f5f97c7121848933e5e0d3e25cff",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:competencias-curriculo": {
+      "hash": "0788c1f2fe6be4c4861d4eacfa26827cbac618b2",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-ats": {
+      "hash": "205ed126294bbd92808e0f0ade0637aea2953baf",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-com-foto": {
+      "hash": "1cc78e8c4676a85c60652648456a4e7c5fad57b7",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-europass": {
+      "hash": "0796c01a2c3114c2d1eea95a7ee852b60bc409b1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-no-telemovel": {
+      "hash": "5eb5dece0fcb19dae5bfc9837a935eed55f1d150",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-pdf-iphone": {
+      "hash": "797a144dd4a09de2e39305e23cd0fa80f816dfd5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:curriculo-sem-experiencia": {
+      "hash": "f5754ab47ef4d922a2dd9f3a5c264562e7ae30c2",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:editar-cv-europass": {
+      "hash": "54ea5f11054cc9ded9823d8bf8104d7ba7b6635c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:fazer-curriculo-gratis": {
+      "hash": "ccfb2b98d436d42963bf8e476b552a2c49f96bcb",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:modelos-de-curriculo": {
+      "hash": "16ac19f948150c3f9ca5f976b2e2e03f11619d06",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:pt:perfil-profissional-curriculo": {
+      "hash": "bfb8c33c676b177d8014d114a147e9f2a2f7854d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:adaptare-cv-job": {
+      "hash": "6d2802e7131fe4413060d3c056428172b6e355ee",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:aplicatie-cv": {
+      "hash": "6d0a37b4b50495e7a4c4eb949a09b1fc0229f594",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:creare-cv": {
+      "hash": "b0b08025e8c687686387ec923e9bbfe7e0448b7d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cum-sa-faci-un-cv": {
+      "hash": "6e81f94f8e31ff9e4cdb65d5a11ebe3578526fd1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-ats": {
+      "hash": "5adfd8bf2804e8443cb9d4c776b825397b2c05d1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-cu-poza": {
+      "hash": "a6a5f19023ac3b0b93d7aaccf04a955bde734145",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-europass": {
+      "hash": "6c16ad5f0e2a3c8837f8931bd47a1b03c6af9ddc",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-fara-experienta": {
+      "hash": "87d0b2fc7a118a534d670009a462077ba7741a4e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-in-engleza": {
+      "hash": "361f6dc15f476d7ae6b43ab24aa76d2d7c4abcef",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-pdf-iphone": {
+      "hash": "3e791e330fca532fd8536edf15008204d2dc37fe",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:cv-pe-telefon": {
+      "hash": "94658ee43753fb7092c27a9e879365d6b3cf8344",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:modele-cv": {
+      "hash": "514445f5c15ec0216e4a19d66e2fb067b33147a9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:profil-profesional-cv": {
+      "hash": "569528bb6be4aa69a9fb2907e84ce977724b345f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ro:scrisoare-de-intentie": {
+      "hash": "e64ef21699a864e3e7119bcc303245eeb618a1ae",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:cv-i-rezyume-raznica": {
+      "hash": "96339dd648411ceeb2dc961b26ca6e6a7765f459",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:kak-sostavit-rezyume": {
+      "hash": "cda84c405cc12e337542a5e99e228ecdfd623745",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:kak-sostavit-rezyume-na-iphone": {
+      "hash": "d5b5e3b504177d3d898f4efcc6fbadfe124522f0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:klyuchevye-navyki-v-rezyume": {
+      "hash": "b7996f17b9123f68b26c2949b721facf8dd63a5d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:konstruktor-rezyume": {
+      "hash": "a2a8bc6717d2eb5b40618dddd96c06eae235feb9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:o-sebe-v-rezyume": {
+      "hash": "d11b598c4a4a352f159ba68b14e99009a1b10a50",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:prilozhenie-dlya-rezyume": {
+      "hash": "3864d4226638d7847290db62fcf1d1e23495c7f2",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:rezyume-bez-opyta-raboty": {
+      "hash": "404e35987e7857fdef8655d636ce36c435d3e47f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:rezyume-na-angliyskom": {
+      "hash": "1fb18df0b8fae02c2f047ab82e55fb2e93b8277b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:rezyume-pod-vakansiyu": {
+      "hash": "ed1acd7a61fda4e1edffe0a0d758c36e9f46791e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:rezyume-s-foto": {
+      "hash": "851be014e7d946742ccfac2b1af53978a8c0b1fb",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:rezyume-v-pdf-na-iphone": {
+      "hash": "8e5e3776821efa09011d7d96d11cad19401cb0e6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:shablony-rezyume": {
+      "hash": "c7adaefc1a96f12ce57977650dc6906327a5e905",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:ru:soprovoditelnoe-pismo": {
+      "hash": "00c0c350495fd564d7585958fa1684aa546e05b1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:app-resume": {
+      "hash": "e2cdafb8fbb884b4930e277230aef5be21620a27",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:ats-resume": {
+      "hash": "d1919deae724dee58c70fae1d6842eb022bba919",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:cover-letter": {
+      "hash": "8755f8247d3aa3bcede3e8182e64c63dc51c43e3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:cv-resume-tangkan": {
+      "hash": "cac37e01eb23b89836ee2a6f211c0bc1544c7b27",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-borisat-tangchat": {
+      "hash": "47c95d7b2932ec5a72438bf19b1124a0b8570621",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-jop-mai": {
+      "hash": "1e45d02622a5e4393186d5ec61a9437119999458",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-pdf-iphone": {
+      "hash": "cc4aa4beea99789825736e341b60e6bbba9b678f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-phasa-angkrit": {
+      "hash": "cc67331708ea4ac6465c19ef2da51a97dc2b65c0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-photo": {
+      "hash": "9957bf3d00bd9428e720a23a88f342cc5488342d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-summary": {
+      "hash": "2e32f833ba39d40136076650a4af65db4e1d4506",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-tailor": {
+      "hash": "1ae97a4134fc375c442388efda27f056fc12a74e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:resume-template": {
+      "hash": "4ca19868e0a73e4180a19d655626f8d7a9d9276a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:tham-resume-mue-thue": {
+      "hash": "052f9945746bceaf3a6493c0e159f6b7f0fc1704",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:th:withi-khian-resume": {
+      "hash": "4d2f5eaa1b104f441f9f12db03763e66726d0dd5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:ats-uyumlu-cv": {
+      "hash": "1246ebbad92818c5216a9eba43d5f30594da7c81",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-fotograf": {
+      "hash": "dd73b8cc0321e4dff50117dd63b8abda5b436bc4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-hazirlama-uygulamasi": {
+      "hash": "539400a5b3237c0b120a1ec5ae2d086c5bc09ccf",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-ilana-gore-uyarlama": {
+      "hash": "1ae95e46fd1a59616769f59b72e666581dba7b6d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-nasil-hazirlanir": {
+      "hash": "f9d6bf5e9a9f18861d90441b0f93111e7e9b7787",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-olusturucu": {
+      "hash": "49bb41e4d21bbc7933ede3572683cb750c87c40e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-ornekleri-sablonlari": {
+      "hash": "caa647cb980946a2e019c3d8ebe8cdf6d73e2de6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-ozet-ornekleri": {
+      "hash": "c887d5f92ee7db1647fbf2c369dc6107264bcf7d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:cv-pdf-iphone": {
+      "hash": "900ccad1b4ce92692f4c1b0b1662daf7738b84e6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:deneyimsiz-cv": {
+      "hash": "552fef472bc2ec19703ee19f918743e6dfaede98",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:ingilizce-cv": {
+      "hash": "825a50bbc7d5ef725cba8bb3632cdd70ea04ed3d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:on-yazi": {
+      "hash": "605bf8740f330bbc27d4f08601a8821064774d28",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:telefondan-cv-hazirlama": {
+      "hash": "a5f12e0e84eb6c298434c58b628174e44fee2be4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:tr:ucretsiz-cv-hazirlama": {
+      "hash": "d8f9b629b85af1aba88055058a383dd7b17062aa",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:ats-rezyume": {
+      "hash": "e3ee9b4fb555b9d352d9fae97abb4ab61154c4c9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:cv-i-rezyume": {
+      "hash": "4a139ed9d7f5374783d899149de4dcafd8cee27d",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:dodatok-dlya-rezyume": {
+      "hash": "b4d3de6989a955aa6c337d0b8929bb743e80dcc6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:pro-sebe-v-rezyume": {
+      "hash": "b28f2e2617bc4c2f9eed665a9cf073129e76116e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-anhliiskoyu": {
+      "hash": "7cc4dae67988d7b925921a1138eacb850d11e107",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-bez-dosvidu": {
+      "hash": "b3245c764cb1b3f7b4b664258b28d8cf8d2e00d8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-na-telefoni": {
+      "hash": "f2c3f2e8ecda7a1f863a762fa924d73a77449ee8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-pdf-iphone": {
+      "hash": "397bf005ced67b45fbc9cf94f6df4eb98bac94c4",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-pid-vakansiyu": {
+      "hash": "15dd2ed28fa7788dba5e55d0543e8380c0818de0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:rezyume-z-foto": {
+      "hash": "1993523eb99a22b91f412ce681598d8bc2c2af50",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:shablony-rezyume": {
+      "hash": "72612da0512327209b47bc543c44525535d54ba9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:stvoryty-rezyume": {
+      "hash": "f499d2f9ad48dcb23ad0998f9d0a495d4fc81944",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:suprovidnyi-lyst": {
+      "hash": "dc4ed5e4b7f31cd8714fa8ea5a5a9c3b287f52ad",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:uk:yak-napysaty-rezyume": {
+      "hash": "857554455a6a34f0d2ca6d70d94ffd5fd5b40fb6",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:app-tao-cv": {
+      "hash": "24b3152423d3dd328ac2d4cba82b4c2a35408d18",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cach-viet-cv": {
+      "hash": "02a06f0566abeaa3479866753f7d9c541934c2ed",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-ats": {
+      "hash": "f38c6fca7b89cfead46a4680ab2a1737a434abe5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-co-anh": {
+      "hash": "c6ef30870de1582da4f454c349839b71cf9914ac",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-cong-ty-nuoc-ngoai": {
+      "hash": "6799e1b0fd2aeee3cf03795997586a050b138459",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-pdf-iphone": {
+      "hash": "8f0d38deed0831cc928da4c542492d16672a648b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-sinh-vien": {
+      "hash": "4967bd164c81aead15f5eedced97606891281928",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-theo-vi-tri": {
+      "hash": "e4fa99f63837968aa21f713bbd4f0fad386afe5a",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-tieng-anh": {
+      "hash": "e013b1a4a2ad7117790f77626be212a3cb8b5e91",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:cv-va-resume": {
+      "hash": "8864ab9c1b3f8bdbf23ad0298b89772ca20d2446",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:mau-cv": {
+      "hash": "02d07272222f246f22bae6d7b286e01cf3744d3f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:muc-tieu-nghe-nghiep": {
+      "hash": "15de827f4ffc27c2b3de4129fca7e382db06c85f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:tao-cv-tren-dien-thoai": {
+      "hash": "05b18e0466b60c1b929d5b3e277e6686133adbd0",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "guide:vi:thu-xin-viec": {
+      "hash": "abda01455aa38a078621b84fd54dbac7fa44aee7",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:cn": {
+      "hash": "a7361b29b47b49f7666f4edd16387ca9b57496eb",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:de": {
+      "hash": "d930f460b0f2ee344da029cce0af87cf0c186bf5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:en": {
+      "hash": "8d5fdfe696fd804af7e38030536921600d6d36a5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:es": {
+      "hash": "5fd5b3f71bedcd579d5cd84d2e7689f364163228",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:fr": {
+      "hash": "8c207ef74cc40ad42c3ef1fa2aa3db9246109352",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:it": {
+      "hash": "fd977a955f38fbadad2f0ea1d47076fbc0b40ff9",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:jp": {
+      "hash": "73b887c3e2b387442c302f5d0eb5588e27d7cb48",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:ko": {
+      "hash": "77dac55f9909272868cb3303e73f2c24f57cd364",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:nl": {
+      "hash": "a19d567d2baca1638574536e8e7fdb02f5600fbe",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:pl": {
+      "hash": "ee3694d8531805c86fe73880a0087329b5dab7a5",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:pt": {
+      "hash": "0ae750ef61639559ff5c5870acad6afbf03ac109",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:ro": {
+      "hash": "c97b5ae6d2474204e9943df25fb7001eb1c1ff1e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:ru": {
+      "hash": "7b8ae63400ef273d8e7a64294e229501912dc849",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:th": {
+      "hash": "f9980570697cfb616f59a64f4c5df64951d887a1",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:tr": {
+      "hash": "5668c82cd4f738944e006232f2d4ed2cff0d8b3f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:uk": {
+      "hash": "bedc1084600ec04654655f6a3e6a4e56cad1a0ed",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "home:vi": {
+      "hash": "850ff590cd891970bfb54e023ee8494162d9aa2e",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:cn": {
+      "hash": "f35138fa1ad08daee121e609350787b76cc06bee",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:de": {
+      "hash": "2dd70ada785eb633854ebc9977156b72d7093c17",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:en": {
+      "hash": "45c6252670ff34b6c78d6dbdaa30f36812ce36a3",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:es": {
+      "hash": "de32327c766e7caa698686c9ef2010fd24086fb8",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:fr": {
+      "hash": "6ed9486b7359b0f33ee5048302bf29e906b58283",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:it": {
+      "hash": "633d79341f08ed48e6d7c3aec2b3f1cf03802e51",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:jp": {
+      "hash": "55fe51194b913afb2459b2b4c2e827f42e4e07fc",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:ko": {
+      "hash": "d39f9f5580d35ba65e528fead8d306c72dcec60b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:nl": {
+      "hash": "926185c6107d550afa738bb826f984cc750966ff",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:pl": {
+      "hash": "54a1cf7664ec172a0c7d6555443634adafd9bba2",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:pt": {
+      "hash": "6a108ee3cce783096835a7c5e3f3e2d7e27db323",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:ro": {
+      "hash": "f34568fd116aa891be38f17c79dff1002fe0d863",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:ru": {
+      "hash": "95fc00b79347a1b40af5948a339635cbbfd2981b",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:th": {
+      "hash": "915bbe14c823d2642f475e4b0a63346494605a38",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:tr": {
+      "hash": "19a42e2cacaba044ec3bc7c4a5003ae1e902718f",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:uk": {
+      "hash": "9102a2fa588fc6042836e150e3ba23eaf46bb851",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    },
+    "hub:vi": {
+      "hash": "43d066214bb170aaa127d96a6c26d658e2c24c9c",
+      "date": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  }
+}

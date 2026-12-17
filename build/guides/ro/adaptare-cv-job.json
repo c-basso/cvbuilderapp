@@ -1,0 +1,71 @@
+{
+  "priority": 14,
+  "en": "tailor-resume-to-job-description",
+  "keyword": "adaptare cv la job",
+  "eyebrow": "Scriere",
+  "nav_label": "CV adaptat jobului",
+  "cluster": "more",
+  "title": "Cum adaptezi CV-ul la un anunț de job în 5 pași",
+  "h1": "Cum adaptezi CV-ul la fiecare job",
+  "description": "Cum adaptezi CV-ul la un anunț în 5 pași: cuvinte cheie din anunț, profil rescris, realizări reordonate și câte o versiune de CV pentru fiecare angajator.",
+  "card_summary": "De la cuvinte cheie la o versiune pentru fiecare job.",
+  "lede": "Același CV pentru toate anunțurile înseamnă mai puține invitații la interviu. În zece minute îl adaptezi postului.",
+  "tldr": [
+    "Extrage 5–10 cuvinte cheie din anunț.",
+    "Adaptează profilul.",
+    "Realizările relevante sus.",
+    "Salvează o versiune pentru fiecare angajator."
+  ],
+  "sections": [
+    {
+      "id": "pasi",
+      "heading": "Cei 5 pași",
+      "html": "<ol><li>Marchează cerințele și cuvintele cheie din anunț.</li><li>Vezi care lipsesc din CV.</li><li>Rescrie profilul profesional.</li><li>Reordonează realizările la fiecare job.</li><li>Actualizează competențele.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "onest",
+      "heading": "Rămâi onest",
+      "html": "<p>Nu adăuga experiență pe care nu o ai. Ideea este să folosești aceleași cuvinte ca angajatorul.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Versiuni de CV în CV Builder",
+    "intro": "Salvează mai multe CV-uri și adaptează profilul și competențele la fiecare anunț, fără să pierzi versiunea de bază.",
+    "outro": "Exportul PDF face parte din planul premium (cu perioadă de probă gratuită).",
+    "items": [
+      {
+        "name": "Versiune nouă",
+        "text": "Numește-o după companie."
+      },
+      {
+        "name": "Profil și competențe",
+        "text": "Cu cuvintele cheie."
+      },
+      {
+        "name": "Descarcă PDF-ul",
+        "text": "Și aplică."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Editor de CV simplu cu secțiunile Intro, Summary, Photo, Contacts, Education și Work Experience"
+  },
+  "faq": [
+    {
+      "question": "Trebuie să modific CV-ul de fiecare dată?",
+      "answer": "Cel puțin profilul și competențele — da."
+    },
+    {
+      "question": "Pot exagera cu cuvintele cheie?",
+      "answer": "Da. Integrează-le în propoziții, nu le înșira."
+    }
+  ],
+  "related": [
+    "cv-ats",
+    "profil-profesional-cv",
+    "scrisoare-de-intentie"
+  ]
+}

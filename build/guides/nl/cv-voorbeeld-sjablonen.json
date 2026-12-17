@@ -1,0 +1,71 @@
+{
+  "priority": 9,
+  "en": "resume-templates",
+  "keyword": "cv voorbeeld",
+  "eyebrow": "Sjablonen",
+  "nav_label": "CV-voorbeelden en sjablonen",
+  "cluster": "more",
+  "title": "CV voorbeeld en sjablonen: welk ontwerp past bij jou?",
+  "h1": "CV-voorbeelden en sjablonen kiezen",
+  "description": "Welk cv-sjabloon kies je? Klassiek, modern of creatief per branche, waar je op let voor ATS en hoe je 100+ cv-voorbeelden bekijkt met je eigen gegevens.",
+  "card_summary": "Klassiek, modern of creatief: per branche het juiste ontwerp.",
+  "lede": "Een sjabloon moet je inhoud laten opvallen, niet zichzelf. Zo kies je een ontwerp dat past bij je branche.",
+  "tldr": [
+    "Finance, juridisch, overheid: klassiek.",
+    "Tech, marketing: modern.",
+    "Creatief: opvallend, met portfolio.",
+    "Via grote portals: kies een eenvoudige indeling in één kolom."
+  ],
+  "sections": [
+    {
+      "id": "criteria",
+      "heading": "Waar let je op?",
+      "html": "<ul><li>Leesbaar lettertype, 10–12 pt.</li><li>Duidelijke kopjes en witruimte.</li><li>Geen tekst in afbeeldingen.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "branche",
+      "heading": "Per branche",
+      "html": "<table><thead><tr><th>Branche</th><th>Stijl</th></tr></thead><tbody><tr><td>Finance, juridisch, overheid</td><td>Klassiek</td></tr><tr><td>IT, marketing, startups</td><td>Modern</td></tr><tr><td>Design, media</td><td>Creatief</td></tr><tr><td>Zorg, onderwijs</td><td>Rustig en overzichtelijk</td></tr></tbody></table>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "100+ sjablonen in CV Builder",
+    "intro": "Wissel van sjabloon zonder iets opnieuw te typen en bekijk direct het resultaat met je eigen inhoud.",
+    "outro": "Een deel van de sjablonen en de PDF-export horen bij premium (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Sjablonen openen",
+        "text": "Blader door de ontwerpen."
+      },
+      {
+        "name": "Tik om toe te passen",
+        "text": "Je inhoud blijft staan."
+      },
+      {
+        "name": "Vergelijken",
+        "text": "Kies het best leesbare."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "CV maken op de iPhone: overzicht met meer dan 100 cv-sjablonen en PDF-voorbeeldknoppen"
+  },
+  "faq": [
+    {
+      "question": "Is een opvallend cv beter?",
+      "answer": "Alleen in creatieve beroepen. Elders werkt rustig en helder beter."
+    },
+    {
+      "question": "Moet ik opnieuw typen als ik van sjabloon wissel?",
+      "answer": "Nee, in CV Builder blijft je inhoud behouden."
+    }
+  ],
+  "related": [
+    "ats-cv",
+    "cv-met-foto",
+    "cv-maker"
+  ]
+}

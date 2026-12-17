@@ -1,23 +1,18 @@
 {
   "name": "cvbuilderapp",
   "scripts": {
-    "build": "node build/build.js && node build/landing.js",
-    "build:landing": "node build/landing.js",
-    "validate": "node build/validate/index.js",
-    "sitemap": "node build/sitemap.js",
+    "build": "website-deploy build",
+    "validate": "website-deploy validate",
+    "sitemap": "website-deploy sitemap",
     "start": "npx http-server",
-    "site:preview": "node build/preview.js",
-    "index:now": "node build/indexnow.js",
-    "push": "git add . && git commit -m 'wip' && git push origin main",
-    "deploy": "npm run build && npm run validate && npm run sitemap && npm run push",
-    "gsc": "node build/gsc-report.js"
-  },
-  "devDependencies": {
-    "@playwright/test": "^1.59.1",
-    "jsonld": "^9.0.0",
-    "googleapis": "^173.0.0"
-  },
-  "dependencies": {
-    "sharp": "^0.34.5"
+    "site:preview": "website-deploy preview",
+    "site:preview:local": "website-deploy preview --local",
+    "index:now": "website-deploy index:now",
+    "index:google": "website-deploy index:google",
+    "index:google:status": "website-deploy index:google --status",
+    "push": "website-deploy push",
+    "deploy": "website-deploy deploy",
+    "gsc": "website-deploy gsc",
+    "gsc:inspect": "website-deploy gsc:inspect"
   }
 }

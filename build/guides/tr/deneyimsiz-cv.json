@@ -1,0 +1,75 @@
+{
+  "priority": 11,
+  "en": "resume-with-no-experience",
+  "keyword": "deneyimsiz cv",
+  "eyebrow": "Yeni mezun",
+  "nav_label": "Deneyimsiz CV",
+  "cluster": "more",
+  "title": "Deneyimsiz CV Nasıl Hazırlanır? Öğrenci ve Yeni Mezun Örnekleri",
+  "h1": "İş deneyimi olmadan CV hazırlama",
+  "description": "İş deneyimi yok mu? CV’nizi eğitim, staj, yarı zamanlı işler, projeler ve gönüllülükle nasıl dolduracağınızı öğrenin; öğrenci ve yeni mezunlara örnekler.",
+  "card_summary": "Staj, proje ve yarı zamanlı işleri sonuca çevirin.",
+  "lede": "Herkes bir yerden başlar. Tam zamanlı iş olmadan da gösterecek çok şeyiniz var — yeter ki doğru anlatın.",
+  "tldr": [
+    "Eğitim en üstte.",
+    "Staj, yarı zamanlı iş, proje ve gönüllülük sayılır.",
+    "Ne yaptığınızı ve sonucunu yazın.",
+    "Tek sayfa."
+  ],
+  "sections": [
+    {
+      "id": "duzen",
+      "heading": "Yeni başlayanlar için düzen",
+      "html": "<ol><li>İletişim</li><li>Özet</li><li>Eğitim (not ortalaması, ilgili dersler, bitirme projesi)</li><li>Staj ve projeler</li><li>Yarı zamanlı işler ve gönüllülük</li><li>Beceriler ve diller</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "ornekler",
+      "heading": "Örnek cümleler",
+      "html": "<ul><li><i>Yaz döneminde kafede yarı zamanlı: vardiyayı tek başıma yönettim, 3 yeni çalışana eğitim verdim.</i></li><li><i>Okul projesi: 4 kişilik ekibe liderlik ettim, 60 kişiye sunum yaptım.</i></li><li><i>Gönüllülük: 120 katılımcılı bir turnuvanın organizasyonunda yer aldım.</i></li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder’da ilk CV",
+    "intro": "Yalnızca gereken bölümleri ekleyin; projeleri ve gönüllülüğü özel bölümlere yazın.",
+    "outro": "PDF dışa aktarma premium plandadır (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Sade şablon",
+        "text": "Tek sayfa."
+      },
+      {
+        "name": "Eğitim ve projeler",
+        "text": "Sonuçlarla."
+      },
+      {
+        "name": "Özel bölümler",
+        "text": "Gönüllülük, etkinlikler."
+      },
+      {
+        "name": "PDF’i indirin",
+        "text": "Hazır."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4.webp",
+    "alt": "Ek CV bölümleri: beceriler, bağlantılar ve QR kodlar, diller, sertifikalar, referanslar ve özel bölümler"
+  },
+  "faq": [
+    {
+      "question": "Yarı zamanlı işleri yazmalı mıyım?",
+      "answer": "Evet. Sorumluluk ve insanlarla çalışma becerisi gösterir."
+    },
+    {
+      "question": "Not ortalamasını yazmalı mıyım?",
+      "answer": "Yüksekse ya da işveren istiyorsa yazın."
+    }
+  ],
+  "related": [
+    "cv-ozet-ornekleri",
+    "cv-nasil-hazirlanir",
+    "cv-ornekleri-sablonlari"
+  ]
+}

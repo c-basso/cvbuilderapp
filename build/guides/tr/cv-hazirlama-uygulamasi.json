@@ -1,0 +1,71 @@
+{
+  "priority": 3,
+  "en": "best-resume-builder-app-for-iphone",
+  "keyword": "cv hazırlama uygulaması",
+  "eyebrow": "Uygulamalar",
+  "nav_label": "CV uygulaması",
+  "cluster": "main",
+  "title": "En İyi CV Hazırlama Uygulaması (iPhone): Nelere Dikkat Etmeli?",
+  "h1": "iPhone için CV hazırlama uygulaması nasıl seçilir",
+  "description": "iPhone için CV hazırlama uygulaması seçerken nelere bakılır: şablonlar, PDF, ön yazı, Türkçe dil desteği, gizlilik ve fiyat. Karşılaştırma için kontrol listesi.",
+  "card_summary": "Kontrol listesi: şablonlar, PDF, dil, gizlilik, fiyat.",
+  "lede": "Onlarca CV uygulaması var. Bu kontrol listesi size en uygun olanı hızla seçmenize yardım eder.",
+  "tldr": [
+    "Çok sayıda sade şablon.",
+    "Gerçek metin içeren PDF (ATS okuyabilir).",
+    "Aynı stilde ön yazı.",
+    "Ödeme öncesi net fiyat."
+  ],
+  "sections": [
+    {
+      "id": "liste",
+      "heading": "Kontrol listesi",
+      "html": "<table><thead><tr><th>Kriter</th><th>Neden</th></tr></thead><tbody><tr><td>Şablonlar</td><td>Sektöre uygun</td></tr><tr><td>PDF dışa aktarma</td><td>Başvuru standardı</td></tr><tr><td>Türkçe arayüz</td><td>Daha hızlı doldurma</td></tr><tr><td>Birden fazla CV</td><td>İlana göre uyarlama</td></tr><tr><td>Gizlilik</td><td>Verileriniz nerede?</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "fiyat",
+      "heading": "Ücretsiz mi, ücretli mi?",
+      "html": "<p>Çoğu uygulama ücretsiz indirilir ama dışa aktarma veya premium şablonlar ücretlidir. Bir saat uğraşıp sürprizle karşılaşmamak için önce kontrol edin.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder nasıl?",
+    "intro": "CV Builder’da 100’den fazla şablon, ön yazı düzenleyicisi, birden fazla CV ve PDF dışa aktarma var. Uygulama Türkçe kullanılabilir ve veriler cihazda kalır. App Store’da 27 değerlendirmede 4,1★ puana sahip.",
+    "outro": "Tam erişim abonelik veya tek seferlik satın almayladır; fiyat uygulamada görünür.",
+    "items": [
+      {
+        "name": "Ücretsiz indirin",
+        "text": "Düzenleyiciyi deneyin."
+      },
+      {
+        "name": "Şablonlara bakın",
+        "text": "Kendi bilgilerinizle."
+      },
+      {
+        "name": "Ücretsiz deneme",
+        "text": "PDF ve tüm şablonlar için."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "iPhone’da CV hazırlama uygulaması: 100’den fazla özgeçmiş şablonu ve PDF önizleme düğmeleri"
+  },
+  "faq": [
+    {
+      "question": "CV Builder Türkçe mi?",
+      "answer": "Evet, Türkçe dahil birçok dilde kullanılabilir."
+    },
+    {
+      "question": "Word’den daha mı iyi?",
+      "answer": "Telefonda evet: biçimlendirme otomatik yapılır."
+    }
+  ],
+  "related": [
+    "cv-olusturucu",
+    "ucretsiz-cv-hazirlama",
+    "telefondan-cv-hazirlama"
+  ]
+}

@@ -1,0 +1,56 @@
+{{> head-top og_type="article" lastmod="{{guide.updated_iso}}"}}
+<script type="application/ld+json">{{seo.structured_data.article|json}}</script>
+<script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+<script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+<script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+{{> head-bottom}}
+<header class="g-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{nav.home_url}}">{{guides.labels.home}}</a> › <a href="{{guides.hub_url}}">{{guides.labels.guides}}</a> › <span aria-current="page">{{guide.nav_label|attr}}</span></nav>
+    <span class="eyebrow">{{guide.eyebrow|attr}}</span>
+    <h1>{{guide.h1|attr}}</h1>
+    <p class="lede">{{guide.lede}}</p>
+    <div class="g-meta"><span>{{ui.updated}} <time datetime="{{guide.updated_iso}}">{{guide.updated_label}}</time></span><span>{{guide.reading_time}}</span><span>{{ui.by_team}}</span></div>
+  </div>
+</header>
+<div class="wrap g-layout">
+  <article class="g-body">
+    <div class="tldr"><strong>{{ui.quick_answer}}</strong><ul>{{#each guide.tldr as |point|}}<li>{{point}}</li>{{/each}}</ul></div>
+    {{#each guide.sections as |section|}}<h2 id="{{section.id}}">{{section.heading|attr}}</h2>
+{{section.html}}
+{{#if section.cta_after}}{{> inline-cta text="{{ui.inline_cta_1}}"}}
+{{/if}}{{#if section.app_after}}<section class="app-block" id="use-the-app" aria-labelledby="use-the-app-h">
+  <div>
+    <h2 id="use-the-app-h">{{guide.steps.heading|attr}}</h2>
+    <p>{{guide.steps.intro}}</p>
+    <ol>{{#each guide.steps.items as |step|}}<li id="step-{{step.number}}"><b>{{step.name|attr}}.</b> {{step.text}}</li>{{/each}}</ol>
+    {{#if guide.steps.outro}}<p>{{guide.steps.outro}}</p>{{/if}}
+    {{> store-badge loading="lazy"}}
+  </div>
+  <img src="{{guide.screenshot.src}}" alt="{{guide.screenshot.alt|attr}}" width="640" height="1385" loading="lazy">
+</section>
+{{/if}}{{/each}}
+    <h2 id="faq">{{ui.faq_heading}}</h2>
+    <div class="faq" style="margin:0">
+      {{#each guide.faq as |faq|}}<details><summary>{{faq.question|attr}}</summary><div class="answer"><p>{{faq.answer}}</p></div></details>
+{{/each}}
+    </div>
+    {{> inline-cta text="{{ui.inline_cta_2}}"}}
+    <section class="related" aria-labelledby="related-h">
+      <h2 id="related-h">{{ui.related_heading}}</h2>
+      <div class="guide-grid">
+        {{#each guide.related as |card|}}<a class="guide-card" href="{{card.url}}"><span class="tag">{{card.eyebrow|attr}}</span><h3>{{card.title|attr}}</h3><p>{{card.summary|attr}}</p><span class="more">{{ui.read_guide}}</span></a>{{/each}}
+      </div>
+    </section>
+  </article>
+  <aside class="g-aside">
+    <nav class="toc" aria-label="{{ui.on_this_page|attr}}"><h2>{{ui.on_this_page}}</h2><ol>{{#each guide.sections as |section|}}<li><a href="#{{section.id}}">{{section.heading|attr}}</a></li>{{#if section.app_after}}<li><a href="#use-the-app">{{guide.steps.heading|attr}}</a></li>{{/if}}{{/each}}<li><a href="#faq">{{ui.faq_heading|attr}}</a></li></ol></nav>
+    <div class="aside-cta">
+      <img class="ic" src="/assets/appstore/icon-192.webp" alt="" width="72" height="72" loading="lazy">
+      <b>{{header.app_name}}</b>
+      <p>{{ui.aside_sub}}</p>
+      {{> store-badge loading="lazy"}}
+    </div>
+  </aside>
+</div>
+{{> site-footer}}

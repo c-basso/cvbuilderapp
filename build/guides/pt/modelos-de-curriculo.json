@@ -1,0 +1,88 @@
+{
+  "priority": 13,
+  "en": "resume-templates",
+  "keyword": "modelos de curriculum vitae",
+  "eyebrow": "Modelos",
+  "nav_label": "Modelos de currículo",
+  "cluster": "more",
+  "title": "Modelos de curriculum vitae: como escolher o certo",
+  "h1": "Como escolher um modelo de curriculum vitae",
+  "description": "Que modelo de curriculum vitae escolher? O design certo para setor, nível e canal de candidatura, erros de formatação e 100+ modelos para pré-visualizar.",
+  "card_summary": "Escolha o modelo por setor, nível e canal — em 3 decisões.",
+  "lede": "O modelo certo torna o seu percurso legível num relance; o errado esconde-o. Três decisões — setor, nível, canal — e a escolha fica clara.",
+  "tldr": [
+    "Setores tradicionais → clássico, uma coluna.",
+    "Digital, marketing, criativo → moderno com uma cor.",
+    "Portais online → layout simples e títulos padrão.",
+    "Pré-visualize sempre com os seus dados."
+  ],
+  "sections": [
+    {
+      "id": "setor",
+      "heading": "Decisão 1: o setor",
+      "html": "<table><thead><tr><th>Setor</th><th>Estilo</th></tr></thead><tbody><tr><td>Banca, direito, função pública, saúde</td><td>Clássico, uma coluna, preto ou azul</td></tr><tr><td>Tecnologia, produto, marketing</td><td>Moderno, duas colunas, uma cor</td></tr><tr><td>Design, comunicação</td><td>Mais criativo, foto, QR para o portefólio</td></tr><tr><td>Comércio, restauração, turismo</td><td>Simples, competências em destaque</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "nivel",
+      "heading": "Decisão 2: o nível",
+      "html": "<ul><li><b>Estudante:</b> educação em cima, espaço para projetos.</li><li><b>Experiente:</b> experiência primeiro, perfil em destaque.</li><li><b>Gestor:</b> mais espaço, resultados-chave, duas páginas.</li></ul>"
+    },
+    {
+      "id": "canal",
+      "heading": "Decisão 3: o canal",
+      "html": "<p>Em portais de grandes empresas, títulos padrão e texto real: <a href=\"/pt/guias/curriculo-ats/\">currículo ATS</a>. Em concursos, considere o <a href=\"/pt/guias/curriculo-europass/\">Europass</a>.</p>"
+    },
+    {
+      "id": "erros",
+      "heading": "Erros de formatação",
+      "html": "<ul><li>Barras e estrelas sem significado.</li><li>Mais de duas fontes ou três cores.</li><li>Letra minúscula para caber tudo.</li><li>Escolher o modelo antes de escrever o conteúdo.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Experimente 100+ modelos com os seus dados no CV Builder",
+    "intro": "No CV Builder os modelos estão separados do conteúdo: muda de design sem reescrever.",
+    "items": [
+      {
+        "name": "Escreva primeiro o conteúdo",
+        "text": "Preencha as secções guiadas."
+      },
+      {
+        "name": "Abra a galeria de modelos",
+        "text": "Mais de 100 designs."
+      },
+      {
+        "name": "Toque em «Pré-visualizar PDF»",
+        "text": "O seu conteúdo em cada design."
+      },
+      {
+        "name": "Escolha e exporte",
+        "text": "«Descarregar PDF» quando estiver bem."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/pt/screenshot-1.webp",
+    "alt": "Aplicação para fazer currículo no iPhone: galeria com mais de 100 modelos de CV e botões Pré-visualizar PDF"
+  },
+  "faq": [
+    {
+      "question": "Qual o melhor modelo de currículo?",
+      "answer": "O que se adapta ao seu setor e destaca os resultados: clássico para setores tradicionais, moderno para digital e criativo."
+    },
+    {
+      "question": "Quantos modelos tem o CV Builder?",
+      "answer": "Mais de 100 modelos de currículo."
+    },
+    {
+      "question": "Posso mudar de modelo depois?",
+      "answer": "Sim, o conteúdo é guardado à parte."
+    }
+  ],
+  "related": [
+    "curriculo-europass",
+    "editar-cv-europass",
+    "curriculo-ats"
+  ]
+}

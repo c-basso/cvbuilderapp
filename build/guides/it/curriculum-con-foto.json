@@ -1,0 +1,83 @@
+{
+  "priority": 14,
+  "en": "cv-with-photo",
+  "keyword": "curriculum con foto",
+  "eyebrow": "Foto",
+  "nav_label": "Curriculum con foto",
+  "cluster": "more",
+  "title": "Foto nel curriculum: sì o no? Regole per paese e consigli",
+  "h1": "Serve la foto nel curriculum?",
+  "description": "Foto nel curriculum: quando metterla e quando no in Italia, Europa, Regno Unito e USA, come deve essere la foto e come inserirla dall’iPhone.",
+  "card_summary": "Usanze per paese, come deve essere la foto e come inserirla bene.",
+  "lede": "In Italia la foto nel curriculum è facoltativa ma molto diffusa; nel Regno Unito e negli Stati Uniti è sconsigliata. Ecco quando metterla e come sceglierla.",
+  "tldr": [
+    "Italia: facoltativa ma comune, soprattutto a contatto con il pubblico.",
+    "Regno Unito, USA, Canada: niente foto.",
+    "Foto recente a mezzo busto, buona luce, sfondo neutro.",
+    "Se l’annuncio dà indicazioni, seguile."
+  ],
+  "sections": [
+    {
+      "id": "paesi",
+      "heading": "La foto nel curriculum per paese",
+      "html": "<table><thead><tr><th>Paese</th><th>Foto?</th></tr></thead><tbody><tr><td>Italia</td><td>Facoltativa, molto diffusa</td></tr><tr><td>Germania, Austria, Svizzera</td><td>Comune</td></tr><tr><td>Francia, Spagna</td><td>Comune</td></tr><tr><td>Regno Unito, Irlanda</td><td>Sconsigliata</td></tr><tr><td>USA, Canada</td><td>Da evitare</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "consigli",
+      "heading": "La foto giusta",
+      "html": "<ul><li>Mezzo busto, sguardo in camera, sorriso naturale.</li><li>Sfondo chiaro e uniforme; luce naturale.</li><li>Abbigliamento da colloquio.</li><li>No selfie, filtri, occhiali da sole o foto di gruppo ritagliate.</li><li>Formato verticale, buona risoluzione.</li></ul>"
+    },
+    {
+      "id": "firma",
+      "heading": "E la firma?",
+      "html": "<p>Facoltativa; è comune sotto la frase del consenso privacy e nella lettera di presentazione.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Foto e firma in CV Builder",
+    "intro": "CV Builder ha la sezione «Foto» e modelli che la posizionano nell’intestazione.",
+    "items": [
+      {
+        "name": "Apri «Foto»",
+        "text": "Scegli dalla libreria o scatta."
+      },
+      {
+        "name": "Scegli un modello con foto",
+        "text": "Controlla l’inquadratura."
+      },
+      {
+        "name": "Aggiungi la firma se serve",
+        "text": "Sotto il consenso privacy."
+      },
+      {
+        "name": "Crea una versione senza foto",
+        "text": "Per Regno Unito e USA."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/it/screenshot-2.webp",
+    "alt": "Curriculum vitae completo con foto, esperienza di lavoro, competenze e codice QR creato con l’app CV Builder"
+  },
+  "faq": [
+    {
+      "question": "È obbligatorio mettere la foto nel curriculum?",
+      "answer": "No, è facoltativa. In Italia è molto diffusa, soprattutto nei lavori a contatto con il pubblico."
+    },
+    {
+      "question": "Che foto mettere nel curriculum?",
+      "answer": "Una foto recente e professionale a mezzo busto, con sfondo neutro e buona luce."
+    },
+    {
+      "question": "Posso aggiungere la foto dal telefono?",
+      "answer": "Sì, dalla sezione «Foto» di CV Builder."
+    }
+  ],
+  "related": [
+    "creare-curriculum-gratis",
+    "modelli-curriculum",
+    "curriculum-europeo"
+  ]
+}

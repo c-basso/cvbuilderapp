@@ -1,195 +1,380 @@
 {
   "meta": {
-    "lang": "pt",
-    "title": "Curriculum Vitae Europass Grátis - Criar CV Profissional | Curriculum Vitae Editar | 100+ Modelos CV",
-    "description": "Crie um currículo profissional com mais de 100 modelos, dicas de especialistas e exportação em PDF no iPhone e iPad.",
-    "keywords": "curriculum vitae europass, curriculum europass, curriculum vitae editar, cv curriculum vitae, cv, curriculum vitae europass editar, curriculum vitae gratis, curriculum vitae grátis, curriculo vitae, curriculo, curriculum vitae modelo, fazer curriculum vitae, cv europass, curriculum vitae europeu, curriculum vitae portugal, currículo, currículo vitae, curriculum vitae pdf, curriculum vitae online, exemplos curriculum vitae, como fazer curriculum vitae, curriculum vitae 2025, cv maker free, como fazer um curriculum vitae simples, currículo online grátis, modelos de curriculum vitae, modelos curriculum vitae, modelo de curriculum vitae, curriculum vitae modelo europeu, europass editar, criar curriculum vitae, template curriculum vitae, cv builder",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/pt/",
-    "og_title": "Curriculum Vitae Europass Grátis - Criar CV Profissional | Curriculum Vitae Editar",
-    "og_description": "Curriculum Vitae Europass Grátis - a melhor aplicação para criar curriculum vitae profissional. 100+ modelos CV, conselhos de especialistas e exportação PDF.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "Fazer currículo no iPhone — aplicação CV | 100+ modelos, PDF",
+    "description": "Faça o currículo no iPhone em 15 minutos: 100+ modelos, carta de apresentação e PDF. Guias grátis para criar e editar o CV Europass (modelo europeu). 4,6★",
+    "og_title": "CV Builder — a aplicação para fazer o seu currículo no iPhone",
+    "twitter_title": "CV Builder — a aplicação para fazer o seu currículo no iPhone",
     "og_locale": "pt_PT",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/pt/",
-    "twitter_title": "Curriculum Vitae Europass Grátis - Criar CV Profissional | Curriculum Vitae Editar",
-    "twitter_description": "Curriculum Vitae Europass Grátis - a melhor aplicação para criar curriculum vitae profissional. Crie o seu curriculum vitae europass grátis. 100+ modelos curriculum vitae, conselhos de especialistas e exportação PDF. Fazer curriculum vitae nunca foi tão fácil.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/pt/",
-    "geo_region": "PT",
-    "geo_placename": "Portugal"
+    "preload_image": "/assets/appstore/pt/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/app/id1630645768",
+    "badge": "/assets/images/download-pt.svg",
+    "name": "Fazer Currículo Crie PDF CV",
+    "subtitle": "100+ modelos profissionais"
+  },
+  "ui": {
+    "skip": "Ir para o conteúdo",
+    "nav_main": "Menu principal",
+    "nav": {
+      "screenshots": "Capturas",
+      "how": "Como funciona",
+      "guides": "Guias",
+      "faq": "Perguntas"
+    },
+    "get_app": "Descarregar",
+    "badge_alt": "Descarregar na App Store",
+    "badge_label": "Descarregar CV Builder na App Store",
+    "sticky_sub": "4,6★ · Grátis na App Store",
+    "sticky_btn": "Obter",
+    "inline_cta_1": "Esqueça a formatação: crie-o no CV Builder.",
+    "inline_cta_2": "Pronto? Faça o seu currículo no iPhone agora.",
+    "inline_cta_sub": "4,6★ · 56 avaliações · iPhone e iPad · Download grátis",
+    "aside_sub": "100+ modelos · Carta de apresentação · PDF · 4,6★",
+    "updated": "Atualizado a",
+    "by_team": "Equipa CV Builder",
+    "quick_answer": "Em resumo",
+    "on_this_page": "Nesta página",
+    "faq_heading": "Perguntas frequentes",
+    "related_heading": "Leia também",
+    "read_guide": "Ler guia"
   },
   "hero": {
-    "logo_alt": "Criar Curriculum Vitae - Logo Aplicação Profissional para Criar CV",
-    "logo_text": "Criar CV",
-    "title": "Curriculum Vitae Europass Grátis - Crie o Seu CV Profissional em Minutos",
-    "subtitle": "Melhor Aplicação para Criar Curriculum Vitae Europass em iPhone e iPad",
-    "subheadline": "Curriculum Vitae Europass Grátis é a melhor aplicação para criar curriculum vitae profissional. Crie o seu curriculum vitae europass grátis e edite online com formato europeu. Utilize o nosso criador de curriculum vitae online para escolher entre mais de 100 modelos curriculum vitae concebidos para todos os setores e níveis de carreira. Obtenha conselhos de especialistas para escrever, personalize o seu design e descarregue o seu curriculum vitae como PDF de alta qualidade pronto para candidaturas. Comece a criar o seu curriculum vitae europass perfeito hoje. Fazer curriculum vitae nunca foi tão fácil com modelos profissionais e conselhos para criar um curriculum vitae que se destaque. Curriculum vitae 2025 com as últimas tendências. Como fazer um curriculum vitae simples em poucos minutos.",
-    "cta_url": "https://apps.apple.com/pt/app/id1630645768",
-    "download_text": "Descarregar Aplicação Criar CV",
-    "download_alt": "Descarregar Criar CV na App Store",
-    "qr_alt": "Digitalize o código QR para descarregar a aplicação Criar CV",
-    "qr_cta_text": "Digitalize com o seu telemóvel para descarregar",
-    "learn_more_text": "Saber Mais sobre Criar CV",
-    "phone_text": "Toque para criar o seu curriculum vitae profissional"
+    "eyebrow": "Aplicação de currículo para iPhone e iPad",
+    "h1": "Faça o seu currículo <em>no iPhone</em> em 15 minutos",
+    "lede": "O CV Builder é a aplicação que formata o currículo por si: mais de 100 modelos profissionais, secções guiadas, carta de apresentação a condizer e exportação para PDF com um toque. Precisa do modelo europeu? Veja como <a href=\"/pt/guias/curriculo-europass/\">criar</a> e <a href=\"/pt/guias/editar-cv-europass/\">editar o CV Europass</a> grátis.",
+    "rating_aria": "Avaliação 4,6 em 5, 56 avaliações na App Store",
+    "rating_text": "4,6 · 56 avaliações na App Store",
+    "rating_value": "4,6",
+    "see_how": "Como funciona",
+    "chips_label": "Funcionalidades",
+    "chips": [
+      "100+ modelos",
+      "Exportar PDF",
+      "Carta de apresentação",
+      "Foto e código QR",
+      "Dados no dispositivo"
+    ],
+    "float_pdf": "Curriculo.pdf",
+    "float_pdf_sub": "Pronto num toque",
+    "intent_link": {
+      "guide": "curriculo-no-telemovel",
+      "text": "Guia completo: como fazer o currículo no telemóvel"
+    }
   },
-  "features": {
-    "title": "Por Que Escolher Curriculum Vitae Europass Grátis? Tudo o que Precisa para Criar um CV que Impressiona",
-    "subtitle": "Curriculum Vitae Europass Grátis fornece ferramentas simples e modelos curriculum vitae profissionais para o ajudar a criar um curriculum que chama a atenção dos empregadores e o ajuda a conseguir o emprego dos seus sonhos. Compatível com formato Europass e curriculum vitae europeu.",
+  "download": {
+    "heading": "Descarregue o CV Builder grátis na App Store",
+    "listed": "Na App Store: «Fazer Currículo Crie PDF CV» · 100+ modelos profissionais",
+    "meta": [
+      "<strong>4,6★</strong> 56 avaliações",
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Grátis</strong> · compras integradas"
+    ],
+    "icon_alt": "Ícone da aplicação CV Builder",
+    "qr_alt": "Código QR para descarregar o CV Builder da App Store",
+    "qr_label": "Leia com o iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "Dentro da aplicação",
+    "heading": "Um criador de currículos feito para o telemóvel",
+    "lede": "Da galeria de modelos ao PDF final, tudo com uma mão: sem computador e sem lutar com a formatação.",
+    "aria": "Capturas da aplicação, deslize na horizontal",
+    "dir": "/assets/appstore/pt/",
     "items": [
       {
-        "title": "Criação de Curriculum Vitae Rápida e Fácil",
-        "description": "O guia intuitivo passo a passo do Curriculum Vitae Europass Grátis ajuda-o a criar um curriculum vitae profissional completo em poucos minutos. Não precisa de se preocupar com a formatação ou ter experiência em design - preencha simplesmente as suas informações, escolha um modelo curriculum vitae, e está pronto para se candidatar. Perfeito para principiantes e profissionais experientes que utilizam o nosso criador de curriculum vitae online. Crie o seu curriculum vitae europass grátis e edite online. Como fazer curriculum vitae em poucos cliques. Fazer curriculum vitae nunca foi tão simples.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "Mais de 100 modelos de currículo",
+        "text": "Designs profissionais para cada setor e nível. Abra-os em «Pré-visualizar PDF» antes de escolher.",
+        "alt": "Aplicação para fazer currículo no iPhone: galeria com mais de 100 modelos de CV e botões Pré-visualizar PDF",
+        "src": "/assets/appstore/pt/screenshot-1.webp",
+        "src_sm": "/assets/appstore/pt/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ Modelos Curriculum Vitae Profissionais",
-        "description": "Navegue pela vasta coleção de modelos curriculum vitae do Curriculum Vitae Europass Grátis concebidos para diferentes setores, níveis de carreira e tipos de trabalho. Seja um recém-licenciado, um profissional de nível médio ou um executivo, o Curriculum Vitae Europass Grátis tem o modelo curriculum vitae perfeito. Personalize cores, fontes e layout para corresponder à sua marca pessoal e aos padrões da indústria. Compatível com formato curriculum vitae europeu, Europass curriculum e curriculum vitae modelo europeu. Modelos de curriculum vitae disponíveis para todos os setores. Curriculum vitae portugal otimizado.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Um CV pronto a enviar",
+        "text": "Foto, contactos, links e código QR já no sítio. Toque em «Descarregar PDF» e está feito.",
+        "alt": "Currículo pronto com foto, experiência de trabalho, habilidades e código QR criado na aplicação CV Builder",
+        "src": "/assets/appstore/pt/screenshot-2.webp",
+        "src_sm": "/assets/appstore/pt/screenshot-2-sm.webp"
       },
       {
-        "title": "Conselhos de Especialistas e Exemplos de Curriculum Vitae",
-        "description": "Obtenha conselhos profissionais do Curriculum Vitae Europass Grátis sobre como escrever eficazmente a sua experiência profissional, competências e realizações. Descubra o que os empregadores procuram com exemplos reais de curriculum vitae que mostram o que funciona. Os conselhos do Curriculum Vitae Europass Grátis ajudam-no a destacar os seus pontos fortes e a distinguir-se de outros candidatos. Exemplos curriculum vitae incluídos. Exemplo curriculum profissional para cada setor.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Carta de apresentação a condizer",
+        "text": "Escreva a carta de apresentação na mesma aplicação e exporte-a em PDF com o estilo do currículo.",
+        "alt": "Editor de carta de apresentação na aplicação CV Builder com botão Descarregar PDF no iPhone",
+        "src": "/assets/appstore/pt/screenshot-3.webp",
+        "src_sm": "/assets/appstore/pt/screenshot-3-sm.webp"
       },
       {
-        "title": "Personalize o Seu Curriculum Vitae",
-        "description": "Torne o seu curriculum vitae único com o Curriculum Vitae Europass Grátis adicionando a sua foto profissional, assinatura digital e códigos QR que remetem diretamente para o seu perfil LinkedIn ou portfólio online. Estes toques modernos ajudam-no a destacar-se e facilitam aos empregadores saber mais sobre si. Curriculum vitae editar com todas as funcionalidades. Criar curriculum vitae europeu compatível. Currículo online grátis acessível em qualquer lugar.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Todas as secções de que precisa",
+        "text": "Habilidades, línguas, certificados, recomendações, links e códigos QR e secções personalizadas.",
+        "alt": "Secções adicionais do currículo: habilidades, links e códigos QR, línguas, certificados, recomendações e secções personalizadas",
+        "src": "/assets/appstore/pt/screenshot-4.webp",
+        "src_sm": "/assets/appstore/pt/screenshot-4-sm.webp"
       },
       {
-        "title": "Download PDF de Alta Qualidade",
-        "description": "Exporte o seu curriculum vitae do Curriculum Vitae Europass Grátis como PDF de alta qualidade pronto para impressão que parece profissional no ecrã e no papel. Perfeito para enviar por email aos empregadores, carregar em sites de emprego ou imprimir para entrevistas. O seu curriculum vitae manterá a sua formatação e aparência profissional em todas as plataformas. Curriculum vitae pdf disponível para download imediato. Formato curriculum vitae europeu garantido.",
-        "icon": "📄"
-      },
-      {
-        "title": "Criador de Carta de Apresentação Incluído",
-        "description": "Complete a sua candidatura com o criador de cartas de apresentação integrado do Curriculum Vitae Europass Grátis. Fornecemos exemplos profissionais de cartas de apresentação e modelos que correspondem ao estilo do seu curriculum vitae. Crie documentos correspondentes para um pacote de candidatura completo e coerente que impressiona os responsáveis pelo recrutamento. Carta de apresentação profissional incluída. Como fazer um curriculum vitae simples passo a passo.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Editor fácil de usar",
+        "text": "Cada secção mostra a percentagem preenchida e pode guardar vários currículos para ofertas diferentes.",
+        "alt": "Editor de currículo fácil de usar com introdução, resumo, foto, contactos, educação e experiência de trabalho",
+        "src": "/assets/appstore/pt/screenshot-5.webp",
+        "src_sm": "/assets/appstore/pt/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Perguntas Frequentes sobre Curriculum Vitae Europass Grátis",
-    "subtitle": "Tudo o que precisa de saber sobre a criação de curriculum vitae profissionais com Curriculum Vitae Europass Grátis, a melhor aplicação para criar curriculum vitae.",
+  "steps": {
+    "eyebrow": "Como funciona",
+    "heading": "O seu currículo em PDF em 4 passos",
+    "intro": "O editor guiado diz-lhe o que escrever em cada secção, para não esquecer nada do que os recrutadores procuram.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "O que torna o Curriculum Vitae Europass Grátis a melhor aplicação para criar curriculum vitae?",
-        "answer": "O Curriculum Vitae Europass Grátis destaca-se como a melhor aplicação para criar curriculum vitae com mais de 100 modelos curriculum vitae profissionais, conselhos de especialistas para escrever, opções de personalização fáceis e exportação PDF sem problemas. Concebemos o Curriculum Vitae Europass Grátis especificamente para utilizadores de iPhone e iPad que querem criar curriculum vitae profissionais rapidamente e facilmente utilizando o nosso criador de curriculum vitae online. Crie o seu curriculum vitae europass grátis e edite online. Como fazer curriculum vitae em poucos minutos. Compatível com curriculum vitae formato europeu e Europass curriculum. Curriculum vitae portugal otimizado."
+        "name": "Introduza os seus dados",
+        "text": "Secções guiadas — introdução, resumo, foto, contactos, educação, experiência — com a percentagem preenchida."
       },
       {
-        "question": "Posso usar o Curriculum Vitae Europass Grátis sem experiência em design?",
-        "answer": "Absolutamente! O Curriculum Vitae Europass Grátis é concebido para todos, independentemente da experiência em design. O nosso guia passo a passo e os modelos curriculum vitae pré-concebidos tornam fácil criar um curriculum vitae de aspeto profissional em poucos minutos. O criador de curriculum vitae online torna o processo simples e intuitivo. Curriculum vitae gratis para todos os utilizadores. Exemplo curriculum incluído para o guiar. Fazer curriculum vitae nunca foi tão simples. Como fazer um curriculum vitae simples em poucos passos."
+        "name": "Acrescente o que o distingue",
+        "text": "Habilidades, línguas, certificados, recomendações, links e códigos QR, assinatura ou secções personalizadas."
       },
       {
-        "question": "Em que formato de ficheiro posso descarregar o meu curriculum vitae?",
-        "answer": "Pode descarregar o seu curriculum vitae do Curriculum Vitae Europass Grátis como ficheiro PDF de alta qualidade que é perfeito para impressão, envio por email aos empregadores ou carregamento em sites de candidatura. O PDF mantém toda a formatação e parece profissional em qualquer dispositivo. Curriculum vitae pdf disponível para download imediato. Formato curriculum vitae europeu garantido. Compatível com sistemas ATS para melhor visibilidade."
+        "name": "Escolha entre 100+ modelos",
+        "text": "Mude de design quando quiser e toque em «Pré-visualizar PDF» para ver o seu conteúdo real."
       },
       {
-        "question": "Os modelos curriculum vitae são adequados para todos os setores?",
-        "answer": "Sim, a coleção do Curriculum Vitae Europass Grátis inclui modelos curriculum vitae concebidos para vários setores, incluindo tecnologia, saúde, finanças, educação, marketing e muito mais. Cada modelo curriculum vitae pode ser personalizado para corresponder aos seus requisitos específicos do setor e ao seu estilo pessoal. Compatível com formato curriculum vitae europeu, Europass curriculum e curriculum vitae modelo europeu. Modelos de curriculum vitae disponíveis para todos os setores. Curriculum vitae 2025 com as últimas tendências. Curriculum vitae portugal otimizado."
-      },
-      {
-        "question": "O Curriculum Vitae Europass Grátis funciona em iPhone e iPad?",
-        "answer": "Sim, o Curriculum Vitae Europass Grátis está otimizado para dispositivos iPhone e iPad. Pode criar e editar o seu curriculum vitae em qualquer dispositivo iOS utilizando o criador de curriculum vitae online, o que torna conveniente trabalhar no seu curriculum onde quer que esteja. Curriculum vitae editar sempre à mão. Criar curriculum vitae europeu compatível. Currículo online grátis acessível em qualquer lugar."
-      },
-      {
-        "question": "Qual é a diferença entre o Curriculum Vitae Europass Grátis e outros criadores de CV?",
-        "answer": "O Curriculum Vitae Europass Grátis é a melhor aplicação para criar curriculum vitae porque combina funcionalidades poderosas com facilidade de utilização. Ao contrário dos criadores de CV básicos, o Curriculum Vitae Europass Grátis oferece mais de 100 modelos curriculum vitae profissionais, conselhos de especialistas, exemplos de curriculum vitae e exportação PDF sem problemas. O criador de curriculum vitae online torna fácil criar curriculum vitae profissionais que se destacam aos empregadores. Compatível com formato Europass e curriculum europeu. Curriculum vitae gratis com todas as funcionalidades. Como fazer curriculum vitae em poucos minutos para candidaturas completas. Como fazer um curriculum vitae simples passo a passo incluído."
+        "name": "Descarregue o PDF e candidate-se",
+        "text": "Um toque e o PDF está pronto a enviar ou imprimir. Junte uma carta de apresentação a condizer."
       }
     ]
   },
-  "app_info": {
-    "name": "Criar CV",
-    "alternate_name": "Criador de currículo",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "EUR"
+  "guides": {
+    "eyebrow": "Guias",
+    "title": "Guias para o seu currículo",
+    "lede": "Respostas passo a passo às dúvidas mais pesquisadas e como resolvê-las no CV Builder.",
+    "labels": {
+      "home": "Início",
+      "guides": "Guias",
+      "reading_time": "{n} min de leitura"
+    },
+    "hub": {
+      "title": "Guias de currículo: como fazer um CV, exemplos e modelos | CV Builder",
+      "description": "Guias passo a passo: currículo no telemóvel, guardar em PDF, currículo Europass, perfil profissional, carta de apresentação e CV sem experiência.",
+      "eyebrow": "Guias de currículo",
+      "h1": "Guias: como fazer um currículo",
+      "lede": "Respostas passo a passo às dúvidas mais pesquisadas por quem procura emprego, do currículo no telemóvel ao formato Europass. Cada guia termina com como fazê-lo no CV Builder.",
+      "cta": "Crie o seu currículo enquanto lê."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Guias"
+      },
+      {
+        "id": "more",
+        "title": "Mais guias"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "Perguntas",
+    "heading": "Perguntas frequentes sobre criar o currículo",
+    "learn_more_label": "Saber mais",
+    "learn_more_aria": "Saber mais:"
+  },
+  "cta": {
+    "eyebrow": "O seu próximo emprego começa aqui",
+    "heading": "Crie o currículo agora, candidate-se hoje",
+    "text": "Os utilizadores avaliam o CV Builder com 4,6★. Descarregue grátis, escolha um modelo e exporte o primeiro PDF em minutos."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/pt/app/id1630645768",
-    "cta_text": "Descarregar Aplicação Criar CV",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Política de Privacidade",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Termos de Utilização",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Suporte",
-    "copyright": "© 2025 c-basso. Todos os direitos reservados. | Curriculum Vitae Europass Grátis - Melhor Aplicação para Criar CV | Criar Curriculum Vitae Profissional | Curriculum Vitae Editar | Curriculum Europass Grátis"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/pt/app/id1630645768",
-    "text": "📱 Descarregar Aplicação Criar CV"
-  },
-  "geo": {
-    "facts": {
-      "title": "Dados rápidos",
-      "badge": "Última atualização: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "modelos"
-        },
-        {
-          "value": "PDF",
-          "label": "exportação PDF"
-        },
-        {
-          "value": "iPhone e iPad",
-          "label": "dispositivos móveis"
-        },
-        {
-          "value": "17",
-          "label": "idiomas"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Como o CV Builder se compara",
-      "subtitle": "Uma comparação neutra de onde um app dedicado é mais forte e onde alternativas mais simples ainda podem funcionar.",
-      "columns": {
-        "category": "Categoria",
-        "primary": "CV Builder",
-        "secondary": "Editor de documentos",
-        "tertiary": "Arquivos de modelo"
+    "about": "A aplicação para fazer o currículo no iPhone e iPad: mais de 100 modelos, carta de apresentação e exportação para PDF com um toque. Na App Store: «Fazer Currículo Crie PDF CV».",
+    "app_heading": "Aplicação",
+    "download": "Descarregar na App Store",
+    "all_guides": "Todos os guias",
+    "support": "Suporte",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de utilização",
+    "languages_heading": "Idiomas",
+    "copyright": "© {year} c-basso. CV Builder — aplicação para criar currículo no iPhone e iPad.",
+    "apple_mark": "App Store é uma marca de serviço da Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Modelos incluídos",
-          "primary": "100+",
-          "secondary": "Manual",
-          "tertiary": "Varia"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Início",
+    "faq": [
+      {
+        "question": "Como faço um currículo no telemóvel?",
+        "answer": "Descarregue o CV Builder, preencha as secções guiadas (contactos, resumo, experiência, educação, habilidades), escolha um modelo e toque em «Descarregar PDF». Demora 15–30 minutos.",
+        "guide": "curriculo-no-telemovel"
+      },
+      {
+        "question": "Posso fazer o currículo grátis?",
+        "answer": "A aplicação descarrega-se grátis e tem teste gratuito. O acesso completo a todos os modelos e à exportação é por subscrição ou compra vitalícia; os preços aparecem na aplicação antes de pagar.",
+        "guide": "fazer-curriculo-gratis"
+      },
+      {
+        "question": "Como guardo o currículo em PDF no iPhone?",
+        "answer": "No CV Builder abra «Pré-visualizar PDF», confirme e toque em «Descarregar PDF» para guardar em Ficheiros ou enviar por e-mail.",
+        "guide": "curriculo-pdf-iphone"
+      },
+      {
+        "question": "O que é o currículo Europass?",
+        "answer": "É o formato europeu da UE, com estrutura fixa e línguas pelo QECR. Cria-se no portal oficial Europass; para muitas empresas basta um CV claro inspirado nesse esquema.",
+        "guide": "curriculo-europass"
+      },
+      {
+        "question": "Como editar ou atualizar o CV Europass?",
+        "answer": "No portal oficial Europass (gratuito): entre na conta e edite o CV, ou volte a carregar no editor o PDF Europass que guardou. O CV Builder não edita o ficheiro Europass, mas cria um CV moderno fácil de atualizar no iPhone.",
+        "guide": "editar-cv-europass"
+      },
+      {
+        "question": "O que escrevo no perfil profissional?",
+        "answer": "2–4 frases: profissão e experiência, o melhor resultado com números e o que traz à empresa. Na aplicação é a secção «Resumo».",
+        "guide": "perfil-profissional-curriculo"
+      },
+      {
+        "question": "Posso escrever a carta de apresentação na aplicação?",
+        "answer": "Sim. O CV Builder inclui um editor de carta de apresentação com o estilo do currículo, exportável em PDF.",
+        "guide": "carta-de-apresentacao"
+      },
+      {
+        "question": "Como faço um currículo sem experiência?",
+        "answer": "Coloque a educação primeiro e acrescente estágios, projetos ou voluntariado nas secções personalizadas. Uma página chega.",
+        "guide": "curriculo-sem-experiencia"
+      },
+      {
+        "question": "Que modelo de currículo escolher?",
+        "answer": "Clássico de uma coluna para banca, direito e função pública; moderno com cor para tecnologia, marketing e design. Mais de 100 modelos para ver com os seus dados.",
+        "guide": "modelos-de-curriculo"
+      },
+      {
+        "question": "O meu currículo passa nos filtros ATS?",
+        "answer": "O CV Builder exporta PDF com texto real e títulos padrão. Em grandes portais, escolha um modelo simples e use as palavras-chave do anúncio.",
+        "guide": "curriculo-ats"
+      },
+      {
+        "question": "Posso ter vários currículos para ofertas diferentes?",
+        "answer": "Sim. Guarde um currículo por tipo de função e adapte o resumo, as habilidades e a ordem dos resultados.",
+        "guide": "adaptar-curriculo-a-vaga"
+      },
+      {
+        "question": "Devo pôr foto no currículo?",
+        "answer": "Em Portugal e no Brasil é opcional e comum; no Reino Unido e EUA é desaconselhada. A aplicação tem secção «Foto» e assinatura.",
+        "guide": "curriculo-com-foto"
+      },
+      {
+        "question": "Onde ficam os meus dados?",
+        "answer": "Os dados do currículo ficam no seu dispositivo. O programador não vende a sua informação pessoal.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "Fazer Currículo Crie PDF CV",
+          "Criador de currículo",
+          "CV Maker"
+        ],
+        "description": "Aplicação para criar currículo e CV no iPhone e iPad com mais de 100 modelos, carta de apresentação e exportação para PDF.",
+        "inLanguage": "pt",
+        "installUrl": "https://apps.apple.com/app/id1630645768",
+        "offers": {
+          "priceCurrency": "EUR"
         },
-        {
-          "label": "Fluxo mobile",
-          "primary": "iPhone e iPad",
-          "secondary": "Genérico",
-          "tertiary": "Depende do arquivo"
-        },
-        {
-          "label": "Exportação PDF",
-          "primary": "Incluído",
-          "secondary": "Depende do editor",
-          "tertiary": "Depende da origem"
-        },
-        {
-          "label": "Cartas de apresentação",
-          "primary": "Incluído",
-          "secondary": "Separado",
-          "tertiary": "Separado"
-        },
-        {
-          "label": "Melhor para",
-          "primary": "Criar um currículo completo rapidamente",
-          "secondary": "Editar um documento existente",
-          "tertiary": "Começar de um layout"
-        }
-      ]
+        "featureList": [
+          "Mais de 100 modelos de currículo",
+          "Editor guiado passo a passo",
+          "Exportação PDF com um toque",
+          "Carta de apresentação",
+          "Foto e assinatura",
+          "Links e códigos QR",
+          "Vários currículos",
+          "Dados guardados no dispositivo"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "Aplicação para fazer o currículo no iPhone e iPad e guias grátis para o escrever."
+      }
     }
   }
 }

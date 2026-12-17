@@ -1,0 +1,89 @@
+{
+  "priority": 8,
+  "en": "resume-summary-examples",
+  "keyword": "perfil profesional currículum ejemplos",
+  "eyebrow": "Ejemplos",
+  "nav_label": "Perfil profesional",
+  "cluster": "more",
+  "title": "Perfil profesional para currículum: 15 ejemplos y fórmula",
+  "h1": "Perfil profesional del currículum: ejemplos y cómo escribirlo",
+  "description": "Ejemplos de perfil profesional para currículum listos para adaptar: estudiantes, cambio de sector y perfiles con experiencia, más una fórmula de 3 partes.",
+  "card_summary": "Una fórmula de 3 partes y ejemplos listos para cada etapa profesional.",
+  "lede": "El perfil profesional es lo primero que lee el reclutador. Tres frases sobre quién eres, qué has logrado y qué aportas pueden decidir si sigue leyendo.",
+  "tldr": [
+    "Fórmula: [profesión] + [años] + [logro con cifra] + [qué aportas].",
+    "2–4 frases, sin tópicos como «proactivo y dinámico».",
+    "Adáptalo a cada oferta con sus palabras.",
+    "Estudiantes: céntrate en formación, habilidades y objetivo."
+  ],
+  "sections": [
+    {
+      "id": "formula",
+      "heading": "La fórmula de 3 partes",
+      "html": "<ol><li><b>Quién eres:</b> profesión + experiencia + especialidad.</li><li><b>Prueba:</b> tu mejor resultado medible.</li><li><b>Valor:</b> qué harás por la empresa.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "con-experiencia",
+      "heading": "Ejemplos con experiencia",
+      "html": "<div class=\"example\"><b>Marketing:</b> Responsable de marketing digital con 7 años en e-commerce. Escalé los ingresos de paid social de 40.000 a 310.000 € al mes con un ROAS de 4,2. Busco liderar un equipo de performance.</div>\n<div class=\"example\"><b>Enfermería:</b> Enfermera con 5 años en urgencias y cero errores de medicación en más de 2.000 pacientes. Serena bajo presión, bilingüe español-inglés.</div>\n<div class=\"example\"><b>Desarrollo:</b> Backend developer (6 años, Go/PostgreSQL). Reduje la latencia de la API un 45 % y lideré una migración para 3 M de usuarios.</div>\n<div class=\"example\"><b>Ventas:</b> Ejecutivo de cuentas B2B que cerró 1,8 M$ en 2025 (128 % del objetivo) en el sector logístico.</div>\n<div class=\"example\"><b>Administración:</b> Administrativa contable con 8 años de experiencia, dominio de SAP y Excel avanzado; reduje el cierre mensual de 10 a 5 días.</div>"
+    },
+    {
+      "id": "cambio",
+      "heading": "Ejemplos para cambio de sector",
+      "html": "<div class=\"example\"><b>Docente → Formación corporativa:</b> Profesora con 9 años diseñando programas para más de 150 alumnos al año, en transición hacia formación en empresas. Certificada en diseño instruccional.</div>\n<div class=\"example\"><b>Comercio → Atención al cliente:</b> Encargado de tienda que formó a 20 personas y elevó la satisfacción a 4,8/5, orientado ahora a customer success en tecnología.</div>"
+    },
+    {
+      "id": "estudiantes",
+      "heading": "Ejemplos para estudiantes",
+      "html": "<div class=\"example\"><b>Recién titulado:</b> Graduado en Economía con prácticas en análisis financiero y dominio de Excel y SQL, busco un puesto de analista junior.</div>\n<div class=\"example\"><b>Primer empleo:</b> Estudiante responsable y con don de gentes, con experiencia como voluntaria en eventos. Busco empleo de fin de semana en hostelería.</div>\n<p>Más en <a href=\"/es/guias/curriculum-sin-experiencia/\">currículum sin experiencia</a>.</p>"
+    },
+    {
+      "id": "errores",
+      "heading": "Qué evitar",
+      "html": "<ul><li>Tópicos sin prueba: «proactivo, dinámico, trabajo en equipo».</li><li>Párrafos de más de 5 líneas.</li><li>Hablar solo de lo que quieres, no de lo que aportas.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Tu perfil profesional en CV Builder",
+    "intro": "En CV Builder es la sección «Sobre mí», justo después de la introducción, y aparece arriba en todas las plantillas.",
+    "items": [
+      {
+        "name": "Abre «Sobre mí»",
+        "text": "Escribe 2–4 frases con la fórmula."
+      },
+      {
+        "name": "Crea versiones por tipo de puesto",
+        "text": "Ajusta el perfil a cada rol."
+      },
+      {
+        "name": "Revisa la «Vista previa PDF»",
+        "text": "Que se lea bien en la parte superior."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/es/screenshot-5.webp",
+    "alt": "Editor de currículum fácil de usar con introducción, sobre mí, foto, contactos, educación y experiencia laboral"
+  },
+  "faq": [
+    {
+      "question": "¿Qué se pone en el perfil profesional de un currículum?",
+      "answer": "2–4 frases: profesión y experiencia, tu mejor logro medible y lo que aportarás a la empresa."
+    },
+    {
+      "question": "¿Perfil profesional u objetivo profesional?",
+      "answer": "Perfil si tienes experiencia; objetivo si eres estudiante o cambias de sector."
+    },
+    {
+      "question": "¿Cuánto debe ocupar el perfil profesional?",
+      "answer": "Entre 40 y 80 palabras, 2–4 líneas."
+    }
+  ],
+  "related": [
+    "como-hacer-un-curriculum",
+    "adaptar-curriculum-a-una-oferta",
+    "curriculum-sin-experiencia"
+  ]
+}

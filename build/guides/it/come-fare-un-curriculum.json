@@ -1,0 +1,107 @@
+{
+  "priority": 8,
+  "en": "how-to-write-a-cv",
+  "keyword": "come fare un curriculum vitae",
+  "eyebrow": "Guida",
+  "nav_label": "Come fare un curriculum",
+  "cluster": "more",
+  "title": "Come fare un curriculum vitae: guida completa con esempi (2026)",
+  "h1": "Come fare un curriculum vitae che porta ai colloqui",
+  "description": "Come fare un curriculum vitae passo passo: formato, cosa scrivere in ogni sezione, esempi, lunghezza, consenso privacy GDPR ed errori comuni.",
+  "card_summary": "Ogni sezione spiegata con esempi, lunghezza giusta, privacy ed errori da evitare.",
+  "lede": "Un buon curriculum risponde in fretta a una domanda: questa persona sa fare il lavoro? Ecco come scrivere ogni sezione perché il selezionatore trovi la risposta in 10 secondi.",
+  "tldr": [
+    "Formato cronologico inverso; europeo se richiesto.",
+    "Ordine: dati personali → profilo → esperienza → istruzione → competenze e lingue → autorizzazione privacy.",
+    "Risultati, non mansioni: verbo + attività + risultato misurabile.",
+    "1–2 pagine, un font, date uniformi, PDF."
+  ],
+  "sections": [
+    {
+      "id": "formato",
+      "heading": "Passo 1: scegli il formato",
+      "html": "<table><thead><tr><th>Formato</th><th>Per chi</th></tr></thead><tbody><tr><td>Cronologico inverso</td><td>La maggior parte, percorso continuo</td></tr><tr><td>Funzionale (per competenze)</td><td>Cambio settore, periodi di inattività</td></tr><tr><td>Europeo (Europass)</td><td>Enti pubblici, bandi, estero — vedi <a href=\"/it/guide/curriculum-europeo/\">curriculum europeo</a></td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "dati",
+      "heading": "Passo 2: dati personali",
+      "html": "<p>Nome, ruolo cercato, telefono, email, città, LinkedIn. Data di nascita, stato civile e codice fiscale non servono.</p>"
+    },
+    {
+      "id": "profilo",
+      "heading": "Passo 3: il profilo personale",
+      "html": "<p>Tre frasi: chi sei, in cosa sei forte, cosa cerchi.</p><div class=\"example\"><b>Esempio:</b> Customer Success Manager con 6 anni nel SaaS B2B. Ho mantenuto il 96% di un portafoglio da 2,1 M€ e creato il percorso di onboarding dell’intero team. Cerco un ruolo di responsabile.</div><p>Altri esempi: <a href=\"/it/guide/profilo-personale-curriculum/\">profilo personale</a>.</p>"
+    },
+    {
+      "id": "esperienza",
+      "heading": "Passo 4: esperienza con risultati",
+      "html": "<p>Per ogni ruolo: date, ruolo, azienda, città e 3–5 punti con la formula <b>verbo + attività + risultato</b>.</p><div class=\"example\"><b>Mansione:</b> Gestione reclami.<br><b>Risultato:</b> Gestiti oltre 40 reclami a settimana, riducendo il tempo medio di risoluzione da 3 giorni a 1.</div>"
+    },
+    {
+      "id": "istruzione",
+      "heading": "Passo 5: istruzione",
+      "html": "<p>Titolo, istituto, anni, voto se buono. Studenti: prima dell’esperienza — vedi <a href=\"/it/guide/curriculum-senza-esperienza/\">CV senza esperienza</a>.</p>"
+    },
+    {
+      "id": "competenze-privacy",
+      "heading": "Passo 6: competenze, lingue e privacy",
+      "html": "<p>6–10 competenze dall’annuncio, lingue con livello QCER, certificazioni. In fondo aggiungi: <i>«Autorizzo il trattamento dei miei dati personali ai sensi del Reg. UE 2016/679 (GDPR)».</i></p>"
+    },
+    {
+      "id": "errori",
+      "heading": "Errori comuni",
+      "html": "<ul><li>Lo stesso CV per tutto: <a href=\"/it/guide/adattare-curriculum-offerta/\">adattalo</a>.</li><li>Paragrafi al posto degli elenchi.</li><li>Buchi oltre 6 mesi senza spiegazione.</li><li>Refusi e date incoerenti.</li><li>Dimenticare il consenso privacy.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Fai il curriculum passo passo in CV Builder",
+    "intro": "CV Builder segue esattamente questa struttura.",
+    "items": [
+      {
+        "name": "Introduzione e Contatti",
+        "text": "Nome, ruolo e contatti."
+      },
+      {
+        "name": "Profilo",
+        "text": "Il tuo profilo in tre frasi."
+      },
+      {
+        "name": "Esperienza di lavoro ed Educazione",
+        "text": "La percentuale mostra cosa manca."
+      },
+      {
+        "name": "Competenze, Lingue, Certificazioni",
+        "text": "Più una sezione personalizzata «Privacy» con la frase GDPR."
+      },
+      {
+        "name": "Modello e PDF",
+        "text": "Scegli tra 100+ modelli, controlla e tocca «Scaricare PDF»."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/it/screenshot-5.webp",
+    "alt": "Editor del curriculum facile da usare con introduzione, profilo, foto, contatti, educazione ed esperienza di lavoro"
+  },
+  "faq": [
+    {
+      "question": "Quante pagine deve avere un curriculum?",
+      "answer": "1 pagina per studenti e junior, massimo 2 per profili esperti."
+    },
+    {
+      "question": "Serve la frase sulla privacy nel curriculum?",
+      "answer": "È prassi in Italia inserire in fondo l’autorizzazione al trattamento dei dati ai sensi del GDPR (Reg. UE 2016/679)."
+    },
+    {
+      "question": "Meglio curriculum europeo o moderno?",
+      "answer": "Europeo se richiesto (enti pubblici, bandi, estero); per le aziende private un CV moderno e chiaro spesso colpisce di più."
+    }
+  ],
+  "related": [
+    "curriculum-europeo",
+    "profilo-personale-curriculum",
+    "competenze-curriculum"
+  ]
+}

@@ -1,195 +1,370 @@
 {
   "meta": {
-    "lang": "nl",
-    "title": "CV maken - CV Maker app voor professioneel cv | 100+ cv templates",
-    "description": "CV maken met een professionele CV Maker app. Kies uit 100+ cv templates, krijg schrijftips en exporteer je cv als PDF. Ideaal voor iPhone en iPad.",
-    "keywords": "cv maken, cv maker, curriculum vitae, cv template, cv voorbeeld, resume builder, sollicitatie cv, professioneel cv, pdf cv",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/nl/",
-    "og_title": "CV maken met 100+ professionele templates",
-    "og_description": "Maak snel een professioneel cv met onze CV Maker app. Kies uit 100+ cv templates, gebruik praktische schrijftips en exporteer je cv als PDF op iPhone of iPad.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "CV maken op je iPhone — CV Maker app | 100+ sjablonen, PDF",
+    "description": "Maak je cv op je telefoon in 15 minuten: meer dan 100 professionele sjablonen, foto en QR-code, bijpassende sollicitatiebrief en PDF-export met één tik.",
+    "og_title": "CV Builder — de app om je cv te maken op je iPhone",
+    "twitter_title": "CV Builder — de app om je cv te maken op je iPhone",
     "og_locale": "nl_NL",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/nl/",
-    "twitter_title": "CV maken met 100+ professionele templates",
-    "twitter_description": "CV maken met een professionele CV Maker app. Kies uit 100+ cv templates, krijg schrijftips en exporteer je cv als PDF. Ideaal voor iPhone en iPad.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/nl/",
-    "geo_region": "NL",
-    "geo_placename": "Netherlands"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/nl/app/id1630645768",
+    "badge": "/assets/images/download-nl.svg",
+    "name": "CV Maker – Sollicitatie",
+    "subtitle": "100+ sjablonen & PDF-export"
+  },
+  "ui": {
+    "skip": "Naar de inhoud",
+    "nav_main": "Hoofdmenu",
+    "nav": {
+      "screenshots": "Screenshots",
+      "how": "Zo werkt het",
+      "guides": "Tips",
+      "faq": "Vragen"
+    },
+    "get_app": "Downloaden",
+    "badge_alt": "Download in de App Store",
+    "badge_label": "Download CV Builder in de App Store",
+    "sticky_sub": "Gratis in de App Store",
+    "sticky_btn": "Downloaden",
+    "inline_cta_1": "Geen gedoe met opmaak: maak je cv in CV Builder.",
+    "inline_cta_2": "Klaar? Maak nu je cv op je iPhone.",
+    "inline_cta_sub": "100+ sjablonen · iPhone en iPad · Gratis downloaden",
+    "aside_sub": "100+ sjablonen · Sollicitatiebrief · PDF",
+    "updated": "Bijgewerkt op",
+    "by_team": "Team CV Builder",
+    "quick_answer": "In het kort",
+    "on_this_page": "Op deze pagina",
+    "faq_heading": "Veelgestelde vragen",
+    "related_heading": "Lees ook",
+    "read_guide": "Lees meer"
   },
   "hero": {
-    "logo_alt": "CV Maker app logo",
-    "logo_text": "CV Maker",
-    "title": "Maak in minuten een professioneel cv",
-    "subtitle": "CV Maker app voor iPhone en iPad",
-    "subheadline": "Met CV Maker maak je snel een professioneel cv voor stages, startersfuncties en ervaren rollen. Gebruik 100+ templates, praktische schrijftips en PDF-export om je sollicitatie sneller klaar te hebben.",
-    "cta_url": "https://apps.apple.com/nl/app/id1630645768",
-    "download_text": "Download CV Maker",
-    "download_alt": "Download CV Maker in de App Store",
-    "qr_alt": "Scan de QR-code om CV Maker te downloaden",
-    "qr_cta_text": "Scan met je telefoon om te downloaden",
-    "learn_more_text": "Meer over CV Maker",
-    "phone_text": "Tik om je professionele cv te maken"
+    "eyebrow": "CV-app voor iPhone en iPad",
+    "h1": "Maak je cv <em>op je iPhone</em> in 15 minuten",
+    "lede": "CV Builder is de app die de opmaak voor je regelt: meer dan 100 professionele sjablonen, begeleide secties, een bijpassende sollicitatiebrief en PDF-export met één tik.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "Zo werkt het",
+    "chips_label": "Functies",
+    "chips": [
+      "100+ sjablonen",
+      "PDF-export",
+      "Sollicitatiebrief",
+      "Foto en QR-code",
+      "Gegevens op je toestel"
+    ],
+    "float_pdf": "CV.pdf",
+    "float_pdf_sub": "Klaar met één tik",
+    "intent_link": {
+      "guide": "cv-maken-op-telefoon",
+      "text": "Volledige uitleg: cv maken op je telefoon"
+    }
   },
-  "features": {
-    "title": "Alles wat je nodig hebt om een sterk cv te maken",
-    "subtitle": "Van templatekeuze tot PDF-export: de belangrijkste tools voor een professioneel cv zitten in een app.",
+  "download": {
+    "heading": "Download CV Builder gratis in de App Store",
+    "listed": "In de App Store: “CV Maker – Sollicitatie” · 100+ sjablonen & PDF-export",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Gratis</strong> · in-app aankopen",
+      "App in het <strong>Nederlands</strong>"
+    ],
+    "icon_alt": "App-icoon van CV Builder",
+    "qr_alt": "QR-code om CV Builder te downloaden in de App Store",
+    "qr_label": "Scan met je iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "In de app",
+    "heading": "Een cv-maker gemaakt voor je telefoon",
+    "lede": "Van sjabloon tot PDF, alles met één hand: geen computer nodig en geen gedoe met opmaak. (Screenshots tonen de Engelse versie; de app werkt ook in het Nederlands.)",
+    "aria": "Screenshots van de app, horizontaal scrollen",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "Snel en eenvoudig cv maken",
-        "description": "Volg een duidelijke stap-voor-stap workflow om ervaring, opleiding en vaardigheden netjes op te bouwen in een professioneel cv.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "Meer dan 100 cv-sjablonen",
+        "text": "Professionele ontwerpen voor elke branche en elk niveau. Bekijk ze eerst als PDF-voorbeeld.",
+        "alt": "CV maken op de iPhone: overzicht met meer dan 100 cv-sjablonen en PDF-voorbeeldknoppen",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ cv templates",
-        "description": "Kies uit moderne, zakelijke en minimalistische cv templates. Pas kleuren en lettertypes aan zodat je cv bij jouw profiel past.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Een cv dat klaar is om te versturen",
+        "text": "Foto, contactgegevens, links en QR-code staan meteen goed. Eén tik en je PDF is klaar.",
+        "alt": "Kant-en-klaar cv met foto, werkervaring, vaardigheden en QR-code gemaakt in de CV Builder-app",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "Schrijftips en voorbeelden",
-        "description": "Krijg hulp bij profieltekst, werkervaring en prestaties zodat je cv duidelijker en overtuigender wordt.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Bijpassende sollicitatiebrief",
+        "text": "Schrijf je motivatiebrief in dezelfde app en exporteer hem als PDF in de stijl van je cv.",
+        "alt": "Editor voor sollicitatiebrief in de CV Builder-app met knop om PDF te downloaden op de iPhone",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "Foto, handtekening en QR-code",
-        "description": "Voeg een foto, digitale handtekening of QR-code naar LinkedIn of portfolio toe voor een completer en moderner cv.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Alle secties die je nodig hebt",
+        "text": "Vaardigheden, talen, certificaten, referenties, links en QR-codes en eigen secties.",
+        "alt": "Extra cv-secties: vaardigheden, links en QR-codes, talen, certificaten, referenties en eigen secties",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "Exporteren naar PDF",
-        "description": "Sla je cv op als nette PDF voor sollicitaties, e-mailbijlagen en print. De opmaak blijft behouden op verschillende apparaten.",
-        "icon": "📄"
-      },
-      {
-        "title": "Ook voor motivatiebrieven",
-        "description": "Maak een motivatiebrief in dezelfde stijl als je cv voor een consistente en professionele sollicitatie.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Eenvoudige editor",
+        "text": "Per sectie zie je hoeveel je hebt ingevuld, en je bewaart meerdere cv’s voor verschillende vacatures.",
+        "alt": "Eenvoudige cv-editor met intro, samenvatting, foto, contact, opleiding en werkervaring",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Veelgestelde vragen over CV Maker",
-    "subtitle": "Antwoorden op veelgestelde vragen over cv maken, templates, PDF-export en gebruik op iPhone en iPad.",
+  "steps": {
+    "eyebrow": "Zo werkt het",
+    "heading": "Je cv als PDF in 4 stappen",
+    "intro": "De begeleide editor vertelt je wat je per sectie invult, zodat je niets vergeet waar recruiters op letten.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Waarom is deze app geschikt om een cv te maken?",
-        "answer": "De app combineert 100+ templates, schrijftips en PDF-export in een eenvoudige workflow. Daardoor maak je sneller een cv dat er professioneel uitziet."
+        "name": "Vul je gegevens in",
+        "text": "Begeleide secties — intro, samenvatting, foto, contact, opleiding, werkervaring — met een percentage per sectie."
       },
       {
-        "question": "Kan ik de app gebruiken zonder designervaring?",
-        "answer": "Ja. Je kiest een template en vult je gegevens stap voor stap in. De app neemt het opmaakwerk uit handen."
+        "name": "Voeg toe wat je onderscheidt",
+        "text": "Vaardigheden, talen, certificaten, referenties, links en QR-codes, handtekening of eigen secties."
       },
       {
-        "question": "In welk bestandsformaat kan ik mijn cv opslaan?",
-        "answer": "Je kunt je cv exporteren als PDF. Dat is handig voor sollicitaties, e-mail en print."
+        "name": "Kies uit 100+ sjablonen",
+        "text": "Wissel wanneer je wilt van ontwerp en bekijk het PDF-voorbeeld met je eigen inhoud."
       },
       {
-        "question": "Zijn de templates geschikt voor verschillende sectoren?",
-        "answer": "Ja. Er zijn templates voor starters, zakelijke functies, creatieve rollen en andere sectoren en ervaringsniveaus."
-      },
-      {
-        "question": "Werkt CV Maker op iPhone en iPad?",
-        "answer": "Ja. De app is geoptimaliseerd voor zowel iPhone als iPad, zodat je overal aan je cv kunt werken."
-      },
-      {
-        "question": "Wat is het verschil met andere cv apps?",
-        "answer": "Naast templates krijg je ook inhoudelijke hulp, PDF-export en ondersteuning voor motivatiebrieven. Daardoor is de app bruikbaar voor een complete sollicitatie."
+        "name": "Download de PDF en solliciteer",
+        "text": "Eén tik en je PDF is klaar om te mailen of te printen. Voeg een bijpassende sollicitatiebrief toe."
       }
     ]
   },
-  "app_info": {
-    "name": "CV Maker",
-    "alternate_name": "CV-bouwer",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "EUR"
+  "guides": {
+    "eyebrow": "Tips",
+    "title": "Tips voor je cv",
+    "lede": "Stap-voor-stap antwoorden op de meest gezochte cv-vragen, en hoe je het oplost in CV Builder.",
+    "labels": {
+      "home": "Home",
+      "guides": "Tips",
+      "reading_time": "{n} min lezen"
+    },
+    "hub": {
+      "title": "CV-tips: cv maken, voorbeelden en sjablonen | CV Builder",
+      "description": "Stap-voor-stap tips: cv maken op je telefoon, cv opslaan als PDF, persoonlijk profiel, motivatiebrief, Europass-cv en een cv zonder werkervaring.",
+      "eyebrow": "CV-tips",
+      "h1": "Tips: zo maak je een goed cv",
+      "lede": "Stap-voor-stap antwoorden op de vragen die werkzoekenden het vaakst googelen, van een cv op je telefoon tot het Europass-formaat. Elke tip eindigt met hoe je het doet in CV Builder.",
+      "cta": "Maak je cv terwijl je leest."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Tips"
+      },
+      {
+        "id": "more",
+        "title": "Meer tips"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "Vragen",
+    "heading": "Veelgestelde vragen over cv maken",
+    "learn_more_label": "Lees meer",
+    "learn_more_aria": "Lees meer:"
+  },
+  "cta": {
+    "eyebrow": "Je volgende baan begint hier",
+    "heading": "Maak nu je cv, solliciteer vandaag",
+    "text": "Download CV Builder gratis, kies een sjabloon en exporteer binnen enkele minuten je eerste PDF."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/nl/app/id1630645768",
-    "cta_text": "Download CV Maker",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Privacybeleid",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Gebruiksvoorwaarden",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Support",
-    "copyright": "© 2025 c-basso. All rights reserved. | CV Maker | Professioneel cv maken met 100+ templates"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/nl/app/id1630645768",
-    "text": "📱 Download CV Maker"
-  },
-  "geo": {
-    "facts": {
-      "title": "Kernfeiten",
-      "badge": "Laatst bijgewerkt: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "templates"
-        },
-        {
-          "value": "PDF",
-          "label": "PDF-export"
-        },
-        {
-          "value": "iPhone + iPad",
-          "label": "mobiele apparaten"
-        },
-        {
-          "value": "17",
-          "label": "talen"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Hoe CV Builder zich verhoudt",
-      "subtitle": "Een neutrale vergelijking van waar een speciale app sterker is en waar eenvoudigere alternatieven nog kunnen passen.",
-      "columns": {
-        "category": "Categorie",
-        "primary": "CV Builder",
-        "secondary": "Documenteditor",
-        "tertiary": "Templatebestanden"
+    "about": "De app om je cv te maken op iPhone en iPad: meer dan 100 sjablonen, sollicitatiebrief en PDF-export met één tik. In de App Store: “CV Maker – Sollicitatie”.",
+    "app_heading": "App",
+    "download": "Download in de App Store",
+    "all_guides": "Alle tips",
+    "support": "Support",
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "languages_heading": "Talen",
+    "copyright": "© {year} c-basso. CV Builder — app om een cv te maken op iPhone en iPad.",
+    "apple_mark": "App Store is een dienstmerk van Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Templates inbegrepen",
-          "primary": "100+",
-          "secondary": "Handmatig",
-          "tertiary": "Varieert"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Home",
+    "faq": [
+      {
+        "question": "Hoe maak ik een cv op mijn telefoon?",
+        "answer": "Download CV Builder, vul de begeleide secties in (contact, profiel, werkervaring, opleiding, vaardigheden), kies een sjabloon en exporteer als PDF. Dat duurt 15 tot 30 minuten.",
+        "guide": "cv-maken-op-telefoon"
+      },
+      {
+        "question": "Kan ik gratis een cv maken?",
+        "answer": "Downloaden en uitproberen is gratis, met een gratis proefperiode. Volledige toegang tot alle sjablonen en de PDF-export gaat via een abonnement of eenmalige aankoop; de prijs zie je in de app voordat je betaalt.",
+        "guide": "gratis-cv-maken"
+      },
+      {
+        "question": "Wat zet ik in mijn cv?",
+        "answer": "Personalia, een kort persoonlijk profiel, werkervaring (nieuwste eerst, met resultaten), opleiding, vaardigheden en talen. Houd het op één tot twee pagina’s.",
+        "guide": "cv-maken"
+      },
+      {
+        "question": "Hoe sla ik mijn cv op als PDF op de iPhone?",
+        "answer": "Bekijk in CV Builder het PDF-voorbeeld en download de PDF. Bewaar hem in Bestanden of verstuur hem direct per mail.",
+        "guide": "cv-opslaan-als-pdf"
+      },
+      {
+        "question": "Wat schrijf ik in mijn persoonlijk profiel?",
+        "answer": "Twee tot vier zinnen: wie je bent, je ervaring, je beste resultaat en wat je zoekt. In de app is dat de sectie samenvatting.",
+        "guide": "persoonlijk-profiel-cv"
+      },
+      {
+        "question": "Kan ik ook een motivatiebrief maken in de app?",
+        "answer": "Ja. CV Builder heeft een editor voor sollicitatiebrieven in dezelfde stijl als je cv, te exporteren als PDF.",
+        "guide": "motivatiebrief-schrijven"
+      },
+      {
+        "question": "Hoe maak ik een cv zonder werkervaring?",
+        "answer": "Zet je opleiding bovenaan en voeg stages, bijbanen, projecten of vrijwilligerswerk toe. Eén pagina is genoeg.",
+        "guide": "cv-zonder-werkervaring"
+      },
+      {
+        "question": "Welk cv-sjabloon moet ik kiezen?",
+        "answer": "Klassiek en rustig voor finance, juridisch en overheid; modern met kleur voor tech, marketing en creatief. Bekijk ze met je eigen gegevens.",
+        "guide": "cv-voorbeeld-sjablonen"
+      },
+      {
+        "question": "Moet ik een foto op mijn cv zetten?",
+        "answer": "In Nederland en België is een foto gebruikelijk maar niet verplicht. Voor de VS en het VK laat je hem weg.",
+        "guide": "cv-met-foto"
+      },
+      {
+        "question": "Wat is een Europass-cv?",
+        "answer": "Het Europese standaardformat met vaste indeling en taalniveaus volgens het ERK. Je maakt het op de officiële Europass-site; voor de meeste werkgevers volstaat een helder eigen cv.",
+        "guide": "europass-cv"
+      },
+      {
+        "question": "Waar worden mijn gegevens bewaard?",
+        "answer": "Je cv-gegevens blijven op je toestel. De ontwikkelaar verkoopt je persoonlijke gegevens niet.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker – Sollicitatie",
+          "CV Maker",
+          "CV maken app"
+        ],
+        "description": "App om een cv en sollicitatiebrief te maken op iPhone en iPad, met meer dan 100 sjablonen en PDF-export.",
+        "inLanguage": "nl",
+        "installUrl": "https://apps.apple.com/nl/app/id1630645768",
+        "offers": {
+          "priceCurrency": "EUR"
         },
-        {
-          "label": "Mobiele workflow",
-          "primary": "iPhone + iPad",
-          "secondary": "Algemeen",
-          "tertiary": "Afhankelijk van bestand"
-        },
-        {
-          "label": "PDF-export",
-          "primary": "Inbegrepen",
-          "secondary": "Afhankelijk van editor",
-          "tertiary": "Afhankelijk van bron"
-        },
-        {
-          "label": "Motivatiebrieven",
-          "primary": "Inbegrepen",
-          "secondary": "Los",
-          "tertiary": "Los"
-        },
-        {
-          "label": "Beste keuze voor",
-          "primary": "Snel een volledig cv maken",
-          "secondary": "Een bestaand document bewerken",
-          "tertiary": "Beginnen vanaf een layout"
-        }
-      ]
+        "featureList": [
+          "Meer dan 100 cv-sjablonen",
+          "Stap-voor-stap editor",
+          "PDF-export met één tik",
+          "Sollicitatiebrief",
+          "Foto en handtekening",
+          "Links en QR-codes",
+          "Meerdere cv’s",
+          "Gegevens op je toestel"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "App om je cv te maken op iPhone en iPad, plus gratis tips om het te schrijven."
+      }
     }
   }
 }

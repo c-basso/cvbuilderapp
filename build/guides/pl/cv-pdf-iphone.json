@@ -1,0 +1,79 @@
+{
+  "priority": 7,
+  "en": "save-resume-as-pdf-on-iphone",
+  "keyword": "cv pdf iphone",
+  "eyebrow": "iPhone",
+  "nav_label": "CV do PDF",
+  "cluster": "main",
+  "title": "Jak zapisać CV jako PDF na iPhonie: 3 sposoby",
+  "h1": "Jak zapisać CV w PDF na iPhonie",
+  "description": "Trzy sposoby na zapis CV jako PDF na iPhonie (aplikacja do CV, Pages/Word, funkcja Drukuj) i jak wysłać plik mailem lub przez portal z ofertami.",
+  "card_summary": "Trzy pewne sposoby na PDF i wysyłkę.",
+  "lede": "Pracodawcy oczekują CV w PDF: wygląda tak samo na każdym urządzeniu. Oto jak zrobić je na iPhonie.",
+  "tldr": [
+    "Aplikacja do CV: pobierz PDF — najczystszy efekt.",
+    "Pages / Word: Udostępnij → Eksportuj → PDF.",
+    "Dowolna aplikacja: Udostępnij → Drukuj → rozsuń podgląd palcami → Zachowaj w Plikach.",
+    "Nazwa pliku: Imie-Nazwisko-CV.pdf."
+  ],
+  "sections": [
+    {
+      "id": "dlaczego",
+      "heading": "Dlaczego PDF?",
+      "html": "<ul><li>Czcionki i układ się nie rozjeżdżają.</li><li>Otwiera się bez Worda.</li><li>Tekst pozostaje czytelny dla systemów ATS.</li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "pages",
+      "heading": "Sposób 2: Pages lub Word",
+      "html": "<ol><li><b>Pages</b>: dokument → <i>•••</i> → <i>Eksportuj</i> → <i>PDF</i>.</li><li><b>Word</b>: <i>•••</i> → <i>Eksportuj</i> → PDF.</li></ol>"
+    },
+    {
+      "id": "drukuj",
+      "heading": "Sposób 3: funkcja Drukuj",
+      "html": "<ol><li>Otwórz dokument i stuknij Udostępnij → <i>Drukuj</i>.</li><li>Rozsuń dwoma palcami podgląd — otworzy się jako PDF.</li><li>Udostępnij → <i>Zachowaj w Plikach</i>.</li></ol>"
+    }
+  ],
+  "steps": {
+    "heading": "Sposób 1: eksport PDF w CV Builder (polecany)",
+    "intro": "CV z CV Builder zamienisz jednym stuknięciem w PDF dobry na ekran i do druku.",
+    "outro": "Eksport do PDF jest w planie premium (z darmowym okresem próbnym).",
+    "items": [
+      {
+        "name": "Otwórz CV",
+        "text": "Wybierz wersję do wysłania."
+      },
+      {
+        "name": "Preview PDF",
+        "text": "Sprawdź marginesy i strony."
+      },
+      {
+        "name": "Download PDF",
+        "text": "Wysoka jakość, prawdziwy tekst."
+      },
+      {
+        "name": "Zapisz lub udostępnij",
+        "text": "Pliki, Mail, wiadomości."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Gotowe CV ze zdjęciem, doświadczeniem zawodowym, umiejętnościami i kodem QR w aplikacji CV Builder"
+  },
+  "faq": [
+    {
+      "question": "Gdzie jest PDF na iPhonie?",
+      "answer": "W aplikacji Pliki, w folderze Na moim iPhonie lub iCloud Drive."
+    },
+    {
+      "question": "PDF czy Word?",
+      "answer": "PDF, chyba że ogłoszenie wyraźnie wymaga pliku Word."
+    }
+  ],
+  "related": [
+    "cv-na-telefonie",
+    "cv-ats",
+    "list-motywacyjny"
+  ]
+}

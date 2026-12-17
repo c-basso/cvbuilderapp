@@ -1,0 +1,86 @@
+{
+  "priority": 8,
+  "keyword": "tabellarischer Lebenslauf",
+  "eyebrow": "Form",
+  "nav_label": "Tabellarischer Lebenslauf",
+  "cluster": "more",
+  "title": "Tabellarischer Lebenslauf: Aufbau, Muster und Tipps (2026)",
+  "h1": "Tabellarischer Lebenslauf: Aufbau und Muster",
+  "description": "So ist ein tabellarischer Lebenslauf aufgebaut: Abschnitte, Reihenfolge, Datumsformat, Ort, Datum und Unterschrift – mit Muster und Umsetzung am iPhone.",
+  "card_summary": "Aufbau, Reihenfolge, Datumsformat und Unterschrift – mit Muster.",
+  "lede": "Der tabellarische Lebenslauf ist in Deutschland, Österreich und der Schweiz der Standard. Links stehen die Zeiträume, rechts die Stationen – klar, knapp, antichronologisch. So bauen Sie ihn richtig auf.",
+  "tldr": [
+    "Zweispaltig: Zeitraum links, Station rechts.",
+    "Antichronologisch: die aktuellste Station zuerst.",
+    "Abschnitte: persönliche Daten, Berufserfahrung, Ausbildung, Kenntnisse, ggf. Engagement.",
+    "Abschluss mit Ort, Datum und Unterschrift."
+  ],
+  "sections": [
+    {
+      "id": "aufbau",
+      "heading": "Aufbau des tabellarischen Lebenslaufs",
+      "html": "<table><thead><tr><th>Abschnitt</th><th>Inhalt</th></tr></thead><tbody>\n<tr><td>Persönliche Daten</td><td>Name, Adresse, Telefon, E-Mail; freiwillig: Geburtsdatum, Foto</td></tr>\n<tr><td>Kurzprofil (optional)</td><td>2–4 Sätze</td></tr>\n<tr><td>Berufserfahrung</td><td>MM/JJJJ – MM/JJJJ · Position · Arbeitgeber, Ort · 3–5 Stichpunkte</td></tr>\n<tr><td>Ausbildung</td><td>Studium/Ausbildung, Schulabschluss (nur der höchste)</td></tr>\n<tr><td>Weiterbildungen</td><td>Kurs, Anbieter, Jahr</td></tr>\n<tr><td>Kenntnisse</td><td>EDV, Sprachen mit Niveau, Führerschein</td></tr>\n<tr><td>Engagement / Interessen</td><td>Nur mit Bezug zur Stelle</td></tr>\n<tr><td>Abschluss</td><td>Ort, Datum, Unterschrift</td></tr>\n</tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "muster",
+      "heading": "Muster: eine Station",
+      "html": "<div class=\"example\"><b>03/2021 – heute</b> &nbsp; Sachbearbeiterin Einkauf · Muster GmbH, Köln<br>• Lieferantenverträge neu verhandelt: Einkaufskosten −12 %<br>• Bestellprozess in SAP MM standardisiert, Durchlaufzeit −30 %<br>• Ansprechpartnerin für 40 Lieferanten</div>"
+    },
+    {
+      "id": "regeln",
+      "heading": "Formale Regeln",
+      "html": "<ul><li>Einheitliches Datumsformat (MM/JJJJ).</li><li>Lücken ab ca. 3 Monaten kurz erklären (Elternzeit, Weiterbildung, Jobsuche).</li><li>Max. 2 Seiten, bei langer Karriere 3.</li><li>Unterschrift passend zum Datum des Anschreibens.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Tabellarischen Lebenslauf in CV Builder erstellen",
+    "intro": "Die Vorlagen von CV Builder setzen Zeiträume und Stationen automatisch in eine übersichtliche Tabellenform.",
+    "items": [
+      {
+        "name": "Kontakte und Foto ausfüllen",
+        "text": "Foto ist freiwillig."
+      },
+      {
+        "name": "Berufserfahrung und Ausbildung eintragen",
+        "text": "Mit Zeitraum, Position, Arbeitgeber und Stichpunkten."
+      },
+      {
+        "name": "Fertigkeiten, Sprachen und Zertifizierungen ergänzen",
+        "text": "Mit Niveauangaben."
+      },
+      {
+        "name": "Unterschrift hinzufügen",
+        "text": "Im Abschnitt „Unterschrift“."
+      },
+      {
+        "name": "Klassische Vorlage wählen und PDF herunterladen",
+        "text": "In der „Vorschau PDF“ die Seitenzahl prüfen."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/de/screenshot-5.webp",
+    "alt": "Einfacher Lebenslauf-Editor mit Einführung, Überblick, Foto, Kontakte, Ausbildung und Berufserfahrung in Prozent"
+  },
+  "faq": [
+    {
+      "question": "Was ist ein tabellarischer Lebenslauf?",
+      "answer": "Ein Lebenslauf in Tabellenform mit Zeiträumen links und Stationen rechts, meist antichronologisch – der Standard im deutschsprachigen Raum."
+    },
+    {
+      "question": "Muss der Lebenslauf unterschrieben werden?",
+      "answer": "Üblich ist ein Abschluss mit Ort, Datum und Unterschrift; eine digital eingefügte Unterschrift ist bei Online-Bewerbungen akzeptiert."
+    },
+    {
+      "question": "Kann ich einen tabellarischen Lebenslauf am iPhone erstellen?",
+      "answer": "Ja. In CV Builder füllen Sie die Abschnitte aus, wählen eine klassische Vorlage, fügen Ihre Unterschrift hinzu und laden das PDF herunter."
+    }
+  ],
+  "related": [
+    "lebenslauf-schreiben",
+    "bewerbungsfoto",
+    "lebenslauf-vorlagen"
+  ]
+}

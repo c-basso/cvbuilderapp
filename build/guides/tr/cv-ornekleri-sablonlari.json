@@ -1,0 +1,71 @@
+{
+  "priority": 9,
+  "en": "resume-templates",
+  "keyword": "cv örnekleri",
+  "eyebrow": "Şablonlar",
+  "nav_label": "CV örnekleri ve şablonları",
+  "cluster": "more",
+  "title": "CV Örnekleri ve Şablonları: Sektörünüze Uygun Tasarımı Seçin",
+  "h1": "CV örnekleri ve şablon seçimi",
+  "description": "Hangi CV şablonu seçilmeli? Sektöre göre klasik, modern veya yaratıcı tasarım, ATS için dikkat edilecekler ve 100+ CV örneğini kendi bilgilerinizle görme.",
+  "card_summary": "Sektöre göre klasik, modern veya yaratıcı.",
+  "lede": "Şablon içeriğinizi öne çıkarmalı, kendini değil. Sektörünüze uygun CV tasarımını böyle seçin.",
+  "tldr": [
+    "Finans, hukuk, kamu: klasik.",
+    "Teknoloji, pazarlama: modern.",
+    "Yaratıcı sektörler: dikkat çekici, portfolyo ile.",
+    "Kariyer sitelerinde: sade, tek sütun."
+  ],
+  "sections": [
+    {
+      "id": "kriter",
+      "heading": "Nelere dikkat?",
+      "html": "<ul><li>Okunaklı yazı tipi, 10–12 pt.</li><li>Net başlıklar ve boşluk.</li><li>Görsel içinde metin yok.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "sektor",
+      "heading": "Sektöre göre",
+      "html": "<table><thead><tr><th>Sektör</th><th>Stil</th></tr></thead><tbody><tr><td>Finans, hukuk, kamu</td><td>Klasik</td></tr><tr><td>Teknoloji, girişim</td><td>Modern</td></tr><tr><td>Tasarım, medya</td><td>Yaratıcı</td></tr><tr><td>Sağlık, eğitim</td><td>Sade ve düzenli</td></tr></tbody></table>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder’da 100’den fazla şablon",
+    "intro": "Hiçbir şeyi yeniden yazmadan şablon değiştirin ve sonucu kendi içeriğinizle hemen görün.",
+    "outro": "Bazı şablonlar ve PDF dışa aktarma premium plandadır (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Şablonları açın",
+        "text": "Tasarımlara göz atın."
+      },
+      {
+        "name": "Uygulamak için dokunun",
+        "text": "İçerik korunur."
+      },
+      {
+        "name": "Karşılaştırın",
+        "text": "En okunaklıyı seçin."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "iPhone’da CV hazırlama uygulaması: 100’den fazla özgeçmiş şablonu ve PDF önizleme düğmeleri"
+  },
+  "faq": [
+    {
+      "question": "Renkli CV daha mı iyi?",
+      "answer": "Yalnızca yaratıcı sektörlerde. Diğerlerinde sadelik daha iyi çalışır."
+    },
+    {
+      "question": "Şablon değişince yeniden mi yazacağım?",
+      "answer": "Hayır, CV Builder’da içerik korunur."
+    }
+  ],
+  "related": [
+    "ats-uyumlu-cv",
+    "cv-fotograf",
+    "cv-olusturucu"
+  ]
+}

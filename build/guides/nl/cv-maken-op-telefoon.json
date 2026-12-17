@@ -1,0 +1,79 @@
+{
+  "priority": 2,
+  "en": "how-to-make-a-resume-on-iphone",
+  "keyword": "cv maken op telefoon",
+  "eyebrow": "iPhone",
+  "nav_label": "CV op je telefoon",
+  "cluster": "main",
+  "title": "CV maken op je telefoon (iPhone): stap voor stap",
+  "h1": "Zo maak je een cv op je iPhone",
+  "description": "Een cv maken op je telefoon zonder laptop: welke apps werken, hoe je stap voor stap je cv opbouwt op de iPhone en hoe je het als PDF verstuurt.",
+  "card_summary": "Zonder laptop een professioneel cv in 15–30 minuten.",
+  "lede": "Geen laptop bij de hand? Met de juiste app maak je op je iPhone net zo goed een professioneel cv. Zo pak je het aan.",
+  "tldr": [
+    "Gebruik een cv-app in plaats van een teksteditor.",
+    "Vul sectie voor sectie in.",
+    "Kies een rustig sjabloon.",
+    "Exporteer als PDF en mail of upload hem."
+  ],
+  "sections": [
+    {
+      "id": "opties",
+      "heading": "Welke opties heb je?",
+      "html": "<ul><li><b>Pages of Word</b>: kan, maar opmaak op een klein scherm is lastig.</li><li><b>Online builders in Safari</b>: vaak traag op mobiel.</li><li><b>Een cv-app</b>: gemaakt voor het kleine scherm, de opmaak gaat vanzelf.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "voorbereiden",
+      "heading": "Wat je vooraf klaarzet",
+      "html": "<ul><li>Data van je banen en opleidingen.</li><li>2–3 resultaten per baan.</li><li>Een nette pasfoto (optioneel).</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Stap voor stap in CV Builder",
+    "intro": "CV Builder is gemaakt om op de iPhone een cv te maken. De app werkt in het Nederlands.",
+    "outro": "PDF-export hoort bij het premiumabonnement (met gratis proefperiode). Bekijk de voorwaarden in de app.",
+    "items": [
+      {
+        "name": "App downloaden",
+        "text": "Gratis in de App Store."
+      },
+      {
+        "name": "Gegevens invullen",
+        "text": "Intro, profiel, foto, contact, opleiding, werkervaring."
+      },
+      {
+        "name": "Extra secties",
+        "text": "Vaardigheden, talen, certificaten, QR-code."
+      },
+      {
+        "name": "Sjabloon en PDF",
+        "text": "Kies een ontwerp en download de PDF."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Eenvoudige cv-editor met intro, samenvatting, foto, contact, opleiding en werkervaring"
+  },
+  "faq": [
+    {
+      "question": "Kan ik op Android ook deze app gebruiken?",
+      "answer": "CV Builder is alleen beschikbaar voor iPhone en iPad."
+    },
+    {
+      "question": "Hoe lang duurt het?",
+      "answer": "Met je gegevens bij de hand 15 tot 30 minuten."
+    },
+    {
+      "question": "Kan ik later nog wijzigen?",
+      "answer": "Ja, je cv blijft bewaard en je past het aan wanneer je wilt."
+    }
+  ],
+  "related": [
+    "cv-opslaan-als-pdf",
+    "cv-app",
+    "cv-maken"
+  ]
+}

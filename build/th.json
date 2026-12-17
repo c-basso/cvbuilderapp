@@ -1,195 +1,365 @@
 {
   "meta": {
-    "lang": "th",
-    "title": "แอปสร้างเรซูเม่ - สร้าง CV มืออาชีพได้ง่าย | เทมเพลตกว่า 100 แบบ",
-    "description": "แอปสร้างเรซูเม่ช่วยให้คุณสร้าง CV และเรซูเม่มืออาชีพได้ง่าย เลือกเทมเพลตกว่า 100 แบบ รับคำแนะนำการเขียน และส่งออกเป็น PDF บน iPhone และ iPad",
-    "keywords": "สร้างเรซูเม่, แอปสร้างเรซูเม่, สร้าง cv, เทมเพลตเรซูเม่, resume builder, เรซูเม่ pdf, ตัวอย่างเรซูเม่, cv มืออาชีพ",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/th/",
-    "og_title": "แอปสร้างเรซูเม่ | เทมเพลตกว่า 100 แบบสำหรับ CV มืออาชีพ",
-    "og_description": "แอปสร้างเรซูเม่ช่วยให้คุณสร้าง CV และเรซูเม่มืออาชีพได้ง่าย เลือกเทมเพลตกว่า 100 แบบ ใช้คำแนะนำการเขียน และส่งออกเป็น PDF บน iPhone และ iPad ได้สะดวก",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "แอปทำเรซูเม่ภาษาอังกฤษบน iPhone | เทมเพลต 100+ แบบ, PDF",
+    "description": "ทำเรซูเม่ภาษาอังกฤษบน iPhone ใน 15 นาที เทมเพลตกว่า 100 แบบ กรอกทีละหัวข้อ ใส่รูปและ QR code เขียน Cover Letter และส่งออก PDF ได้ในแตะเดียว",
+    "og_title": "CV Builder — แอปทำเรซูเม่และ CV ภาษาอังกฤษบน iPhone",
+    "twitter_title": "CV Builder — แอปทำเรซูเม่และ CV ภาษาอังกฤษบน iPhone",
     "og_locale": "th_TH",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/th/",
-    "twitter_title": "แอปสร้างเรซูเม่ | เทมเพลตกว่า 100 แบบสำหรับ CV มืออาชีพ",
-    "twitter_description": "แอปสร้างเรซูเม่ช่วยให้คุณสร้าง CV และเรซูเม่มืออาชีพได้ง่าย เลือกเทมเพลตกว่า 100 แบบ รับคำแนะนำการเขียน และส่งออกเป็น PDF บน iPhone และ iPad",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/th/",
-    "geo_region": "TH",
-    "geo_placename": "Thailand"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Prompt:wght@600;700&display=swap",
+    "font_family": "\"Prompt\",Thonburi,\"Noto Sans Thai\",system-ui,sans-serif",
+    "css": "body{font-family:-apple-system,Thonburi,\"Noto Sans Thai\",\"Leelawadee UI\",system-ui,sans-serif;line-height:1.8}h1,h2,h3{line-height:1.4;letter-spacing:0}"
+  },
+  "store": {
+    "url": "https://apps.apple.com/th/app/id1630645768",
+    "badge": "/assets/images/download-th.svg",
+    "name": "CV Maker - Resume Creator Pro",
+    "subtitle": "Professional Templates & PDF"
+  },
+  "ui": {
+    "skip": "ข้ามไปที่เนื้อหา",
+    "nav_main": "เมนูหลัก",
+    "nav": {
+      "screenshots": "ภาพหน้าจอ",
+      "how": "วิธีใช้",
+      "guides": "คู่มือ",
+      "faq": "คำถามที่พบบ่อย"
+    },
+    "get_app": "ดาวน์โหลด",
+    "badge_alt": "ดาวน์โหลดบน App Store",
+    "badge_label": "ดาวน์โหลด CV Builder บน App Store",
+    "sticky_sub": "ฟรีบน App Store",
+    "sticky_btn": "ดาวน์โหลด",
+    "inline_cta_1": "ไม่ต้องปวดหัวกับการจัดหน้า ทำเรซูเม่ด้วย CV Builder",
+    "inline_cta_2": "พร้อมแล้ว? ทำเรซูเม่ภาษาอังกฤษบน iPhone ได้เลย",
+    "inline_cta_sub": "เทมเพลต 100+ แบบ · iPhone และ iPad · ดาวน์โหลดฟรี",
+    "aside_sub": "เทมเพลต 100+ แบบ · Cover Letter · PDF",
+    "updated": "อัปเดตเมื่อ",
+    "by_team": "ทีม CV Builder",
+    "quick_answer": "สรุปสั้น ๆ",
+    "on_this_page": "ในหน้านี้",
+    "faq_heading": "คำถามที่พบบ่อย",
+    "related_heading": "อ่านเพิ่มเติม",
+    "read_guide": "อ่านคู่มือ"
   },
   "hero": {
-    "logo_alt": "โลโก้แอปสร้างเรซูเม่",
-    "logo_text": "สร้างเรซูเม่",
-    "title": "สร้างเรซูเม่และ CV ได้ในไม่กี่นาที",
-    "subtitle": "แอปสร้างเรซูเม่สำหรับ iPhone และ iPad",
-    "subheadline": "แอปสร้างเรซูเม่ช่วยให้คุณเตรียม CV สำหรับสมัครงานได้เร็วขึ้น ด้วยเทมเพลตกว่า 100 แบบ คำแนะนำการเขียน และการส่งออกเป็น PDF เพื่อให้ใช้งานได้จริงทั้งออนไลน์และการพิมพ์",
-    "cta_url": "https://apps.apple.com/th/app/id1630645768",
-    "download_text": "ดาวน์โหลดแอปสร้างเรซูเม่",
-    "download_alt": "ดาวน์โหลดแอปสร้างเรซูเม่จาก App Store",
-    "qr_alt": "สแกน QR เพื่อดาวน์โหลดแอปสร้างเรซูเม่",
-    "qr_cta_text": "สแกนด้วยโทรศัพท์เพื่อดาวน์โหลด",
-    "learn_more_text": "ดูข้อมูลเพิ่มเติมเกี่ยวกับแอปสร้างเรซูเม่",
-    "phone_text": "แตะเพื่อสร้างเรซูเม่มืออาชีพ"
+    "eyebrow": "แอปเรซูเม่ภาษาอังกฤษ (iPhone / iPad)",
+    "h1": "ทำเรซูเม่ภาษาอังกฤษ <em>บน iPhone</em> ใน 15 นาที",
+    "lede": "CV Builder คือแอปที่จัดหน้าเรซูเม่ให้คุณ: เทมเพลตมืออาชีพกว่า 100 แบบ กรอกข้อมูลทีละหัวข้อ Cover Letter ดีไซน์เดียวกัน และส่งออก PDF ในแตะเดียว เตรียมเอกสารสมัครงานบริษัทต่างชาติได้จากมือถือ",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "ดูวิธีใช้",
+    "chips_label": "ฟีเจอร์",
+    "chips": [
+      "เทมเพลต 100+ แบบ",
+      "ส่งออก PDF",
+      "Cover Letter",
+      "รูปและ QR code",
+      "ข้อมูลเก็บในเครื่อง"
+    ],
+    "float_pdf": "Resume.pdf",
+    "float_pdf_sub": "พร้อมในแตะเดียว",
+    "intent_link": {
+      "guide": "tham-resume-mue-thue",
+      "text": "คู่มือฉบับเต็ม: ทำเรซูเม่ในมือถือ"
+    }
   },
-  "features": {
-    "title": "ฟีเจอร์สำคัญสำหรับการทำเรซูเม่ที่พร้อมสมัครงาน",
-    "subtitle": "ตั้งแต่การเลือกเทมเพลตไปจนถึงการส่งออก PDF คุณสามารถทำทุกอย่างได้ในแอปเดียว",
+  "download": {
+    "heading": "ดาวน์โหลด CV Builder ฟรีบน App Store",
+    "listed": "ชื่อใน App Store: “CV Maker - Resume Creator Pro” · Professional Templates & PDF",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>ฟรี</strong> · มีการซื้อในแอป",
+      "หน้าจอแอป: <strong>ภาษาอังกฤษ</strong>"
+    ],
+    "icon_alt": "ไอคอนแอป CV Builder",
+    "qr_alt": "QR code สำหรับดาวน์โหลด CV Builder จาก App Store",
+    "qr_label": "สแกนด้วย iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "ในแอป",
+    "heading": "แอปทำเรซูเม่ที่ออกแบบมาสำหรับมือถือ",
+    "lede": "ตั้งแต่เลือกเทมเพลตจนได้ PDF ทำได้ด้วยมือเดียว ไม่ต้องใช้คอมพิวเตอร์ ไม่ต้องจัดหน้าเอง (หน้าจอแอปเป็นภาษาอังกฤษ)",
+    "aria": "ภาพหน้าจอแอป เลื่อนแนวนอน",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "สร้างเรซูเม่แบบเป็นขั้นตอน",
-        "description": "กรอกประวัติการทำงาน การศึกษา และทักษะตามลำดับที่ชัดเจน จึงเหมาะทั้งสำหรับผู้เริ่มต้นและผู้มีประสบการณ์ทำงานแล้ว",
-        "icon": "⚡"
+        "n": 1,
+        "title": "เทมเพลตเรซูเม่กว่า 100 แบบ",
+        "text": "ดีไซน์มืออาชีพสำหรับทุกสายงาน ดูตัวอย่างด้วย Preview PDF ก่อนเลือก (หน้าจอแอปเป็นภาษาอังกฤษ)",
+        "alt": "แอปทำเรซูเม่บน iPhone: หน้ารวมเทมเพลตเรซูเม่กว่า 100 แบบพร้อมปุ่ม Preview PDF",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "เทมเพลตกว่า 100 แบบ",
-        "description": "มีทั้งเทมเพลตสมัยใหม่ เรียบง่าย และทางการ สามารถปรับสีและฟอนต์ให้เหมาะกับสายงานของคุณได้",
-        "icon": "🎨"
+        "n": 2,
+        "title": "เรซูเม่พร้อมส่ง",
+        "text": "รูปถ่าย ข้อมูลติดต่อ ลิงก์ และ QR code จัดวางให้อัตโนมัติ แตะครั้งเดียวได้ PDF",
+        "alt": "เรซูเม่ภาษาอังกฤษที่เสร็จแล้วพร้อมรูป ประสบการณ์ทำงาน ทักษะ และ QR code ในแอป CV Builder",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "คำแนะนำการเขียนเรซูเม่",
-        "description": "ช่วยให้คุณเขียนสรุปประสบการณ์ ความสำเร็จ และทักษะได้ชัดเจนขึ้น เพื่อให้ HR อ่านและเข้าใจได้ง่าย",
-        "icon": "💡"
+        "n": 3,
+        "title": "Cover Letter ดีไซน์เดียวกัน",
+        "text": "เขียน Cover Letter ในแอปเดียวกันและส่งออกเป็น PDF สไตล์เดียวกับเรซูเม่",
+        "alt": "หน้าเขียน Cover Letter ในแอป CV Builder พร้อมปุ่ม Download PDF บน iPhone",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "เพิ่มรูป ลายเซ็น และ QR code",
-        "description": "เพิ่มรูปโปรไฟล์ ลายเซ็นดิจิทัล หรือ QR code ไปยัง LinkedIn และพอร์ตโฟลิโอ เพื่อให้เรซูเม่ครบถ้วนยิ่งขึ้น",
-        "icon": "📱"
+        "n": 4,
+        "title": "ครบทุกหัวข้อที่ต้องใช้",
+        "text": "ทักษะ ภาษา ใบรับรอง บุคคลอ้างอิง ลิงก์และ QR code และหัวข้อที่กำหนดเอง",
+        "alt": "หัวข้อเพิ่มเติมในเรซูเม่: Skills, Links and QR codes, Languages, Certifications, References, Custom Sections",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "ส่งออกเป็น PDF คุณภาพสูง",
-        "description": "บันทึกเรซูเม่เป็น PDF เพื่อใช้สมัครงาน ส่งอีเมล หรือพิมพ์ได้ทันที โดยรูปแบบยังคงดูเป็นมืออาชีพ",
-        "icon": "📄"
-      },
-      {
-        "title": "รองรับจดหมายสมัครงาน",
-        "description": "สร้างจดหมายสมัครงานในดีไซน์เดียวกับเรซูเม่ เพื่อให้เอกสารสมัครงานของคุณดูสอดคล้องกันมากขึ้น",
-        "icon": "✉️"
+        "n": 5,
+        "title": "แก้ไขง่าย",
+        "text": "แต่ละหัวข้อแสดงเปอร์เซ็นต์ที่กรอกแล้ว และบันทึกเรซูเม่ได้หลายฉบับสำหรับงานต่างกัน",
+        "alt": "หน้าแก้ไขเรซูเม่พร้อมเปอร์เซ็นต์: Intro, Summary, Photo, Contacts, Education, Work Experience",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "คำถามที่พบบ่อยเกี่ยวกับแอปสร้างเรซูเม่",
-    "subtitle": "รวมคำตอบเกี่ยวกับการสร้างเรซูเม่ เทมเพลต PDF และการใช้งานบน iPhone และ iPad",
+  "steps": {
+    "eyebrow": "วิธีใช้",
+    "heading": "ได้เรซูเม่ PDF ใน 4 ขั้นตอน",
+    "intro": "ตัวช่วยบอกว่าแต่ละหัวข้อต้องเขียนอะไร คุณจึงไม่พลาดสิ่งที่ HR มองหา",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "จุดเด่นของแอปนี้คืออะไร?",
-        "answer": "แอปนี้รวมเทมเพลตจำนวนมาก คำแนะนำการเขียน และการส่งออก PDF ไว้ในขั้นตอนที่ใช้งานง่าย ทำให้สร้างเรซูเม่ได้เร็วและดูเป็นมืออาชีพ"
+        "name": "กรอกข้อมูล",
+        "text": "Intro, Summary, Photo, Contacts, Education, Work Experience พร้อมเปอร์เซ็นต์ที่กรอกแล้ว"
       },
       {
-        "question": "ไม่มีพื้นฐานด้านดีไซน์ก็ใช้ได้ไหม?",
-        "answer": "ได้ คุณเพียงเลือกเทมเพลตและกรอกข้อมูลของคุณ แอปจะช่วยจัดเลย์เอาต์ให้เหมาะสมโดยอัตโนมัติ"
+        "name": "เพิ่มจุดเด่น",
+        "text": "ทักษะ ภาษา ใบรับรอง บุคคลอ้างอิง ลิงก์และ QR code ลายเซ็น หรือหัวข้อของคุณเอง"
       },
       {
-        "question": "สามารถบันทึกไฟล์เป็นรูปแบบใดได้บ้าง?",
-        "answer": "คุณสามารถส่งออกเรซูเม่เป็นไฟล์ PDF ซึ่งเหมาะสำหรับการสมัครงานออนไลน์ ส่งอีเมล และพิมพ์ใช้งาน"
+        "name": "เลือกจาก 100+ เทมเพลต",
+        "text": "เปลี่ยนดีไซน์ได้ตลอด และตรวจผลลัพธ์จริงด้วย Preview PDF"
       },
       {
-        "question": "มีเทมเพลตสำหรับหลายสายงานหรือไม่?",
-        "answer": "มี เทมเพลตสามารถใช้ได้กับสายงานธุรกิจ ไอที การตลาด งานครีเอทีฟ และตำแหน่งระดับเริ่มต้นหรือระดับมืออาชีพ"
-      },
-      {
-        "question": "ใช้งานได้ทั้ง iPhone และ iPad หรือไม่?",
-        "answer": "ใช่ แอปได้รับการปรับให้เหมาะกับทั้ง iPhone และ iPad เพื่อให้คุณทำเรซูเม่ได้ทุกที่"
-      },
-      {
-        "question": "ต่างจากแอปทำเรซูเม่อื่นอย่างไร?",
-        "answer": "นอกจากมีเทมเพลตแล้ว ยังมีคำแนะนำด้านเนื้อหา การส่งออก PDF และการทำจดหมายสมัครงาน จึงเหมาะกับการใช้งานจริงมากกว่า"
+        "name": "ดาวน์โหลด PDF แล้วสมัครงาน",
+        "text": "แตะครั้งเดียวได้ PDF พร้อมส่งหรือพิมพ์ แนบ Cover Letter ดีไซน์เดียวกันได้"
       }
     ]
   },
-  "app_info": {
-    "name": "สร้างเรซูเม่",
-    "alternate_name": "เครื่องมือสร้างเรซูเม่",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "THB"
+  "guides": {
+    "eyebrow": "คู่มือ",
+    "title": "คู่มือเขียนเรซูเม่",
+    "lede": "คำตอบทีละขั้นตอนสำหรับคำถามยอดนิยม และวิธีทำใน CV Builder",
+    "labels": {
+      "home": "หน้าแรก",
+      "guides": "คู่มือ",
+      "reading_time": "อ่าน {n} นาที"
+    },
+    "hub": {
+      "title": "คู่มือเขียนเรซูเม่ภาษาอังกฤษ ตัวอย่างและเทมเพลต | CV Builder",
+      "description": "คู่มือทีละขั้นตอน: เขียนเรซูเม่ภาษาอังกฤษ ทำเรซูเม่ในมือถือ บันทึกเป็น PDF เขียน Cover Letter สมัครงานบริษัทต่างชาติ และเรซูเม่สำหรับนักศึกษาจบใหม่",
+      "eyebrow": "คู่มือเรซูเม่",
+      "h1": "คู่มือเขียนเรซูเม่และ CV ภาษาอังกฤษ",
+      "lede": "ตอบคำถามที่คนหางานค้นหามากที่สุดแบบทีละขั้นตอน ตั้งแต่เรซูเม่ภาษาอังกฤษไปจนถึงการสมัครงานบริษัทต่างชาติ ทุกคู่มือปิดท้ายด้วยวิธีทำใน CV Builder",
+      "cta": "ทำเรซูเม่ไปพร้อมกับอ่าน"
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "คู่มือ"
+      },
+      {
+        "id": "more",
+        "title": "คู่มือเพิ่มเติม"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "heading": "คำถามที่พบบ่อยเกี่ยวกับการทำเรซูเม่",
+    "learn_more_label": "อ่านเพิ่มเติม",
+    "learn_more_aria": "อ่านเพิ่มเติม:"
+  },
+  "cta": {
+    "eyebrow": "งานถัดไปของคุณเริ่มที่นี่",
+    "heading": "ทำเรซูเม่ตอนนี้ สมัครงานได้วันนี้",
+    "text": "ดาวน์โหลด CV Builder ฟรี เลือกเทมเพลต แล้วส่งออก PDF แรกได้ในไม่กี่นาที"
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/th/app/id1630645768",
-    "cta_text": "ดาวน์โหลดแอปสร้างเรซูเม่",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "นโยบายความเป็นส่วนตัว",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "ข้อกำหนดการใช้งาน",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "ฝ่ายช่วยเหลือ",
-    "copyright": "© 2025 c-basso. All rights reserved. | แอปสร้างเรซูเม่ | สร้าง CV มืออาชีพได้ง่าย"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/th/app/id1630645768",
-    "text": "📱 ดาวน์โหลดแอปสร้างเรซูเม่"
-  },
-  "geo": {
-    "facts": {
-      "title": "ข้อมูลสำคัญ",
-      "badge": "อัปเดตล่าสุด: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "เทมเพลต"
-        },
-        {
-          "value": "PDF",
-          "label": "ส่งออก PDF"
-        },
-        {
-          "value": "iPhone และ iPad",
-          "label": "อุปกรณ์มือถือ"
-        },
-        {
-          "value": "17",
-          "label": "ภาษา"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "เปรียบเทียบ CV Builder",
-      "subtitle": "การเปรียบเทียบแบบเป็นกลางว่าแอปเฉพาะทางเด่นตรงไหน และทางเลือกที่ง่ายกว่ายังเหมาะในกรณีใดบ้าง",
-      "columns": {
-        "category": "หมวดหมู่",
-        "primary": "CV Builder",
-        "secondary": "โปรแกรมเอกสาร",
-        "tertiary": "ไฟล์เทมเพลต"
+    "about": "แอปทำเรซูเม่และ CV ภาษาอังกฤษบน iPhone และ iPad: เทมเพลตกว่า 100 แบบ Cover Letter และส่งออก PDF ในแตะเดียว ชื่อใน App Store: “CV Maker - Resume Creator Pro”",
+    "app_heading": "แอป",
+    "download": "ดาวน์โหลดบน App Store",
+    "all_guides": "คู่มือทั้งหมด",
+    "support": "ช่วยเหลือ",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "terms": "ข้อกำหนดการใช้งาน",
+    "languages_heading": "ภาษา",
+    "copyright": "© {year} c-basso. CV Builder — แอปทำเรซูเม่สำหรับ iPhone และ iPad",
+    "apple_mark": "App Store เป็นเครื่องหมายบริการของ Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "เทมเพลตที่มีให้",
-          "primary": "100+",
-          "secondary": "ทำเอง",
-          "tertiary": "แตกต่างกัน"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "หน้าแรก",
+    "faq": [
+      {
+        "question": "ทำเรซูเม่ภาษาอังกฤษในมือถืออย่างไร?",
+        "answer": "ดาวน์โหลด CV Builder กรอก Contacts, Summary, Work Experience, Education, Skills เป็นภาษาอังกฤษ เลือกเทมเพลต แล้วแตะ Download PDF ใช้เวลา 15–30 นาที",
+        "guide": "tham-resume-mue-thue"
+      },
+      {
+        "question": "แอปมีภาษาไทยไหม?",
+        "answer": "ไม่มี หน้าจอแอปเป็นภาษาอังกฤษ และแอปออกแบบมาสำหรับเรซูเม่ภาษาอังกฤษ ก่อนส่งควรตรวจตัวอย่าง PDF ทุกครั้ง",
+        "guide": "app-resume"
+      },
+      {
+        "question": "ใช้ฟรีไหม?",
+        "answer": "ดาวน์โหลดและทดลองใช้ฟรี มีช่วงทดลองใช้ฟรี แต่เทมเพลตทั้งหมดและการส่งออก PDF ต้องสมัครสมาชิกหรือซื้อแบบตลอดชีพ ราคาแสดงในแอปก่อนชำระเงิน",
+        "guide": "app-resume"
+      },
+      {
+        "question": "เรซูเม่ภาษาอังกฤษเขียนอย่างไร?",
+        "answer": "เรียงประสบการณ์จากล่าสุด ใช้คำกริยาและตัวเลขแสดงผลงาน ความยาว 1–2 หน้า และใช้หัวข้อมาตรฐานภาษาอังกฤษ",
+        "guide": "resume-phasa-angkrit"
+      },
+      {
+        "question": "บันทึกเรซูเม่เป็น PDF บน iPhone อย่างไร?",
+        "answer": "ใน CV Builder เปิด Preview PDF ตรวจความเรียบร้อย แล้วแตะ Download PDF เพื่อบันทึกในแอปไฟล์หรือส่งอีเมล",
+        "guide": "resume-pdf-iphone"
+      },
+      {
+        "question": "เขียน Cover Letter ในแอปได้ไหม?",
+        "answer": "ได้ CV Builder มีตัวเขียน Cover Letter สไตล์เดียวกับเรซูเม่ และส่งออกเป็น PDF ได้",
+        "guide": "cover-letter"
+      },
+      {
+        "question": "ใช้สมัครงานบริษัทต่างชาติได้ไหม?",
+        "answer": "ได้ ทำเรซูเม่และ Cover Letter ภาษาอังกฤษ และบันทึกหลายฉบับสำหรับแต่ละบริษัท",
+        "guide": "resume-borisat-tangchat"
+      },
+      {
+        "question": "CV กับ Resume ต่างกันอย่างไร?",
+        "answer": "ในสหรัฐฯ Resume คือเอกสาร 1–2 หน้า ส่วน CV คือประวัติวิชาการแบบละเอียด ในอังกฤษและยุโรป CV หมายถึงเอกสารสมัครงานทั่วไป",
+        "guide": "cv-resume-tangkan"
+      },
+      {
+        "question": "ควรใส่รูปในเรซูเม่ไหม?",
+        "answer": "บริษัทไทยมักนิยมให้ใส่รูป แต่ถ้าสมัครงานในสหรัฐฯ หรืออังกฤษไม่ควรใส่ แอปมีเทมเพลตทั้งแบบมีและไม่มีรูป",
+        "guide": "resume-photo"
+      },
+      {
+        "question": "ข้อมูลของฉันเก็บไว้ที่ไหน?",
+        "answer": "ข้อมูลเรซูเม่เก็บไว้ในเครื่องของคุณ ผู้พัฒนาไม่ขายข้อมูลส่วนบุคคลของคุณ",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker - Resume Creator Pro",
+          "แอปทำเรซูเม่",
+          "CV Maker"
+        ],
+        "description": "แอปทำเรซูเม่และ CV ภาษาอังกฤษบน iPhone และ iPad เทมเพลตกว่า 100 แบบ Cover Letter และส่งออก PDF",
+        "inLanguage": "th",
+        "installUrl": "https://apps.apple.com/th/app/id1630645768",
+        "offers": {
+          "priceCurrency": "THB"
         },
-        {
-          "label": "การใช้งานบนมือถือ",
-          "primary": "iPhone และ iPad",
-          "secondary": "ทั่วไป",
-          "tertiary": "ขึ้นอยู่กับไฟล์"
-        },
-        {
-          "label": "ส่งออก PDF",
-          "primary": "มีให้",
-          "secondary": "ขึ้นอยู่กับโปรแกรม",
-          "tertiary": "ขึ้นอยู่กับแหล่งที่มา"
-        },
-        {
-          "label": "จดหมายสมัครงาน",
-          "primary": "มีให้",
-          "secondary": "แยกต่างหาก",
-          "tertiary": "แยกต่างหาก"
-        },
-        {
-          "label": "เหมาะที่สุดสำหรับ",
-          "primary": "สร้างเรซูเม่ครบชุดได้รวดเร็ว",
-          "secondary": "แก้ไขเอกสารที่มีอยู่",
-          "tertiary": "เริ่มจากเลย์เอาต์"
-        }
-      ]
+        "featureList": [
+          "เทมเพลตเรซูเม่กว่า 100 แบบ",
+          "กรอกข้อมูลทีละขั้นตอน",
+          "ส่งออก PDF ในแตะเดียว",
+          "Cover Letter",
+          "รูปถ่ายและลายเซ็น",
+          "ลิงก์และ QR code",
+          "บันทึกได้หลายฉบับ",
+          "ข้อมูลเก็บในเครื่อง"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "แอปทำเรซูเม่ภาษาอังกฤษสำหรับ iPhone และ iPad พร้อมคู่มือเขียนเรซูเม่ฟรี"
+      }
     }
   }
 }

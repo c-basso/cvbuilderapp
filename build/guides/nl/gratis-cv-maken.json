@@ -1,0 +1,69 @@
+{
+  "priority": 7,
+  "keyword": "gratis cv maken",
+  "eyebrow": "Prijs",
+  "nav_label": "Gratis cv maken",
+  "cluster": "main",
+  "title": "Gratis cv maken: wat kan echt gratis en waar betaal je voor?",
+  "h1": "Gratis een cv maken: de eerlijke opties",
+  "description": "Welke manieren om een cv te maken zijn echt gratis (Word, Google Docs, Europass) en waar betaal je voor bij cv-apps en online builders? Een eerlijk overzicht.",
+  "card_summary": "Echt gratis opties versus apps met premium.",
+  "lede": "Veel “gratis” cv-makers vragen pas geld bij het downloaden. Hier zie je wat echt gratis is en wat niet.",
+  "tldr": [
+    "Echt gratis: Word, Google Docs, Pages, Europass.",
+    "Apps en online builders: vaak gratis proberen, betalen voor export.",
+    "Check de prijs vóór je begint."
+  ],
+  "sections": [
+    {
+      "id": "gratis",
+      "heading": "Echt gratis",
+      "html": "<ul><li><b>Google Docs / Pages</b>: gratis sjablonen, zelf opmaken.</li><li><b>Word</b>: sjablonen, als je al een licentie hebt.</li><li><b>Europass</b>: gratis Europees format van de EU.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "betaald",
+      "heading": "Freemium-apps",
+      "html": "<p>Apps nemen je de opmaak uit handen en werken prettig op de telefoon. De meeste rekenen voor PDF-export of premiumsjablonen. Kijk vooraf naar de prijs en de proefperiode.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Wat is gratis in CV Builder?",
+    "intro": "Downloaden, invullen en sjablonen bekijken is gratis. Voor PDF-export en alle sjablonen heb je premium nodig, met een gratis proefperiode.",
+    "outro": "Premium is een abonnement of eenmalige aankoop. De prijs zie je in de app voordat je betaalt; opzeggen kan via je Apple ID.",
+    "items": [
+      {
+        "name": "Gratis downloaden",
+        "text": "Uit de App Store."
+      },
+      {
+        "name": "Cv invullen",
+        "text": "Probeer de editor."
+      },
+      {
+        "name": "Proefperiode",
+        "text": "Om te exporteren."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "CV maken op de iPhone: overzicht met meer dan 100 cv-sjablonen en PDF-voorbeeldknoppen"
+  },
+  "faq": [
+    {
+      "question": "Is CV Builder gratis?",
+      "answer": "Downloaden en proberen is gratis; PDF-export en alle sjablonen horen bij premium."
+    },
+    {
+      "question": "Hoe zeg ik een proefabonnement op?",
+      "answer": "Via Instellingen → je naam → Abonnementen op je iPhone."
+    }
+  ],
+  "related": [
+    "cv-app",
+    "europass-cv",
+    "cv-maken-op-telefoon"
+  ]
+}

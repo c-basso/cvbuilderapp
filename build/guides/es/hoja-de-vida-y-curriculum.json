@@ -1,0 +1,83 @@
+{
+  "priority": 14,
+  "en": "cv-vs-resume",
+  "keyword": "diferencia entre hoja de vida y currículum",
+  "eyebrow": "Explicación",
+  "nav_label": "Hoja de vida, CV y resume",
+  "cluster": "more",
+  "title": "Hoja de vida, currículum y resume: ¿cuál es la diferencia?",
+  "h1": "Hoja de vida, currículum vitae y resume: diferencias",
+  "description": "Diferencias entre hoja de vida, currículum vitae (CV) y resume: extensión, contenido y qué término se usa en España, México, Colombia y EE. UU.",
+  "card_summary": "Extensión, uso y diferencias por país, y cuál necesitas tú.",
+  "lede": "En Colombia se dice «hoja de vida», en España y México «currículum» o «CV», y en EE. UU. «resume». En la práctica suelen ser el mismo documento, pero hay matices importantes según el país.",
+  "tldr": [
+    "Hoja de vida (Colombia, Venezuela, Ecuador) = currículum = CV.",
+    "En EE. UU. y Canadá, resume es el documento corto para empleo; CV es el académico extenso.",
+    "Un CV académico incluye publicaciones, investigación, docencia y congresos.",
+    "Guíate por el término de la oferta y el país."
+  ],
+  "sections": [
+    {
+      "id": "comparativa",
+      "heading": "Comparativa rápida",
+      "html": "<table><thead><tr><th></th><th>Currículum / hoja de vida / resume</th><th>CV académico</th></tr></thead><tbody>\n<tr><td>Extensión</td><td>1–2 páginas</td><td>Sin límite</td></tr>\n<tr><td>Objetivo</td><td>Conseguir una entrevista</td><td>Registro completo de trayectoria académica</td></tr>\n<tr><td>¿Se adapta?</td><td>A cada oferta</td><td>Rara vez</td></tr>\n<tr><td>Contenido</td><td>Perfil, experiencia, habilidades, educación</td><td>+ publicaciones, investigación, docencia, becas</td></tr>\n<tr><td>Uso</td><td>Empleo en general</td><td>Universidad, investigación, medicina</td></tr>\n</tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "por-pais",
+      "heading": "Qué término se usa en cada país",
+      "html": "<ul><li><b>España:</b> currículum o CV.</li><li><b>México, Argentina, Chile:</b> currículum o CV.</li><li><b>Colombia, Venezuela, Ecuador:</b> hoja de vida.</li><li><b>EE. UU. y Canadá:</b> resume (empleo) y CV (académico).</li><li><b>Reino Unido y Europa:</b> CV para todo.</li></ul>"
+    },
+    {
+      "id": "cual-enviar",
+      "heading": "¿Cuál envío?",
+      "html": "<p>Sigue la oferta: si una universidad de EE. UU. pide CV, envía la versión académica completa. En el resto de casos, un currículum adaptado de 1–2 páginas es lo correcto.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Currículum y CV en CV Builder",
+    "intro": "En la misma app puedes mantener un currículum breve y un CV extenso.",
+    "items": [
+      {
+        "name": "Crea un documento para cada uso",
+        "text": "Currículum breve y CV académico, uno al lado del otro."
+      },
+      {
+        "name": "Usa «Secciones personalizadas»",
+        "text": "Publicaciones, Investigación, Docencia, Congresos."
+      },
+      {
+        "name": "Elige una plantilla adecuada",
+        "text": "Para el CV académico, una clásica."
+      },
+      {
+        "name": "Descarga cada uno en PDF",
+        "text": "Con nombres claros: Nombre-CV.pdf y Nombre-Resume.pdf."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/es/screenshot-4.webp",
+    "alt": "Secciones adicionales del currículum: habilidades, enlaces y códigos QR, idiomas, certificaciones, referencias y secciones personalizadas"
+  },
+  "faq": [
+    {
+      "question": "¿Hoja de vida y currículum son lo mismo?",
+      "answer": "Sí, en la práctica. «Hoja de vida» se usa en Colombia y otros países andinos; «currículum» o «CV» en España, México y el resto."
+    },
+    {
+      "question": "¿Qué es un resume?",
+      "answer": "El término de EE. UU. y Canadá para un currículum breve de 1–2 páginas orientado a un empleo concreto."
+    },
+    {
+      "question": "¿Puedo tener CV y resume en la misma app?",
+      "answer": "Sí. CV Builder guarda varios documentos y permite secciones personalizadas."
+    }
+  ],
+  "related": [
+    "como-hacer-un-curriculum",
+    "curriculum-con-foto",
+    "crear-curriculum-gratis"
+  ]
+}

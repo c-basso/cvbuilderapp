@@ -1,0 +1,75 @@
+{
+  "priority": 12,
+  "en": "ats-friendly-resume",
+  "keyword": "cv ats",
+  "eyebrow": "ATS",
+  "nav_label": "CV pod ATS",
+  "cluster": "more",
+  "title": "CV pod ATS: jak przejść przez system rekrutacyjny",
+  "h1": "Jak przygotować CV przyjazne systemom ATS",
+  "description": "Jak działa ATS i jak przez niego przejść: lista kontrolna formatowania, słów kluczowych i typu pliku dla CV przyjaznego systemom rekrutacyjnym.",
+  "card_summary": "Jak czyta ATS i lista kontrolna formatowania.",
+  "lede": "Zanim CV przeczyta człowiek, często robi to program. Zadbaj, by poprawnie odczytał Twoje dane.",
+  "tldr": [
+    "Standardowe nagłówki: Doświadczenie, Wykształcenie, Umiejętności.",
+    "PDF z prawdziwym tekstem lub Word.",
+    "Słowa kluczowe z ogłoszenia.",
+    "Bez tabel i tekstu w grafikach."
+  ],
+  "sections": [
+    {
+      "id": "lista",
+      "heading": "Lista kontrolna",
+      "html": "<ul><li>Jedna kolumna.</li><li>Standardowa czcionka.</li><li>Spójny zapis dat (01.2023 – obecnie).</li><li>Skróty z rozwinięciem: SEO (pozycjonowanie).</li><li>Nazwa pliku: Imie-Nazwisko-CV.pdf.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "mity",
+      "heading": "Mity",
+      "html": "<p>Ukrywanie słów kluczowych białą czcionką wychodzi na jaw, gdy CV czyta rekruter. Używaj ich po prostu w opisie doświadczenia.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV przyjazne ATS w CV Builder",
+    "intro": "Wybierz prosty szablon — PDF zawiera prawdziwy tekst, który ATS potrafi odczytać.",
+    "outro": "Eksport do PDF jest w planie premium (z darmowym okresem próbnym). Żadna aplikacja nie gwarantuje przejścia przez konkretny ATS.",
+    "items": [
+      {
+        "name": "Prosty szablon",
+        "text": "Jedna kolumna."
+      },
+      {
+        "name": "Standardowe sekcje",
+        "text": "Wyraźne nagłówki."
+      },
+      {
+        "name": "Słowa kluczowe",
+        "text": "Z ogłoszenia."
+      },
+      {
+        "name": "Pobierz PDF",
+        "text": "Z prawdziwym tekstem."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Gotowe CV ze zdjęciem, doświadczeniem zawodowym, umiejętnościami i kodem QR w aplikacji CV Builder"
+  },
+  "faq": [
+    {
+      "question": "Czy ATS czyta PDF?",
+      "answer": "PDF z prawdziwym tekstem zwykle tak. Jeśli ogłoszenie wymaga Worda, wyślij Worda."
+    },
+    {
+      "question": "Czy zdjęcie przeszkadza ATS?",
+      "answer": "System go nie odczyta; zdjęcie zajmuje tylko miejsce."
+    }
+  ],
+  "related": [
+    "dopasowanie-cv-do-oferty",
+    "wzory-cv",
+    "cv-pdf-iphone"
+  ]
+}

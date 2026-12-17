@@ -1,0 +1,79 @@
+{
+  "priority": 8,
+  "keyword": "ingilizce cv",
+  "eyebrow": "İngilizce",
+  "nav_label": "İngilizce CV",
+  "cluster": "more",
+  "title": "İngilizce CV Nasıl Hazırlanır? Başlıklar, Kalıplar ve Örnekler",
+  "h1": "İngilizce CV hazırlama rehberi",
+  "description": "Yabancı şirket veya yurt dışı başvurusu için İngilizce CV: bölüm başlıkları, başarı fiilleri, tarih ve eğitim yazımı ile CV ve resume farkı.",
+  "card_summary": "Bölüm başlıkları, fiiller ve tarih formatı.",
+  "lede": "Türkiye’deki birçok ilan İngilizce CV istiyor. Kelime kelime çevirmeyin — standart başlık ve kalıpları kullanın.",
+  "tldr": [
+    "Başlıklar: Summary, Work Experience, Education, Skills, Languages.",
+    "Başarıları fiille başlatın: Led, Increased, Reduced.",
+    "Tarih: Jan 2023 – Present.",
+    "ABD/İngiltere için fotoğraf ve doğum tarihi yok."
+  ],
+  "sections": [
+    {
+      "id": "basliklar",
+      "heading": "Bölüm başlıkları",
+      "html": "<table><thead><tr><th>Türkçe</th><th>İngilizce</th></tr></thead><tbody><tr><td>Özet</td><td>Summary / Profile</td></tr><tr><td>İş deneyimi</td><td>Work Experience</td></tr><tr><td>Eğitim</td><td>Education</td></tr><tr><td>Beceriler</td><td>Skills</td></tr><tr><td>Yabancı diller</td><td>Languages</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "kaliplar",
+      "heading": "Örnek cümleler",
+      "html": "<ul><li><i>Increased online sales by 35% in one year.</i></li><li><i>Led a team of 5 developers.</i></li><li><i>Reduced delivery time by 2 days.</i></li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "egitim",
+      "heading": "Eğitim İngilizcede",
+      "html": "<p>Lisans — <i>Bachelor’s degree</i>, yüksek lisans — <i>Master’s degree</i>, önlisans — <i>Associate degree</i>, lise — <i>High school</i>.</p>"
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder ile İngilizce CV",
+    "intro": "Uygulama dilini İngilizceye alarak standart İngilizce başlıklarla ayrı bir CV sürümü hazırlayabilirsiniz.",
+    "outro": "PDF dışa aktarma premium plandadır (ücretsiz deneme süresiyle).",
+    "items": [
+      {
+        "name": "Yeni CV",
+        "text": "Veya Türkçe sürümün kopyası."
+      },
+      {
+        "name": "İngilizce metin",
+        "text": "Fiiller ve rakamlar."
+      },
+      {
+        "name": "Şablon",
+        "text": "Sade, tek sütun."
+      },
+      {
+        "name": "PDF’i indirin",
+        "text": "Hazır."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV Builder uygulamasında fotoğraf, iş deneyimi, beceriler ve QR kod içeren hazır özgeçmiş"
+  },
+  "faq": [
+    {
+      "question": "CV mi resume mi?",
+      "answer": "Avrupa ve İngiltere’de CV, ABD’de resume denir. Türkiye’deki yabancı şirketler için CV yeterlidir."
+    },
+    {
+      "question": "Türkçe ve İngilizce iki sürüm tutabilir miyim?",
+      "answer": "Evet, uygulamada birden fazla CV saklarsınız."
+    }
+  ],
+  "related": [
+    "cv-hazirlama-uygulamasi",
+    "cv-ozet-ornekleri",
+    "ats-uyumlu-cv"
+  ]
+}

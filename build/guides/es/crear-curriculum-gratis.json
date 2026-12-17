@@ -1,0 +1,88 @@
+{
+  "priority": 4,
+  "en": "cv-maker-app",
+  "keyword": "crear currículum gratis",
+  "eyebrow": "App",
+  "nav_label": "Crear currículum gratis",
+  "cluster": "main",
+  "title": "Crear currículum gratis en el móvil: qué incluir y cómo hacerlo",
+  "h1": "Crear un currículum gratis en el móvil: guía práctica",
+  "description": "Cómo crear tu currículum desde el móvil con un creador de CV: qué incluir en cada sección, cómo elegir diseño y cómo descargarlo en PDF. Descarga gratis.",
+  "card_summary": "Qué hace un creador de CV, qué debe incluir tu currículum y cómo tener el PDF hoy.",
+  "lede": "Un creador de currículum convierte lo que escribes en un documento con diseño profesional. Te contamos qué incluir, cómo elegir el diseño y cómo llegar al PDF desde el móvil, sin pagar para empezar.",
+  "tldr": [
+    "Un creador de CV separa el contenido del diseño: cambias de plantilla sin reescribir.",
+    "Secciones básicas: contacto, perfil, experiencia, educación, habilidades.",
+    "1–2 páginas; en PDF.",
+    "Muchas apps son gratis para descargar y probar; revisa qué incluye la versión gratuita."
+  ],
+  "sections": [
+    {
+      "id": "que-hace",
+      "heading": "¿Qué hace un creador de currículum?",
+      "html": "<p>En lugar de pelearte con una plantilla de Word, rellenas campos —puesto, empresa, fechas, logros— y la app los coloca en un diseño profesional. Si cambias de plantilla, el texto se adapta al instante. Al final, exportas un PDF.</p>",
+      "cta_after": true
+    },
+    {
+      "id": "que-incluir",
+      "heading": "Qué incluir en tu currículum",
+      "html": "<table><thead><tr><th>Sección</th><th>Qué escribir</th></tr></thead><tbody>\n<tr><td>Datos de contacto</td><td>Nombre, teléfono, correo, ciudad, LinkedIn. Foto según el país: <a href=\"/es/guias/curriculum-con-foto/\">currículum con foto</a>.</td></tr>\n<tr><td>Perfil profesional</td><td>2–4 frases: <a href=\"/es/guias/perfil-profesional-curriculum/\">ejemplos</a>.</td></tr>\n<tr><td>Experiencia laboral</td><td>Del más reciente al más antiguo; logros, no tareas.</td></tr>\n<tr><td>Educación</td><td>Título, centro, año.</td></tr>\n<tr><td>Habilidades</td><td>6–10 sacadas de la oferta.</td></tr>\n<tr><td>Idiomas</td><td>Nivel (A2–C2 o nativo).</td></tr>\n<tr><td>Certificaciones</td><td>Nombre, entidad, año.</td></tr>\n</tbody></table>"
+    },
+    {
+      "id": "diseno",
+      "heading": "Cómo elegir el diseño",
+      "html": "<ul><li><b>Banca, derecho, administración pública:</b> clásico, una columna.</li><li><b>Tecnología, marketing:</b> moderno, con un color de acento.</li><li><b>Diseño y medios:</b> más creativo, con enlace o QR al portafolio.</li></ul><p>Más en <a href=\"/es/guias/plantillas-de-curriculum/\">cómo elegir plantilla</a>.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Crea tu currículum con CV Builder",
+    "intro": "CV Builder es un creador de currículum para iPhone y iPad, gratis para descargar.",
+    "outro": "Incluye prueba gratuita; el acceso completo es con suscripción o pago único de por vida. Los precios se muestran en la app antes de pagar.",
+    "items": [
+      {
+        "name": "Instala CV Builder",
+        "text": "Descarga gratuita desde el App Store."
+      },
+      {
+        "name": "Introduce tus datos",
+        "text": "Introducción, Sobre mí, Foto, Contactos, Educación y Experiencia laboral."
+      },
+      {
+        "name": "Añade detalles",
+        "text": "Habilidades, Idiomas, Certificaciones, Referencias, Enlaces y códigos QR."
+      },
+      {
+        "name": "Elige entre 100+ plantillas",
+        "text": "Con «Vista previa PDF» ves tu contenido real."
+      },
+      {
+        "name": "Descarga el PDF",
+        "text": "Envíalo o imprímelo."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/es/screenshot-2.webp",
+    "alt": "Currículum terminado con foto, experiencia laboral, habilidades y código QR creado con la app CV Builder"
+  },
+  "faq": [
+    {
+      "question": "¿Se puede crear un currículum gratis?",
+      "answer": "CV Builder se descarga gratis y tiene prueba gratuita. El acceso completo requiere suscripción o un pago único; verás el precio antes de pagar."
+    },
+    {
+      "question": "¿Puedo hacer el currículum desde el móvil?",
+      "answer": "Sí. Un creador de CV te guía por secciones y exporta el PDF directamente desde el iPhone o iPad."
+    },
+    {
+      "question": "¿Puedo añadir foto al currículum en la app?",
+      "answer": "Sí, CV Builder tiene una sección «Foto» y permite añadir firma."
+    }
+  ],
+  "related": [
+    "como-hacer-un-curriculum",
+    "curriculum-con-foto",
+    "app-para-hacer-curriculum"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "priority": 13,
+  "en": "ats-friendly-resume",
+  "keyword": "ATS レジュメ",
+  "eyebrow": "オンライン応募",
+  "nav_label": "ATS対応レジュメ",
+  "cluster": "more",
+  "title": "ATS対応の英文レジュメの作り方：書式とキーワード",
+  "h1": "ATS（採用管理システム）に強いレジュメの作り方",
+  "description": "ATS（応募者追跡システム）がレジュメをどう読むか、読み取られやすい書式、求人票のキーワードの使い方、送信前チェックリストを解説。",
+  "card_summary": "採用管理システムに正しく読まれる書式とキーワードのコツ。",
+  "lede": "外資系や大企業の多くはATS（Applicant Tracking System）で応募を管理しています。レジュメの文字を抽出し、キーワードで検索するため、読み取りやすさと単語選びが重要です。",
+  "tldr": [
+    "テキストのPDF（指定があれば.docx）で提出。",
+    "見出しは標準的な英語：Summary、Work Experience、Education、Skills。",
+    "求人票の単語をそのまま使う。",
+    "重要情報を画像やテキストボックスだけに入れない。"
+  ],
+  "sections": [
+    {
+      "id": "shikumi",
+      "heading": "ATSの仕組み",
+      "html": "<p>ATSはファイルをテキスト化し、見出しで項目を判別して職種・期間・スキル・学歴を保存します。採用担当者は「Salesforce」AND「account manager」のように検索します。読み取れない書式や独自の見出しは検索から漏れる原因になります。</p>",
+      "cta_after": true
+    },
+    {
+      "id": "rules",
+      "heading": "書式のルール",
+      "html": "<ul><li>標準フォント、画像ではない文字。</li><li>一般的な見出し名。</li><li>日付の書式を統一：<i>Jun 2021 – Mar 2024</i>。</li><li>シンプルな箇条書き。</li><li>大手の応募フォームには1カラムが安全。</li></ul>"
+    },
+    {
+      "id": "check",
+      "heading": "送信前チェックリスト",
+      "html": "<ul><li>☐ PDFの文字を選択できるか</li><li>☐ 見出しは標準的か</li><li>☐ 求人の職種名が1回以上入っているか</li><li>☐ 主要スキル5つが入っているか</li><li>☐ ファイル名：Firstname-Lastname-Resume.pdf</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV BuilderでATS対応レジュメを作る",
+    "intro": "CV Builderはテキスト入りのPDFを出力し、見出しも標準的な英語なので読み取られやすい構成です。",
+    "outro": "職種ごとに版を分けましょう：<a href=\"/jp/guides/resume-ouboshaki-betsu/\">応募先に合わせる方法</a>。",
+    "items": [
+      {
+        "name": "標準項目を入力",
+        "text": "Summary、Work Experience、Education、Skills。"
+      },
+      {
+        "name": "キーワードを反映",
+        "text": "Skillsと職歴の箇条書きに。"
+      },
+      {
+        "name": "シンプルなテンプレート",
+        "text": "1カラムが最も安全。"
+      },
+      {
+        "name": "PDFで確認",
+        "text": "文字を選択できるかテスト。"
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4.webp",
+    "alt": "レジュメの追加項目：Skills、Links & QR codes、Languages、Certifications、References、Custom Sections"
+  },
+  "faq": [
+    {
+      "question": "ATSとは？",
+      "answer": "企業が応募書類を管理・検索するシステムです。"
+    },
+    {
+      "question": "PDFはATSで読めますか？",
+      "answer": "テキストのPDFであれば多くのATSが読み取れます。Word指定があれば.docxで。"
+    },
+    {
+      "question": "2カラムはNG？",
+      "answer": "読める場合も多いですが、1カラムが最も確実です。"
+    }
+  ],
+  "related": [
+    "resume-ouboshaki-betsu",
+    "resume-template",
+    "resume-pdf-iphone"
+  ]
+}

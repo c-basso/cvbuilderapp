@@ -1,0 +1,79 @@
+{
+  "priority": 2,
+  "en": "how-to-make-a-resume-on-iphone",
+  "keyword": "telefondan cv hazırlama",
+  "eyebrow": "iPhone",
+  "nav_label": "Telefondan CV",
+  "cluster": "main",
+  "title": "Telefondan CV Hazırlama (iPhone): Adım Adım",
+  "h1": "iPhone’da CV nasıl hazırlanır",
+  "description": "Bilgisayarsız telefondan CV hazırlama: hangi uygulamalar işe yarar, iPhone’da CV adım adım nasıl oluşturulur ve işverene PDF olarak nasıl gönderilir.",
+  "card_summary": "Bilgisayarsız, 15–30 dakikada profesyonel CV.",
+  "lede": "Yanınızda dizüstü bilgisayar yok mu? Doğru uygulamayla iPhone’da da profesyonel bir CV hazırlayabilirsiniz.",
+  "tldr": [
+    "Metin editörü yerine CV uygulaması kullanın.",
+    "Bölüm bölüm doldurun.",
+    "Sade bir şablon seçin.",
+    "PDF alın ve e-postayla ya da portaldan gönderin."
+  ],
+  "sections": [
+    {
+      "id": "secenekler",
+      "heading": "Seçenekleriniz",
+      "html": "<ul><li><b>Pages veya Word</b>: olur ama küçük ekranda biçimlendirme zor.</li><li><b>Safari’de CV siteleri</b>: telefonda genelde yavaş.</li><li><b>CV uygulaması</b>: küçük ekran için tasarlanmış, biçimlendirme otomatik.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "hazirlik",
+      "heading": "Önceden hazırlayın",
+      "html": "<ul><li>İş ve okul tarihleri.</li><li>Her iş için 2–3 başarı.</li><li>Güncel bir vesikalık (isteğe bağlı).</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder’da adım adım",
+    "intro": "CV Builder, iPhone’da CV hazırlamak için tasarlandı ve Türkçe kullanılabilir.",
+    "outro": "PDF dışa aktarma premium plandadır (ücretsiz deneme süresiyle). Koşulları uygulamada kontrol edin.",
+    "items": [
+      {
+        "name": "Uygulamayı indirin",
+        "text": "App Store’da ücretsiz."
+      },
+      {
+        "name": "Bilgileri girin",
+        "text": "Giriş, özet, fotoğraf, iletişim, eğitim, deneyim."
+      },
+      {
+        "name": "Ek bölümler",
+        "text": "Beceriler, diller, sertifikalar, QR kod."
+      },
+      {
+        "name": "Şablon ve PDF",
+        "text": "Tasarım seçin, PDF’i indirin."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Giriş, özet, fotoğraf, iletişim, eğitim ve iş deneyimi bölümleriyle kolay CV düzenleyicisi"
+  },
+  "faq": [
+    {
+      "question": "Android’de çalışır mı?",
+      "answer": "Hayır, CV Builder yalnızca iPhone ve iPad içindir."
+    },
+    {
+      "question": "Ne kadar sürer?",
+      "answer": "Bilgiler hazırsa 15–30 dakika."
+    },
+    {
+      "question": "Sonradan düzenleyebilir miyim?",
+      "answer": "Evet, CV kayıtlı kalır ve istediğiniz zaman düzenlersiniz."
+    }
+  ],
+  "related": [
+    "cv-pdf-iphone",
+    "cv-hazirlama-uygulamasi",
+    "cv-nasil-hazirlanir"
+  ]
+}

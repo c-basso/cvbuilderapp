@@ -1,0 +1,88 @@
+{
+  "priority": 11,
+  "en": "resume-templates",
+  "keyword": "modèle de CV",
+  "eyebrow": "Modèles",
+  "nav_label": "Modèle de CV",
+  "cluster": "more",
+  "title": "Modèle de CV : comment choisir le bon (100+ modèles)",
+  "h1": "Comment choisir un modèle de CV",
+  "description": "Quel modèle de CV choisir selon votre secteur, votre niveau et votre mode de candidature ? Erreurs de mise en page et 100+ modèles à prévisualiser.",
+  "card_summary": "Choisissez un modèle selon secteur, niveau et mode de candidature, en 3 décisions.",
+  "lede": "Le bon modèle rend votre parcours lisible d’un coup d’œil ; le mauvais le noie. Prenez trois décisions — secteur, niveau, canal — et le choix devient évident.",
+  "tldr": [
+    "Secteurs traditionnels → modèle classique, une colonne.",
+    "Numérique, marketing, créatif → modèle moderne avec couleur d’accent.",
+    "Candidature en ligne → mise en page simple et titres standard.",
+    "Prévisualisez toujours avec vos données avant d’exporter."
+  ],
+  "sections": [
+    {
+      "id": "secteur",
+      "heading": "Décision 1 : votre secteur",
+      "html": "<table><thead><tr><th>Secteur</th><th>Style</th></tr></thead><tbody><tr><td>Banque, droit, fonction publique, santé</td><td>Classique, une colonne, noir ou bleu marine</td></tr><tr><td>Numérique, produit, marketing</td><td>Moderne, deux colonnes, une couleur d’accent</td></tr><tr><td>Design, communication, médias</td><td>Plus audacieux, photo, lien ou QR code vers le portfolio</td></tr><tr><td>Commerce, hôtellerie, métiers manuels</td><td>Simple et clair, compétences bien visibles</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "niveau",
+      "heading": "Décision 2 : votre niveau",
+      "html": "<ul><li><b>Étudiant :</b> formation en haut, place pour les projets.</li><li><b>Confirmé :</b> expérience d’abord, accroche mise en avant.</li><li><b>Cadre dirigeant :</b> plus d’air, réalisations clés en évidence, deux pages possibles.</li></ul>"
+    },
+    {
+      "id": "canal",
+      "heading": "Décision 3 : votre mode de candidature",
+      "html": "<p>Sur les portails des grandes entreprises, privilégiez des titres standard (« Expérience », « Formation », « Compétences ») et du vrai texte : voir <a href=\"/fr/guides/cv-ats/\">CV ATS</a>. En envoi direct au recruteur, vous pouvez oser davantage.</p>"
+    },
+    {
+      "id": "erreurs",
+      "heading": "Erreurs de mise en page",
+      "html": "<ul><li>Jauges et étoiles de compétences sans valeur réelle.</li><li>Plus de deux polices ou trois couleurs.</li><li>Police minuscule pour tout faire tenir : coupez plutôt.</li><li>Choisir le modèle avant d’avoir écrit le contenu.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Prévisualisez 100+ modèles avec vos données dans CV Builder",
+    "intro": "Dans CV Builder, les modèles sont séparés du contenu : changez de design sans rien retaper.",
+    "items": [
+      {
+        "name": "Écrivez d’abord le contenu",
+        "text": "Remplissez les rubriques guidées."
+      },
+      {
+        "name": "Ouvrez la galerie de modèles",
+        "text": "Plus de 100 modèles de CV."
+      },
+      {
+        "name": "Touchez « Aperçu PDF »",
+        "text": "Votre contenu dans chaque design."
+      },
+      {
+        "name": "Choisissez et exportez",
+        "text": "« Télécharger PDF » quand c’est parfait."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/fr/screenshot-1.webp",
+    "alt": "Application pour faire un CV sur iPhone : galerie de plus de 100 modèles de CV avec boutons Aperçu PDF"
+  },
+  "faq": [
+    {
+      "question": "Quel est le meilleur modèle de CV ?",
+      "answer": "Celui qui correspond à votre secteur et fait ressortir vos réalisations : classique pour les secteurs traditionnels, moderne pour le numérique et le créatif."
+    },
+    {
+      "question": "Combien de modèles propose CV Builder ?",
+      "answer": "Plus de 100 modèles de CV, du minimaliste au corporate classique."
+    },
+    {
+      "question": "Peut-on changer de modèle après coup ?",
+      "answer": "Oui, le contenu est stocké à part : changez de design quand vous voulez."
+    }
+  ],
+  "related": [
+    "cv-ats",
+    "application-cv",
+    "cv-avec-photo"
+  ]
+}

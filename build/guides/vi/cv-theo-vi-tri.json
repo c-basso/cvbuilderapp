@@ -1,0 +1,71 @@
+{
+  "priority": 14,
+  "en": "tailor-resume-to-job-description",
+  "keyword": "chỉnh cv theo vị trí ứng tuyển",
+  "eyebrow": "Viết CV",
+  "nav_label": "CV theo vị trí",
+  "cluster": "more",
+  "title": "Chỉnh CV theo vị trí ứng tuyển trong 5 bước",
+  "h1": "Cách điều chỉnh CV cho từng tin tuyển dụng",
+  "description": "Chỉnh CV theo vị trí ứng tuyển trong 5 bước: lấy từ khóa từ tin tuyển dụng, viết lại phần tóm tắt, sắp xếp thành tích và lưu bản CV riêng cho từng công ty.",
+  "card_summary": "Từ từ khóa đến bản CV riêng cho từng công ty.",
+  "lede": "Gửi một CV cho mọi nơi đồng nghĩa ít lời mời phỏng vấn hơn. Chỉ cần 10 phút để điều chỉnh theo vị trí.",
+  "tldr": [
+    "Lấy 5–10 từ khóa từ tin tuyển dụng.",
+    "Điều chỉnh Summary.",
+    "Đưa thành tích liên quan lên đầu.",
+    "Lưu bản riêng cho từng công ty."
+  ],
+  "sections": [
+    {
+      "id": "buoc",
+      "heading": "5 bước",
+      "html": "<ol><li>Đánh dấu yêu cầu và từ khóa trong tin tuyển dụng.</li><li>Xem CV còn thiếu từ nào.</li><li>Viết lại phần tóm tắt.</li><li>Sắp xếp lại thành tích ở mỗi công việc.</li><li>Cập nhật kỹ năng.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "trung-thuc",
+      "heading": "Luôn trung thực",
+      "html": "<p>Đừng thêm kinh nghiệm bạn không có. Mục tiêu là dùng đúng từ ngữ nhà tuyển dụng dùng.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Quản lý nhiều bản CV trong CV Builder",
+    "intro": "Lưu nhiều CV và điều chỉnh Summary, Skills theo từng tin mà không mất bản gốc.",
+    "outro": "Xuất PDF thuộc gói premium (có dùng thử miễn phí).",
+    "items": [
+      {
+        "name": "Bản mới",
+        "text": "Đặt tên theo công ty."
+      },
+      {
+        "name": "Summary và Skills",
+        "text": "Thêm từ khóa."
+      },
+      {
+        "name": "Download PDF",
+        "text": "Rồi ứng tuyển."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Trình chỉnh sửa CV với các mục Intro, Summary, Photo, Contacts, Education, Work Experience"
+  },
+  "faq": [
+    {
+      "question": "Mỗi lần ứng tuyển đều phải sửa CV?",
+      "answer": "Ít nhất nên chỉnh Summary và Skills."
+    },
+    {
+      "question": "Nhồi nhiều từ khóa có sao không?",
+      "answer": "Có. Hãy lồng vào câu văn, đừng liệt kê."
+    }
+  ],
+  "related": [
+    "cv-ats",
+    "muc-tieu-nghe-nghiep",
+    "thu-xin-viec"
+  ]
+}

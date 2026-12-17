@@ -1,0 +1,79 @@
+{
+  "priority": 4,
+  "en": "cv-maker-app",
+  "keyword": "kreator cv",
+  "eyebrow": "Aplikacje",
+  "nav_label": "Kreator CV",
+  "cluster": "main",
+  "title": "Kreator CV na iPhone: profesjonalne CV w kilka minut",
+  "h1": "Kreator CV: CV bez walki z formatowaniem",
+  "description": "Czym jest kreator CV, dla kogo się sprawdza, co jest w nim darmowe, a za co się płaci, i jak w kwadrans zrobić nim profesjonalne CV na iPhonie lub iPadzie.",
+  "card_summary": "Jak działa kreator CV i co jest w nim płatne.",
+  "lede": "Kreator CV układa Twoją treść w estetyczny dokument. Ty skupiasz się na tym, co piszesz, a aplikacja na tym, jak to wygląda.",
+  "tldr": [
+    "Wypełniasz sekcje, formatowanie jest automatyczne.",
+    "Zmiana szablonu bez ponownego wpisywania.",
+    "Eksport do PDF.",
+    "Darmowe pobranie, eksport zwykle płatny."
+  ],
+  "sections": [
+    {
+      "id": "co",
+      "heading": "Co robi kreator CV?",
+      "html": "<ul><li>Prowadzi przez wszystkie standardowe sekcje.</li><li>Stosuje szablony ze spójnymi marginesami i czcionkami.</li><li>Tworzy PDF, który wszędzie wygląda tak samo.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "darmowy",
+      "heading": "Darmowy kreator CV — czy istnieje?",
+      "html": "<p>Całkowicie darmowe są edytory tekstu (Google Docs, Pages) i np. Europass. Kreatory i aplikacje zwykle pozwalają wypróbować edytor za darmo, a płatny jest eksport lub część szablonów.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Jak działa CV Builder",
+    "intro": "W polskim App Store aplikacja nazywa się „CV Maker - Resume Creator Pro”. Interfejs jest po angielsku.",
+    "outro": "Pobranie i edytor są darmowe; eksport do PDF i wszystkie szablony wymagają premium (z darmowym okresem próbnym).",
+    "items": [
+      {
+        "name": "Wypełnij sekcje",
+        "text": "Krok po kroku."
+      },
+      {
+        "name": "Wybierz szablon",
+        "text": "Ponad 100."
+      },
+      {
+        "name": "Zdjęcie i kod QR",
+        "text": "Opcjonalnie."
+      },
+      {
+        "name": "Pobierz PDF",
+        "text": "Jednym stuknięciem."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Gotowe CV ze zdjęciem, doświadczeniem zawodowym, umiejętnościami i kodem QR w aplikacji CV Builder"
+  },
+  "faq": [
+    {
+      "question": "CV Maker czy CV Builder?",
+      "answer": "To ta sama aplikacja: w polskim App Store widnieje jako „CV Maker - Resume Creator Pro”."
+    },
+    {
+      "question": "Czy działa na iPadzie?",
+      "answer": "Tak, na iPhonie i iPadzie."
+    },
+    {
+      "question": "Jak anulować okres próbny?",
+      "answer": "W Ustawieniach iPhone’a → Twoje imię → Subskrypcje."
+    }
+  ],
+  "related": [
+    "aplikacja-do-cv",
+    "wzory-cv",
+    "list-motywacyjny"
+  ]
+}

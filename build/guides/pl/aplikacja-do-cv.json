@@ -1,0 +1,71 @@
+{
+  "priority": 3,
+  "en": "best-resume-builder-app-for-iphone",
+  "keyword": "aplikacja do cv",
+  "eyebrow": "Aplikacje",
+  "nav_label": "Aplikacja do CV",
+  "cluster": "main",
+  "title": "Aplikacja do CV na iPhone: na co zwrócić uwagę?",
+  "h1": "Jak wybrać aplikację do CV na iPhone",
+  "description": "Jak wybrać aplikację do CV na iPhone: szablony, eksport PDF, list motywacyjny, język, prywatność i cena. Z listą kontrolną do porównania.",
+  "card_summary": "Lista kontrolna: szablony, PDF, język, prywatność, cena.",
+  "lede": "Aplikacji do CV jest dziesiątki. Ta lista kontrolna pomoże szybko wybrać tę, która pasuje do Twojego sposobu aplikowania.",
+  "tldr": [
+    "Dużo przejrzystych szablonów.",
+    "PDF z prawdziwym tekstem (czytelny dla ATS).",
+    "List motywacyjny w tym samym stylu.",
+    "Jasna cena przed płatnością."
+  ],
+  "sections": [
+    {
+      "id": "lista",
+      "heading": "Lista kontrolna",
+      "html": "<table><thead><tr><th>Kryterium</th><th>Dlaczego</th></tr></thead><tbody><tr><td>Szablony</td><td>Dopasowane do branży</td></tr><tr><td>Eksport PDF</td><td>Standard w rekrutacji</td></tr><tr><td>Własne sekcje</td><td>Np. klauzula RODO</td></tr><tr><td>Wiele wersji CV</td><td>Pod różne oferty</td></tr><tr><td>Prywatność</td><td>Gdzie są Twoje dane?</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "cena",
+      "heading": "Za darmo czy płatnie?",
+      "html": "<p>Większość aplikacji można pobrać za darmo, ale płaci się za eksport lub szablony premium. Sprawdź to przed pracą, żeby nie mieć niespodzianki po godzinie wpisywania.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Jak wypada CV Builder",
+    "intro": "CV Builder ma ponad 100 szablonów, edytor listu motywacyjnego, własne sekcje, wiele wersji CV i eksport do PDF. Dane zostają na urządzeniu. Interfejs jest po angielsku (brak wersji polskiej), ale treść CV wpisujesz po polsku.",
+    "outro": "Pełny dostęp to subskrypcja lub zakup jednorazowy; cena jest w aplikacji.",
+    "items": [
+      {
+        "name": "Pobierz za darmo",
+        "text": "Wypróbuj edytor."
+      },
+      {
+        "name": "Obejrzyj szablony",
+        "text": "Z własnymi danymi."
+      },
+      {
+        "name": "Okres próbny",
+        "text": "Eksport PDF i wszystkie szablony."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "Aplikacja do tworzenia CV na iPhone: galeria ponad 100 szablonów CV z przyciskami Preview PDF"
+  },
+  "faq": [
+    {
+      "question": "Czy CV Builder jest po polsku?",
+      "answer": "Interfejs jest po angielsku. Treść CV możesz wpisać po polsku; przed wysłaniem sprawdź nagłówki sekcji w podglądzie PDF."
+    },
+    {
+      "question": "Czy aplikacja jest lepsza od Worda?",
+      "answer": "Na telefonie tak: formatowanie odbywa się automatycznie."
+    }
+  ],
+  "related": [
+    "kreator-cv",
+    "cv-na-telefonie",
+    "cv-po-angielsku"
+  ]
+}

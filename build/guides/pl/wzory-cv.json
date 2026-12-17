@@ -1,0 +1,71 @@
+{
+  "priority": 11,
+  "en": "resume-templates",
+  "keyword": "wzory cv",
+  "eyebrow": "Szablony",
+  "nav_label": "Wzory i szablony CV",
+  "cluster": "more",
+  "title": "Wzory CV i szablony: jak wybrać projekt do branży",
+  "h1": "Wzory CV — jak wybrać szablon",
+  "description": "Jaki wzór CV wybrać? Klasyczny, nowoczesny czy kreatywny szablon według branży, na co uważać przy ATS i jak porównać 100+ wzorów z własnymi danymi.",
+  "card_summary": "Klasyczny, nowoczesny czy kreatywny — według branży.",
+  "lede": "Szablon ma eksponować treść, a nie siebie. Tak dobierzesz wzór CV do branży.",
+  "tldr": [
+    "Finanse, prawo, administracja: klasyczny.",
+    "IT, marketing: nowoczesny.",
+    "Branże kreatywne: wyrazisty, z portfolio.",
+    "Przez duże portale: prosty, jednokolumnowy."
+  ],
+  "sections": [
+    {
+      "id": "kryteria",
+      "heading": "Na co zwrócić uwagę?",
+      "html": "<ul><li>Czytelna czcionka 10–12 pt.</li><li>Wyraźne nagłówki i marginesy.</li><li>Żadnego tekstu w obrazkach.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "branze",
+      "heading": "Według branży",
+      "html": "<table><thead><tr><th>Branża</th><th>Styl</th></tr></thead><tbody><tr><td>Finanse, prawo, administracja</td><td>Klasyczny</td></tr><tr><td>IT, marketing, start-upy</td><td>Nowoczesny</td></tr><tr><td>Design, media</td><td>Kreatywny</td></tr><tr><td>Medycyna, edukacja</td><td>Spokojny i przejrzysty</td></tr></tbody></table>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Ponad 100 szablonów w CV Builder",
+    "intro": "Zmieniaj szablon bez ponownego wpisywania i od razu oglądaj efekt z własną treścią.",
+    "outro": "Część szablonów i eksport do PDF są w planie premium (z darmowym okresem próbnym).",
+    "items": [
+      {
+        "name": "Otwórz szablony",
+        "text": "Przeglądaj projekty."
+      },
+      {
+        "name": "Stuknij, by zastosować",
+        "text": "Treść zostaje."
+      },
+      {
+        "name": "Porównaj",
+        "text": "Wybierz najczytelniejszy."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "Aplikacja do tworzenia CV na iPhone: galeria ponad 100 szablonów CV z przyciskami Preview PDF"
+  },
+  "faq": [
+    {
+      "question": "Czy kolorowe CV jest lepsze?",
+      "answer": "Tylko w branżach kreatywnych. W pozostałych lepiej działa prostota."
+    },
+    {
+      "question": "Czy po zmianie szablonu muszę wpisywać wszystko od nowa?",
+      "answer": "Nie, w CV Builder treść zostaje."
+    }
+  ],
+  "related": [
+    "cv-ats",
+    "cv-ze-zdjeciem",
+    "kreator-cv"
+  ]
+}

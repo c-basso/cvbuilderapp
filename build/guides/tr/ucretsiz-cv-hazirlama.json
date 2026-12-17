@@ -1,0 +1,69 @@
+{
+  "priority": 6,
+  "keyword": "ücretsiz cv hazırlama",
+  "eyebrow": "Fiyat",
+  "nav_label": "Ücretsiz CV hazırlama",
+  "cluster": "main",
+  "title": "Ücretsiz CV Hazırlama: Gerçekten Ücretsiz Olanlar ve Olmayanlar",
+  "h1": "Ücretsiz CV hazırlama: dürüst seçenekler",
+  "description": "Hangi CV hazırlama yolları gerçekten ücretsiz (Word, Google Dokümanlar, Europass) ve CV uygulamalarıyla sitelerde neye para ödenir? Dürüst bir karşılaştırma.",
+  "card_summary": "Gerçekten ücretsiz seçenekler ve premium uygulamalar.",
+  "lede": "“Ücretsiz” CV sitelerinin çoğu indirme aşamasında ücret ister. Neyin gerçekten ücretsiz olduğunu burada görün.",
+  "tldr": [
+    "Gerçekten ücretsiz: Word, Google Dokümanlar, Pages, Europass.",
+    "Uygulama ve siteler: denemesi ücretsiz, dışa aktarması genelde ücretli.",
+    "Başlamadan fiyatı kontrol edin."
+  ],
+  "sections": [
+    {
+      "id": "ucretsiz",
+      "heading": "Gerçekten ücretsiz",
+      "html": "<ul><li><b>Google Dokümanlar / Pages</b>: ücretsiz şablonlar, biçimlendirme sizde.</li><li><b>Word</b>: lisansınız varsa şablonlar.</li><li><b>Europass</b>: AB’nin ücretsiz Avrupa formatı.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "premium",
+      "heading": "Freemium uygulamalar",
+      "html": "<p>Uygulamalar biçimlendirmeyi üstlenir ve telefonda rahat çalışır. Çoğu PDF dışa aktarma veya premium şablonlar için ücret alır. Fiyatı ve deneme süresini önceden kontrol edin.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV Builder’da neler ücretsiz?",
+    "intro": "İndirme, bilgi girişi ve şablonlara göz atma ücretsiz. PDF dışa aktarma ve tüm şablonlar için premium gerekir; ücretsiz deneme süresi vardır.",
+    "outro": "Premium abonelik veya tek seferlik satın almadır. Fiyat ödemeden önce uygulamada görünür; iptal Apple Kimliği üzerinden yapılır.",
+    "items": [
+      {
+        "name": "Ücretsiz indirin",
+        "text": "App Store’dan."
+      },
+      {
+        "name": "CV’yi doldurun",
+        "text": "Düzenleyiciyi deneyin."
+      },
+      {
+        "name": "Deneme süresi",
+        "text": "Dışa aktarmak için."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-1.webp",
+    "alt": "iPhone’da CV hazırlama uygulaması: 100’den fazla özgeçmiş şablonu ve PDF önizleme düğmeleri"
+  },
+  "faq": [
+    {
+      "question": "CV Builder ücretsiz mi?",
+      "answer": "İndirme ve deneme ücretsiz; PDF dışa aktarma ve tüm şablonlar premium."
+    },
+    {
+      "question": "Deneme aboneliği nasıl iptal edilir?",
+      "answer": "iPhone’da Ayarlar → adınız → Abonelikler."
+    }
+  ],
+  "related": [
+    "cv-hazirlama-uygulamasi",
+    "cv-olusturucu",
+    "telefondan-cv-hazirlama"
+  ]
+}

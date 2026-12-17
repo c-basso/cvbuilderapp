@@ -1,0 +1,93 @@
+{
+  "priority": 12,
+  "en": "resume-with-no-experience",
+  "keyword": "currículo sem experiência",
+  "eyebrow": "Estudantes",
+  "nav_label": "Currículo sem experiência",
+  "cluster": "more",
+  "title": "Currículo sem experiência: como fazer, exemplos para estudantes",
+  "h1": "Como fazer um currículo sem experiência profissional",
+  "description": "Sem experiência? Crie um primeiro currículo sólido com estudos, estágios, projetos e voluntariado. Exemplos por secção para estudantes e primeiro emprego.",
+  "card_summary": "Estudos, estágios, projetos e voluntariado transformados num primeiro CV eficaz.",
+  "lede": "Todos começam por algum lado. No primeiro emprego ninguém espera uma carreira, mas provas de que é fiável, aprende depressa e já sabe fazer alguma coisa.",
+  "tldr": [
+    "Comece pelo objetivo e pela educação.",
+    "Troque «Experiência» por «Estágios», «Projetos» ou «Voluntariado».",
+    "Tudo conta se explicar o que fez e o resultado.",
+    "Uma página."
+  ],
+  "sections": [
+    {
+      "id": "o-que-conta",
+      "heading": "O que conta como experiência",
+      "html": "<ul><li>Projetos da faculdade, tese, trabalhos de grupo</li><li>Estágios, ocupação de tempos livres, trabalho de verão</li><li>Voluntariado, associações, desporto de equipa</li><li>Explicações, babysitting, trabalhos pontuais</li><li>Cursos online e certificados</li><li>Projetos pessoais: site, canal, aplicação, evento</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "ordem",
+      "heading": "Ordem das secções",
+      "html": "<ol><li>Dados pessoais</li><li>Objetivo</li><li>Educação (média se for boa, cadeiras relevantes)</li><li>Estágios / projetos / voluntariado</li><li>Competências (software, línguas, qualidades com exemplos)</li><li>Certificados e interesses</li></ol>"
+    },
+    {
+      "id": "exemplos",
+      "heading": "Exemplos para adaptar",
+      "html": "<div class=\"example\"><b>Objetivo:</b> Estudante do 3.º ano de Gestão, à vontade com Excel e com o público, procuro trabalho ao fim de semana em loja.</div><div class=\"example\"><b>Projeto:</b> Liderei um grupo de 4 estudantes no protótipo de uma aplicação de orçamento; 2.º lugar entre 15 equipas.</div><div class=\"example\"><b>Voluntariado:</b> Organizei uma feira solidária que angariou 1.250 € para um canil; coordenei 12 voluntários.</div>"
+    },
+    {
+      "id": "competencias",
+      "heading": "Competências valorizadas no primeiro emprego",
+      "html": "<p>Comunicação, trabalho em equipa, responsabilidade, gestão do tempo, atendimento, Office / Google Workspace, redes sociais, línguas. Veja <a href=\"/pt/guias/competencias-curriculo/\">competências</a>.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "O seu primeiro currículo no CV Builder",
+    "intro": "Não precisa de computador: muitos estudantes fazem o primeiro CV no telemóvel numa noite.",
+    "outro": "Junte uma <a href=\"/pt/guias/carta-de-apresentacao/\">carta de apresentação</a>: com um CV curto pesa mais.",
+    "items": [
+      {
+        "name": "Comece por Introdução e «Resumo»",
+        "text": "O objetivo em 2–3 frases."
+      },
+      {
+        "name": "Preencha Educação",
+        "text": "Instituição, curso, anos, média."
+      },
+      {
+        "name": "Use as «Secções personalizadas»",
+        "text": "Crie «Estágios», «Projetos» ou «Voluntariado»."
+      },
+      {
+        "name": "Acrescente Habilidades, Línguas e Certificados",
+        "text": "Mostre o que já sabe fazer."
+      },
+      {
+        "name": "Escolha um modelo simples e descarregue o PDF",
+        "text": "Uma página, layout limpo."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/pt/screenshot-4.webp",
+    "alt": "Secções adicionais do currículo: habilidades, links e códigos QR, línguas, certificados, recomendações e secções personalizadas"
+  },
+  "faq": [
+    {
+      "question": "O que pôr no currículo sem experiência?",
+      "answer": "Educação, estágios, projetos, voluntariado, trabalhos pontuais, competências, línguas e cursos, explicando o que fez e o resultado."
+    },
+    {
+      "question": "Que tamanho deve ter um CV de estudante?",
+      "answer": "Uma página."
+    },
+    {
+      "question": "Posso fazer o primeiro currículo no telemóvel?",
+      "answer": "Sim. O CV Builder guia-o por secções, permite secções personalizadas e exporta em PDF."
+    }
+  ],
+  "related": [
+    "como-fazer-um-curriculo",
+    "perfil-profissional-curriculo",
+    "curriculo-no-telemovel"
+  ]
+}

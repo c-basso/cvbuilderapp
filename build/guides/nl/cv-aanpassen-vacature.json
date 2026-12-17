@@ -1,0 +1,71 @@
+{
+  "priority": 11,
+  "en": "tailor-resume-to-job-description",
+  "keyword": "cv aanpassen aan vacature",
+  "eyebrow": "Schrijven",
+  "nav_label": "CV per vacature",
+  "cluster": "more",
+  "title": "Je cv aanpassen aan de vacature in 5 stappen",
+  "h1": "Zo pas je je cv aan op elke vacature",
+  "description": "Je cv afstemmen op een vacature in vijf stappen: kernwoorden uit de vacaturetekst, profiel en resultaten herschikken en een versie per sollicitatie.",
+  "card_summary": "Van kernwoorden tot een eigen versie per vacature.",
+  "lede": "Eén cv voor alle vacatures levert minder uitnodigingen op. In tien minuten stem je het af op de functie.",
+  "tldr": [
+    "Haal 5–10 kernwoorden uit de vacature.",
+    "Pas je profiel aan op de functie.",
+    "Zet relevante resultaten bovenaan.",
+    "Bewaar een versie per werkgever."
+  ],
+  "sections": [
+    {
+      "id": "stappen",
+      "heading": "De 5 stappen",
+      "html": "<ol><li>Markeer de eisen en kernwoorden in de vacaturetekst.</li><li>Kijk welke kernwoorden ontbreken in je cv.</li><li>Herschrijf je persoonlijk profiel.</li><li>Herschik je resultaten per baan.</li><li>Werk je vaardigheden bij.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "eerlijk",
+      "heading": "Blijf eerlijk",
+      "html": "<p>Voeg geen ervaring toe die je niet hebt. Het gaat om dezelfde woorden gebruiken als de werkgever.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Versies beheren in CV Builder",
+    "intro": "Bewaar meerdere cv’s en pas per vacature je profiel en vaardigheden aan, zonder je basisversie te verliezen.",
+    "outro": "PDF-export hoort bij premium (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Nieuwe versie",
+        "text": "Noem hem naar de werkgever."
+      },
+      {
+        "name": "Profiel en vaardigheden",
+        "text": "Met de kernwoorden."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "En solliciteren."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Eenvoudige cv-editor met intro, samenvatting, foto, contact, opleiding en werkervaring"
+  },
+  "faq": [
+    {
+      "question": "Moet ik elke keer mijn cv aanpassen?",
+      "answer": "Minimaal je profiel en vaardigheden, ja."
+    },
+    {
+      "question": "Kan ik te veel kernwoorden gebruiken?",
+      "answer": "Ja. Verwerk ze in echte zinnen, niet als lijstje."
+    }
+  ],
+  "related": [
+    "ats-cv",
+    "persoonlijk-profiel-cv",
+    "motivatiebrief-schrijven"
+  ]
+}

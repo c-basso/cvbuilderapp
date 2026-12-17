@@ -1,0 +1,88 @@
+{
+  "priority": 11,
+  "en": "resume-templates",
+  "keyword": "Lebenslauf Vorlage",
+  "eyebrow": "Vorlagen",
+  "nav_label": "Lebenslauf-Vorlagen",
+  "cluster": "more",
+  "title": "Lebenslauf-Vorlage: So wählen Sie die richtige (100+ Designs)",
+  "h1": "Die richtige Lebenslauf-Vorlage wählen",
+  "description": "Welche Lebenslauf-Vorlage passt? Design nach Branche, Karrierestufe und Bewerbungsweg wählen, Gestaltungsfehler vermeiden und 100+ Vorlagen in der Vorschau testen.",
+  "card_summary": "Vorlage nach Branche, Karrierestufe und Bewerbungsweg wählen – in 3 Entscheidungen.",
+  "lede": "Die richtige Vorlage macht Ihren Werdegang auf einen Blick lesbar, die falsche versteckt ihn. Drei Entscheidungen – Branche, Karrierestufe, Bewerbungsweg – und die Wahl ist klar.",
+  "tldr": [
+    "Konservative Branchen → klassisch, einspaltig.",
+    "IT, Marketing, Kreativ → modern mit Akzentfarbe.",
+    "Bewerberportale → schlichtes Layout mit Standard-Überschriften.",
+    "Immer mit Ihren Daten in der Vorschau prüfen."
+  ],
+  "sections": [
+    {
+      "id": "branche",
+      "heading": "Entscheidung 1: Ihre Branche",
+      "html": "<table><thead><tr><th>Branche</th><th>Stil</th></tr></thead><tbody><tr><td>Banken, Recht, öffentlicher Dienst, Medizin</td><td>Klassisch, einspaltig, Schwarz oder Dunkelblau</td></tr><tr><td>IT, Produkt, Marketing</td><td>Modern, zweispaltig, eine Akzentfarbe</td></tr><tr><td>Design, Medien, Kreativ</td><td>Mutiger, Foto, Link/QR-Code zum Portfolio</td></tr><tr><td>Handel, Gastronomie, Handwerk</td><td>Schlicht und klar, Kenntnisse gut sichtbar</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "stufe",
+      "heading": "Entscheidung 2: Ihre Karrierestufe",
+      "html": "<ul><li><b>Schüler/Studierende:</b> Ausbildung oben, Platz für Projekte.</li><li><b>Berufserfahrene:</b> Erfahrung zuerst, Kurzprofil prominent.</li><li><b>Führungskräfte:</b> mehr Weißraum, Schlüsselerfolge hervorgehoben, zwei Seiten.</li></ul>"
+    },
+    {
+      "id": "weg",
+      "heading": "Entscheidung 3: Ihr Bewerbungsweg",
+      "html": "<p>Bei großen Bewerberportalen: Standard-Überschriften („Berufserfahrung“, „Ausbildung“, „Kenntnisse“) und echter Text – siehe <a href=\"/de/ratgeber/lebenslauf-ats/\">ATS-Lebenslauf</a>. Bei direkter Bewerbung per E-Mail darf es gestalteter sein.</p>"
+    },
+    {
+      "id": "fehler",
+      "heading": "Gestaltungsfehler",
+      "html": "<ul><li>Balken und Sterne für Kenntnisse ohne Aussagekraft.</li><li>Mehr als zwei Schriften oder drei Farben.</li><li>Winzige Schrift, damit alles passt – lieber kürzen.</li><li>Vorlage wählen, bevor der Inhalt steht.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "100+ Vorlagen mit Ihren Daten in CV Builder testen",
+    "intro": "In CV Builder sind Vorlagen vom Inhalt getrennt – Design wechseln, ohne neu zu tippen.",
+    "items": [
+      {
+        "name": "Zuerst den Inhalt schreiben",
+        "text": "Geführte Abschnitte ausfüllen."
+      },
+      {
+        "name": "Vorlagengalerie öffnen",
+        "text": "Über 100 Lebenslauf-Designs."
+      },
+      {
+        "name": "„Vorschau PDF“ tippen",
+        "text": "Ihr Inhalt in jedem Design."
+      },
+      {
+        "name": "Wählen und exportieren",
+        "text": "„PDF herunterladen“, wenn alles passt."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/de/screenshot-1.webp",
+    "alt": "Lebenslauf-App auf dem iPhone: Galerie mit über 100 Lebenslauf-Vorlagen und Vorschau-PDF-Buttons"
+  },
+  "faq": [
+    {
+      "question": "Welche Lebenslauf-Vorlage ist die beste?",
+      "answer": "Die, die zu Ihrer Branche passt und Ihre Erfolge schnell sichtbar macht: klassisch für konservative Branchen, modern für IT und Kreativberufe."
+    },
+    {
+      "question": "Wie viele Vorlagen hat CV Builder?",
+      "answer": "Über 100 Lebenslauf-Vorlagen, von minimalistisch bis klassisch."
+    },
+    {
+      "question": "Kann ich die Vorlage später wechseln?",
+      "answer": "Ja, der Inhalt wird getrennt gespeichert – Design jederzeit wechseln."
+    }
+  ],
+  "related": [
+    "tabellarischer-lebenslauf",
+    "lebenslauf-ats",
+    "lebenslauf-app"
+  ]
+}

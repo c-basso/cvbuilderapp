@@ -1,0 +1,79 @@
+{
+  "priority": 2,
+  "en": "how-to-make-a-resume-on-iphone",
+  "keyword": "jak zrobić cv na iphone",
+  "eyebrow": "iPhone",
+  "nav_label": "CV na telefonie",
+  "cluster": "main",
+  "title": "Jak zrobić CV na iPhone (telefonie): krok po kroku",
+  "h1": "Jak zrobić CV na iPhonie",
+  "description": "Jak zrobić CV na iPhone i telefonie bez komputera: jakie aplikacje się sprawdzają, jak krok po kroku zbudować CV na iPhonie i jak wysłać je pracodawcy jako PDF.",
+  "card_summary": "Profesjonalne CV bez komputera w 15–30 minut.",
+  "lede": "Nie masz pod ręką laptopa? Z dobrą aplikacją zrobisz profesjonalne CV na iPhonie równie dobrze. Oto jak.",
+  "tldr": [
+    "Użyj aplikacji do CV zamiast edytora tekstu.",
+    "Wypełniaj sekcja po sekcji.",
+    "Wybierz przejrzysty szablon.",
+    "Wyeksportuj PDF i wyślij mailem lub przez portal."
+  ],
+  "sections": [
+    {
+      "id": "opcje",
+      "heading": "Jakie masz opcje?",
+      "html": "<ul><li><b>Pages lub Word</b>: da się, ale formatowanie na małym ekranie jest męczące.</li><li><b>Kreatory online w Safari</b>: często wolne na telefonie.</li><li><b>Aplikacja do CV</b>: zaprojektowana na mały ekran, formatowanie dzieje się samo.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "przygotuj",
+      "heading": "Co przygotować wcześniej",
+      "html": "<ul><li>Daty zatrudnienia i nauki.</li><li>2–3 osiągnięcia z każdej pracy.</li><li>Aktualne zdjęcie (opcjonalnie).</li><li>Treść klauzuli RODO z ogłoszenia.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Krok po kroku w CV Builder",
+    "intro": "CV Builder powstał do tworzenia CV na iPhonie. Interfejs jest po angielsku, a treść wpisujesz po polsku lub angielsku.",
+    "outro": "Eksport do PDF jest w planie premium (z darmowym okresem próbnym). Sprawdź warunki w aplikacji.",
+    "items": [
+      {
+        "name": "Pobierz aplikację",
+        "text": "Za darmo w App Store."
+      },
+      {
+        "name": "Wpisz dane",
+        "text": "Intro, Summary, Photo, Contacts, Education, Work Experience."
+      },
+      {
+        "name": "Dodatkowe sekcje",
+        "text": "Umiejętności, języki, certyfikaty, kod QR, klauzula RODO."
+      },
+      {
+        "name": "Szablon i PDF",
+        "text": "Wybierz projekt i pobierz PDF."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Prosty edytor CV z sekcjami Intro, Summary, Photo, Contacts, Education i Work Experience"
+  },
+  "faq": [
+    {
+      "question": "Czy aplikacja działa na Androidzie?",
+      "answer": "Nie, CV Builder jest dostępny tylko na iPhone i iPad."
+    },
+    {
+      "question": "Ile to trwa?",
+      "answer": "Z przygotowanymi danymi 15–30 minut."
+    },
+    {
+      "question": "Czy mogę później poprawić CV?",
+      "answer": "Tak, CV zostaje zapisane i edytujesz je, kiedy chcesz."
+    }
+  ],
+  "related": [
+    "cv-pdf-iphone",
+    "aplikacja-do-cv",
+    "jak-napisac-cv"
+  ]
+}

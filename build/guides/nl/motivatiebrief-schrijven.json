@@ -1,0 +1,84 @@
+{
+  "priority": 5,
+  "en": "cover-letter-app",
+  "keyword": "motivatiebrief schrijven",
+  "eyebrow": "Sollicitatiebrief",
+  "nav_label": "Motivatiebrief",
+  "cluster": "main",
+  "title": "Motivatiebrief schrijven: opbouw, voorbeeldzinnen en tips",
+  "h1": "Zo schrijf je een sterke motivatiebrief",
+  "description": "Een motivatiebrief schrijven: opbouw in vier alinea’s, sterke openingszinnen, de juiste lengte en een brief in dezelfde stijl als je cv.",
+  "card_summary": "Vier alinea’s, sterke openingszinnen en een nette afsluiting.",
+  "lede": "Je cv laat zien wat je hebt gedaan; je motivatiebrief laat zien waarom je bij deze baan past. Zo bouw je hem op.",
+  "tldr": [
+    "Maximaal één A4.",
+    "Opening → waarom jij → waarom dit bedrijf → afsluiting.",
+    "Geen herhaling van je cv, maar een verhaal.",
+    "Versturen als PDF, in de stijl van je cv."
+  ],
+  "sections": [
+    {
+      "id": "opbouw",
+      "heading": "De opbouw",
+      "html": "<ol><li><b>Opening</b>: de functie en een pakkende eerste zin.</li><li><b>Waarom jij</b>: 2–3 resultaten die passen bij de vacature.</li><li><b>Waarom dit bedrijf</b>: iets concreets over de organisatie.</li><li><b>Afsluiting</b>: uitnodiging voor een gesprek.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "zinnen",
+      "heading": "Voorbeeldzinnen",
+      "html": "<ul><li><i>Met vijf jaar ervaring in klantenservice help ik teams om klanten sneller en beter te helpen.</i></li><li><i>Bij mijn huidige werkgever verlaagde ik de wachttijd met 30%.</i></li><li><i>Ik vertel u graag in een gesprek meer over wat ik voor uw team kan betekenen.</i></li></ul>",
+      "app_after": true
+    },
+    {
+      "id": "vermijden",
+      "heading": "Wat je vermijdt",
+      "html": "<p>Openen met “Hierbij solliciteer ik naar”, alleen over jezelf praten en een algemene brief die je naar iedereen stuurt.</p>"
+    }
+  ],
+  "steps": {
+    "heading": "Je motivatiebrief maken in CV Builder",
+    "intro": "In CV Builder schrijf je een sollicitatiebrief in dezelfde stijl als je cv, zodat je een compleet pakket verstuurt.",
+    "outro": "PDF-export hoort bij premium (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Nieuwe brief",
+        "text": "Kies sollicitatiebrief."
+      },
+      {
+        "name": "Ontvanger en functie",
+        "text": "Bedrijf en contactpersoon."
+      },
+      {
+        "name": "Tekst schrijven",
+        "text": "In vier alinea’s."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "Samen met je cv."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-3.webp",
+    "alt": "Editor voor sollicitatiebrief in de CV Builder-app met knop om PDF te downloaden op de iPhone"
+  },
+  "faq": [
+    {
+      "question": "Wat is het verschil tussen een motivatiebrief en een sollicitatiebrief?",
+      "answer": "In de praktijk hetzelfde: een brief waarin je uitlegt waarom je solliciteert en waarom je past."
+    },
+    {
+      "question": "Hoe lang mag een motivatiebrief zijn?",
+      "answer": "Maximaal één A4, zo’n 250 tot 400 woorden."
+    },
+    {
+      "question": "Je of u?",
+      "answer": "Volg de toon van de vacature. Twijfel je, gebruik dan u."
+    }
+  ],
+  "related": [
+    "cv-aanpassen-vacature",
+    "cv-maken",
+    "cv-maker"
+  ]
+}

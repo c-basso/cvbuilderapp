@@ -1,0 +1,75 @@
+{
+  "priority": 9,
+  "en": "resume-with-no-experience",
+  "keyword": "cv sinh viên chưa có kinh nghiệm",
+  "eyebrow": "Sinh viên",
+  "nav_label": "CV sinh viên",
+  "cluster": "more",
+  "title": "CV cho sinh viên chưa có kinh nghiệm: cách viết nổi bật",
+  "h1": "Cách viết CV khi chưa có kinh nghiệm",
+  "description": "Chưa có kinh nghiệm làm việc? Cách làm CV với học vấn, thực tập, việc làm thêm, dự án, hoạt động câu lạc bộ và tình nguyện, kèm câu ví dụ cho sinh viên.",
+  "card_summary": "Biến thực tập, dự án và làm thêm thành thành tích.",
+  "lede": "Ai cũng phải bắt đầu từ đâu đó. Chưa đi làm chính thức, bạn vẫn có nhiều thứ để thể hiện — chỉ cần viết đúng cách.",
+  "tldr": [
+    "Học vấn đặt trên cùng.",
+    "Thực tập, làm thêm, dự án, CLB và tình nguyện đều có giá trị.",
+    "Viết bạn đã làm gì và kết quả ra sao.",
+    "Một trang."
+  ],
+  "sections": [
+    {
+      "id": "bo-cuc",
+      "heading": "Bố cục cho sinh viên",
+      "html": "<ol><li>Liên hệ</li><li>Mục tiêu nghề nghiệp</li><li>Học vấn (GPA nếu tốt, môn liên quan)</li><li>Thực tập và dự án</li><li>Làm thêm, CLB, tình nguyện</li><li>Kỹ năng và ngoại ngữ</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "vi-du",
+      "heading": "Câu ví dụ",
+      "html": "<ul><li><i>Làm thêm tại quán cà phê: tự quản lý ca và hướng dẫn 3 nhân viên mới.</i></li><li><i>Dự án môn học: dẫn dắt nhóm 4 người, thuyết trình trước 60 người.</i></li><li><i>Tình nguyện: đồng tổ chức giải đấu 120 người tham gia.</i></li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "CV đầu tiên trong CV Builder",
+    "intro": "Chỉ thêm các mục cần thiết, đưa dự án và hoạt động vào mục tùy chỉnh.",
+    "outro": "Xuất PDF thuộc gói premium (có dùng thử miễn phí).",
+    "items": [
+      {
+        "name": "Mẫu đơn giản",
+        "text": "Một trang."
+      },
+      {
+        "name": "Học vấn và dự án",
+        "text": "Kèm kết quả."
+      },
+      {
+        "name": "Custom Sections",
+        "text": "CLB, tình nguyện."
+      },
+      {
+        "name": "Download PDF",
+        "text": "Hoàn tất."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4.webp",
+    "alt": "Các mục bổ sung của CV: Skills, Links and QR codes, Languages, Certifications, References, Custom Sections"
+  },
+  "faq": [
+    {
+      "question": "Có nên ghi việc làm thêm?",
+      "answer": "Có. Cho thấy tinh thần trách nhiệm và kỹ năng làm việc với người khác."
+    },
+    {
+      "question": "Có ghi GPA không?",
+      "answer": "Ghi nếu khá cao hoặc công ty yêu cầu."
+    }
+  ],
+  "related": [
+    "muc-tieu-nghe-nghiep",
+    "cach-viet-cv",
+    "mau-cv"
+  ]
+}

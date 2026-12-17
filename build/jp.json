@@ -1,195 +1,365 @@
 {
   "meta": {
-    "lang": "jp",
-    "title": "履歴書作成アプリ - プロ品質のCV・履歴書を簡単作成 | 100以上のテンプレート",
-    "description": "履歴書作成アプリで、プロ品質のCV・履歴書をすばやく作成。100以上のテンプレート、書き方のヒント、PDF書き出しに対応し、iPhoneとiPadで使えます。",
-    "keywords": "履歴書作成, 職務経歴書, CV 作成, 履歴書 テンプレート, レジュメ 作成, resume builder, 履歴書 アプリ, PDF 履歴書, CV Builder",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/jp/",
-    "og_title": "履歴書作成アプリ | 100以上のテンプレートでCVを作成",
-    "og_description": "履歴書作成アプリで、プロ品質のCVや履歴書をすばやく作成できます。100以上のテンプレート、書き方のヒント、PDF出力に対応し、iPhoneとiPadでとても便利に使え、就職活動や転職活動の応募準備を効率よく進められます。",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "英文レジュメ・CV作成アプリ（iPhone）| 100+テンプレート、PDF出力",
+    "description": "英文レジュメ・CVをiPhoneで15分で作成できるアプリ。100以上のプロ仕様テンプレート、項目ごとのガイド、写真・QRコード、英文カバーレター、ワンタップPDF出力に対応。外資系への転職、海外就職、留学やインターンの応募書類づくりに。データは端末内に保存されます。",
+    "og_title": "CV Builder — iPhoneで英文レジュメ・CVを作れるアプリ",
+    "twitter_title": "CV Builder — iPhoneで英文レジュメ・CVを作れるアプリ",
     "og_locale": "ja_JP",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/jp/",
-    "twitter_title": "履歴書作成アプリ | 100以上のテンプレートでCVを作成",
-    "twitter_description": "履歴書作成アプリで、プロ品質のCV・履歴書をすばやく作成。100以上のテンプレート、書き方のヒント、PDF書き出しに対応し、iPhoneとiPadで使えます。",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/jp/",
-    "geo_region": "JP",
-    "geo_placename": "Japan"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "",
+    "font_family": "\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Noto Sans JP\",\"Yu Gothic\",system-ui,sans-serif",
+    "css": "body{font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Noto Sans JP\",\"Yu Gothic\",system-ui,sans-serif;line-height:1.8}h1,h2,h3{letter-spacing:0;line-height:1.35}.eyebrow{letter-spacing:.06em}"
+  },
+  "store": {
+    "url": "https://apps.apple.com/jp/app/id1630645768",
+    "badge": "/assets/images/download-jp.svg",
+    "name": "履歴書作成 CVメーカー",
+    "subtitle": "100+テンプレート・PDF即出力"
+  },
+  "ui": {
+    "skip": "本文へスキップ",
+    "nav_main": "メインメニュー",
+    "nav": {
+      "screenshots": "スクリーンショット",
+      "how": "使い方",
+      "guides": "ガイド",
+      "faq": "よくある質問"
+    },
+    "get_app": "入手",
+    "badge_alt": "App Storeからダウンロード",
+    "badge_label": "CV BuilderをApp Storeからダウンロード",
+    "sticky_sub": "App Storeで無料",
+    "sticky_btn": "入手",
+    "inline_cta_1": "レイアウト調整は不要。CV Builderで作りましょう。",
+    "inline_cta_2": "さっそくiPhoneでレジュメを作ってみましょう。",
+    "inline_cta_sub": "100+テンプレート · iPhone/iPad · 無料ダウンロード",
+    "aside_sub": "100+テンプレート · カバーレター · PDF",
+    "updated": "更新日",
+    "by_team": "CV Builder編集部",
+    "quick_answer": "ポイント",
+    "on_this_page": "目次",
+    "faq_heading": "よくある質問",
+    "related_heading": "関連ガイド",
+    "read_guide": "ガイドを読む"
   },
   "hero": {
-    "logo_alt": "履歴書作成アプリのロゴ",
-    "logo_text": "履歴書作成",
-    "title": "数分で履歴書とCVを作成",
-    "subtitle": "iPhoneとiPad向けの履歴書作成アプリ",
-    "subheadline": "履歴書作成アプリなら、職種や経験に合わせたプロ品質の履歴書やCVを短時間で作れます。100以上のテンプレート、書き方のヒント、PDF出力に対応し、就職活動や転職活動をスマートに進められます。",
-    "cta_url": "https://apps.apple.com/jp/app/id1630645768",
-    "download_text": "履歴書作成アプリをダウンロード",
-    "download_alt": "App Storeから履歴書作成アプリをダウンロード",
-    "qr_alt": "QRコードを読み取って履歴書作成アプリをダウンロード",
-    "qr_cta_text": "スマートフォンでスキャンしてダウンロード",
-    "learn_more_text": "履歴書作成アプリについて詳しく見る",
-    "phone_text": "タップしてプロ品質の履歴書を作成"
+    "eyebrow": "英文レジュメ・CV作成アプリ（iPhone / iPad）",
+    "h1": "英文レジュメを<em>iPhoneで</em>15分で作成",
+    "lede": "CV Builderは、入力するだけでプロ仕様のレイアウトに仕上げるレジュメ作成アプリ。100以上のテンプレート、項目ごとのガイド、カバーレター、ワンタップPDF出力で、外資系・海外への応募書類をスマホで用意できます。",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "使い方を見る",
+    "chips_label": "主な機能",
+    "chips": [
+      "100+テンプレート",
+      "PDF出力",
+      "カバーレター",
+      "写真・QRコード",
+      "データは端末内に保存"
+    ],
+    "float_pdf": "Resume.pdf",
+    "float_pdf_sub": "ワンタップで出力",
+    "intent_link": {
+      "guide": "sumaho-resume-sakusei",
+      "text": "詳しいガイド：スマホでレジュメを作る方法"
+    }
   },
-  "features": {
-    "title": "履歴書作成に必要な機能を1つに集約",
-    "subtitle": "テンプレート選びからPDF書き出しまで、履歴書やCVを仕上げるための主要機能をアプリ内でまとめて使えます。",
+  "download": {
+    "heading": "CV BuilderをApp Storeで無料ダウンロード",
+    "listed": "App Store名：「履歴書作成 CVメーカー」· 100+テンプレート・PDF即出力",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6以降</strong>",
+      "<strong>無料</strong>・アプリ内課金あり",
+      "アプリ画面：<strong>英語</strong>"
+    ],
+    "icon_alt": "CV Builderアプリアイコン",
+    "qr_alt": "CV BuilderをApp StoreからダウンロードするQRコード",
+    "qr_label": "iPhoneで読み取り"
+  },
+  "screenshots": {
+    "eyebrow": "アプリ画面",
+    "heading": "スマホのために作られたレジュメ作成アプリ",
+    "lede": "テンプレート選びからPDF出力まで片手で完結。パソコンもレイアウト調整も不要です（アプリの表示言語は英語です）。",
+    "aria": "アプリのスクリーンショット（横にスクロール）",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "すぐに作れる履歴書作成フロー",
-        "description": "入力ガイドに沿って進めるだけで、学歴・職歴・スキルを整理した履歴書を効率よく作成できます。初めての方でも迷いにくい構成です。",
-        "icon": "⚡"
-      },
-      {
+        "n": 1,
         "title": "100以上のテンプレート",
-        "description": "シンプル、モダン、ビジネス向けなど、用途に合わせてテンプレートを選べます。色やフォントも調整しやすく、見やすいCVに仕上がります。",
-        "icon": "🎨"
+        "text": "業界・キャリア段階に合わせたデザイン。選ぶ前に「Preview PDF」で仕上がりを確認できます（アプリ画面は英語表示）。",
+        "alt": "英文レジュメ作成アプリのテンプレート一覧（iPhone、Preview PDFボタン付き）",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "書き方のヒントと例文",
-        "description": "自己PR、職務要約、実績の書き方に役立つヒントを収録。内容を整理しやすく、採用担当者に伝わる文章づくりをサポートします。",
-        "icon": "💡"
+        "n": 2,
+        "title": "送れる状態のレジュメ",
+        "text": "写真・連絡先・リンク・QRコードを自動レイアウト。「Download PDF」をタップするだけ。",
+        "alt": "写真、職歴、スキル、LinkedIn QRコード入りの完成した英文レジュメ（CV Builderアプリ）",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "写真・署名・QRコード対応",
-        "description": "プロフィール写真や署名、ポートフォリオへのQRコードを追加して、紙でもオンラインでも伝わりやすい応募書類を作成できます。",
-        "icon": "📱"
+        "n": 3,
+        "title": "カバーレターも同じデザインで",
+        "text": "同じアプリでカバーレターを作成し、レジュメとお揃いのPDFで出力できます。",
+        "alt": "CV Builderアプリのカバーレター作成画面とDownload PDFボタン",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "高品質PDFで出力",
-        "description": "完成した履歴書やCVは、レイアウトを保ったままPDFで保存できます。応募送信、共有、印刷にもそのまま使えます。",
-        "icon": "📄"
+        "n": 4,
+        "title": "必要な項目がすべて揃う",
+        "text": "スキル、語学、資格、推薦者、リンク・QRコード、自由項目を追加できます。",
+        "alt": "レジュメの追加項目：Skills、Links & QR codes、Languages、Certifications、References、Custom Sections",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "カバーレター作成にも対応",
-        "description": "履歴書だけでなく、デザインを合わせたカバーレターも作成できます。応募書類全体の統一感を保ちやすくなります。",
-        "icon": "✉️"
+        "n": 5,
+        "title": "かんたんエディター",
+        "text": "各項目の入力率が表示され、応募先ごとに複数のレジュメを保存できます。",
+        "alt": "入力率が表示されるレジュメ編集メニュー（Intro、Summary、Photo、Contacts、Education、Work Experience）",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "履歴書作成アプリに関するよくある質問",
-    "subtitle": "履歴書やCVの作成、テンプレート、PDF出力、iPhone・iPadでの使い方についての質問に回答します。",
+  "steps": {
+    "eyebrow": "使い方",
+    "heading": "4ステップでレジュメをPDFに",
+    "intro": "項目ごとのガイドに沿って入力するだけ。採用担当者が見るポイントを漏らしません。",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "この履歴書作成アプリの特長は何ですか？",
-        "answer": "100以上のテンプレート、入力ガイド、書き方のヒント、PDF出力を1つにまとめている点が特長です。iPhoneやiPadで短時間にプロ品質の履歴書やCVを作成できます。"
+        "name": "情報を入力",
+        "text": "Intro、Summary、Photo、Contacts、Education、Work Experienceを順に入力。入力率で不足が分かります。"
       },
       {
-        "question": "デザイン経験がなくても使えますか？",
-        "answer": "はい。項目ごとに入力を進められるため、デザインやレイアウトの知識がなくても使えます。テンプレートを選ぶだけで整った見た目に仕上がります。"
+        "name": "強みを追加",
+        "text": "Skills、Languages、Certifications、References、Links & QR codes、署名、自由項目を追加。"
       },
       {
-        "question": "作成した履歴書はどの形式で保存できますか？",
-        "answer": "完成した履歴書やCVはPDFで保存できます。レイアウトが崩れにくく、求人応募、メール送信、印刷に使いやすい形式です。"
+        "name": "100以上のテンプレートから選ぶ",
+        "text": "デザインはいつでも変更可能。「Preview PDF」で実際の仕上がりを確認。"
       },
       {
-        "question": "テンプレートはさまざまな職種に対応していますか？",
-        "answer": "はい。新卒、事務、営業、IT、クリエイティブなど、幅広い職種やキャリア段階を想定したテンプレートを用意しています。"
-      },
-      {
-        "question": "iPhoneとiPadの両方で使えますか？",
-        "answer": "はい。アプリはiPhoneとiPad向けに最適化されています。どちらのデバイスでも履歴書の作成、編集、書き出しを行えます。"
-      },
-      {
-        "question": "他の履歴書アプリとの違いは何ですか？",
-        "answer": "見た目だけでなく、書き方のサポート、PDF出力、カバーレター作成までまとめて使える点が違いです。短時間で実用的な応募書類を作りたい方に向いています。"
+        "name": "PDFをダウンロードして応募",
+        "text": "ワンタップで印刷・送信用PDFを作成。お揃いのカバーレターも作れます。"
       }
     ]
   },
-  "app_info": {
-    "name": "履歴書作成",
-    "alternate_name": "履歴書ビルダー",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "JPY"
+  "guides": {
+    "eyebrow": "ガイド",
+    "title": "レジュメ作成ガイド",
+    "lede": "よく検索される疑問をステップごとに解説し、CV Builderでの作り方も紹介します。",
+    "labels": {
+      "home": "ホーム",
+      "guides": "ガイド",
+      "reading_time": "約{n}分で読めます"
+    },
+    "hub": {
+      "title": "英文レジュメ・CV・職務経歴書の書き方ガイド | CV Builder",
+      "description": "英文履歴書の書き方、スマホでのレジュメ作成、PDF保存、カバーレター、外資系転職、職務経歴書、自己PRまで。ステップごとに解説します。",
+      "eyebrow": "レジュメ作成ガイド",
+      "h1": "英文レジュメ・CVの書き方ガイド",
+      "lede": "英文履歴書から職務経歴書、外資系転職のコツまで、検索の多い疑問にステップごとに答えます。各ガイドの最後にCV Builderでの作り方を紹介します。",
+      "cta": "読みながらレジュメを作りましょう。"
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "ガイド"
+      },
+      {
+        "id": "more",
+        "title": "その他のガイド"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "heading": "レジュメ作成に関するよくある質問",
+    "learn_more_label": "詳しく見る",
+    "learn_more_aria": "詳しく見る："
+  },
+  "cta": {
+    "eyebrow": "次のキャリアはここから",
+    "heading": "今すぐレジュメを作って、今日応募しよう",
+    "text": "CV Builderを無料でダウンロードし、テンプレートを選んで、数分で最初のPDFを出力できます。"
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/jp/app/id1630645768",
-    "cta_text": "履歴書作成アプリをダウンロード",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "プライバシーポリシー",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "利用規約",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "サポート",
-    "copyright": "© 2025 c-basso. All rights reserved. | 履歴書作成アプリ | CV・履歴書を簡単作成"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/jp/app/id1630645768",
-    "text": "📱 履歴書作成アプリをダウンロード"
-  },
-  "geo": {
-    "facts": {
-      "title": "クイックファクト",
-      "badge": "最終更新: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "テンプレート"
-        },
-        {
-          "value": "PDF",
-          "label": "PDF書き出し"
-        },
-        {
-          "value": "iPhone と iPad",
-          "label": "モバイル端末"
-        },
-        {
-          "value": "17",
-          "label": "言語"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "CV Builder の比較",
-      "subtitle": "専用アプリが強い点と、よりシンプルな代替手段でも足りる場面を中立的に比較します。",
-      "columns": {
-        "category": "項目",
-        "primary": "CV Builder",
-        "secondary": "文書エディタ",
-        "tertiary": "テンプレートファイル"
+    "about": "iPhone・iPadで英文レジュメやCVを作れるアプリ。100以上のテンプレート、カバーレター、PDF出力に対応。App Store名：「履歴書作成 CVメーカー」。",
+    "app_heading": "アプリ",
+    "download": "App Storeからダウンロード",
+    "all_guides": "ガイド一覧",
+    "support": "サポート",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "languages_heading": "言語",
+    "copyright": "© {year} c-basso. CV Builder — iPhone・iPad向けレジュメ作成アプリ",
+    "apple_mark": "App StoreはApple Inc.のサービスマークです。",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "同梱テンプレート",
-          "primary": "100+",
-          "secondary": "手動",
-          "tertiary": "変動あり"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "ホーム",
+    "faq": [
+      {
+        "question": "スマホで英文レジュメを作るには？",
+        "answer": "CV Builderをダウンロードし、ガイドに沿ってContacts、Summary、Work Experience、Education、Skillsを英語で入力、テンプレートを選んで「Download PDF」をタップします。15〜30分ほどで完成します。",
+        "guide": "sumaho-resume-sakusei"
+      },
+      {
+        "question": "JIS規格の日本式履歴書も作れますか？",
+        "answer": "いいえ。CV Builderは英文レジュメやCV形式の書類向けのアプリで、JIS規格の履歴書の様式には対応していません。日本企業向けには市販やハローワークの様式をご利用ください。",
+        "guide": "rirekisho-app"
+      },
+      {
+        "question": "アプリは日本語表示ですか？",
+        "answer": "アプリの画面表示は英語です（対応言語は英語・スペイン語・フランス語など9言語）。英語での入力を前提とした英文レジュメ作成に向いています。",
+        "guide": "rirekisho-app"
+      },
+      {
+        "question": "無料で使えますか？",
+        "answer": "ダウンロードは無料で、無料トライアルがあります。全テンプレートとPDF出力の利用には、サブスクリプションまたは買い切りプランが必要です。料金は購入前にアプリ内で確認できます。",
+        "guide": "rirekisho-app"
+      },
+      {
+        "question": "英文履歴書の書き方は？",
+        "answer": "日本の履歴書と違い、形式は自由で、職歴は新しい順、成果を数字で示すのが基本です。写真・年齢・性別は書きません。",
+        "guide": "eibun-rirekisho-kakikata"
+      },
+      {
+        "question": "iPhoneでレジュメをPDF保存するには？",
+        "answer": "CV Builderで「Preview PDF」を確認し「Download PDF」をタップ。「ファイル」に保存するか、メールで送信できます。",
+        "guide": "resume-pdf-iphone"
+      },
+      {
+        "question": "カバーレターも作れますか？",
+        "answer": "はい。レジュメと同じデザインのカバーレターを作成し、PDFで出力できます。",
+        "guide": "eigo-cover-letter"
+      },
+      {
+        "question": "CVとレジュメの違いは？",
+        "answer": "米国ではresumeが1〜2枚の応募書類、CVは学術向けの詳細な経歴書。英国・欧州ではCVが一般的な応募書類を指します。",
+        "guide": "cv-resume-chigai"
+      },
+      {
+        "question": "外資系の応募書類に使えますか？",
+        "answer": "はい。英文レジュメとカバーレターを作成でき、応募先ごとに複数バージョンを保存できます。",
+        "guide": "gaishikei-tenshoku-resume"
+      },
+      {
+        "question": "データはどこに保存されますか？",
+        "answer": "レジュメのデータは端末内に保存されます。開発者が個人情報を販売することはありません。",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "履歴書作成 CVメーカー",
+          "CV Maker",
+          "レジュメ作成アプリ"
+        ],
+        "description": "iPhone・iPadで英文レジュメやCVを作成できるアプリ。100以上のテンプレート、カバーレター、PDF出力に対応。",
+        "inLanguage": "ja",
+        "installUrl": "https://apps.apple.com/jp/app/id1630645768",
+        "offers": {
+          "priceCurrency": "JPY"
         },
-        {
-          "label": "モバイル操作",
-          "primary": "iPhone と iPad",
-          "secondary": "汎用",
-          "tertiary": "ファイル次第"
-        },
-        {
-          "label": "PDF書き出し",
-          "primary": "含まれる",
-          "secondary": "エディタ次第",
-          "tertiary": "入手元次第"
-        },
-        {
-          "label": "カバーレター",
-          "primary": "含まれる",
-          "secondary": "別対応",
-          "tertiary": "別対応"
-        },
-        {
-          "label": "向いている用途",
-          "primary": "履歴書を一気に素早く作成",
-          "secondary": "既存書類の編集",
-          "tertiary": "レイアウトから開始"
-        }
-      ]
+        "featureList": [
+          "100以上のレジュメテンプレート",
+          "項目ごとのガイド付きエディター",
+          "ワンタップPDF出力",
+          "カバーレター作成",
+          "写真・署名",
+          "リンク・QRコード",
+          "複数レジュメの保存",
+          "データは端末内に保存"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "iPhone・iPadで英文レジュメやCVを作れるアプリと、無料のレジュメ作成ガイド。"
+      }
     }
   }
 }

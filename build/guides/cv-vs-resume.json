@@ -1,0 +1,82 @@
+{
+  "priority": 13,
+  "keyword": "CV vs resume",
+  "eyebrow": "Explainer",
+  "nav_label": "CV vs resume",
+  "cluster": "more",
+  "title": "CV vs Resume: What’s the Difference and Which Do You Need?",
+  "h1": "CV vs Resume: What’s the Difference?",
+  "description": "CV vs resume explained: length, content, when to use each, and how the terms differ in the US, UK, Europe and elsewhere. Includes a quick comparison table.",
+  "card_summary": "Length, purpose and regional differences — plus which one your application needs.",
+  "lede": "In the US and Canada a resume is a short job-application document and a CV is a long academic record. In the UK, Ireland, Europe and much of the world, “CV” simply means the job-application document. Here is how to know which to send.",
+  "tldr": [
+    "Resume (US/Canada): 1–2 pages, tailored to each job.",
+    "CV (US academic/medical): full career record, can run many pages.",
+    "CV (UK, EU, most of the world): same as a US resume — 1–2 pages.",
+    "Follow the wording in the job ad and the country you are applying in."
+  ],
+  "sections": [
+    {
+      "id": "table",
+      "heading": "CV vs resume at a glance",
+      "html": "<table><thead><tr><th></th><th>Resume</th><th>CV (academic sense)</th></tr></thead><tbody>\n<tr><td>Length</td><td>1–2 pages</td><td>2+ pages, no limit</td></tr>\n<tr><td>Purpose</td><td>Win an interview for one job</td><td>Complete record of academic work</td></tr>\n<tr><td>Tailored?</td><td>Yes, for every job</td><td>Rarely — it grows over time</td></tr>\n<tr><td>Contents</td><td>Summary, experience, skills, education</td><td>+ publications, research, teaching, grants, conferences</td></tr>\n<tr><td>Used for</td><td>Private-sector jobs</td><td>Academia, research, medicine, fellowships</td></tr>\n</tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "by-country",
+      "heading": "Which term is used where?",
+      "html": "<ul><li><b>US & Canada:</b> resume for jobs; CV for academia/medicine.</li><li><b>UK, Ireland, New Zealand:</b> CV for everything.</li><li><b>Australia, India, South Africa:</b> terms used interchangeably.</li><li><b>Continental Europe:</b> CV (often with a photo; Europass format is optional) — see <a href=\"/guides/cv-with-photo/\">CV with photo</a>.</li></ul>"
+    },
+    {
+      "id": "which",
+      "heading": "Which one should you send?",
+      "html": "<p>Mirror the job ad. If it says “submit your CV” in the UK, send a 2-page job CV. If a US university asks for a CV, send the full academic version. When unsure, a tailored 1–2 page document is the safe choice.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Make either one in CV Builder",
+    "intro": "The same app builds a concise resume or a longer CV — the sections simply expand.",
+    "items": [
+      {
+        "name": "Create a resume for each purpose",
+        "text": "Keep a 1-page job resume and a longer CV side by side."
+      },
+      {
+        "name": "Use Custom Sections for academic content",
+        "text": "Publications, Research, Teaching or Conferences."
+      },
+      {
+        "name": "Choose a matching template",
+        "text": "Conservative designs work well for academic CVs."
+      },
+      {
+        "name": "Export each as PDF",
+        "text": "Name them clearly: Name-Resume.pdf and Name-CV.pdf."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-4.webp",
+    "alt": "Professional resume builder additional sections: skills, links and QR codes, languages, certifications, references, custom sections"
+  },
+  "faq": [
+    {
+      "question": "Is a CV the same as a resume?",
+      "answer": "Outside North America, usually yes. In the US and Canada, a CV is a longer academic document, while a resume is a 1–2 page summary for job applications."
+    },
+    {
+      "question": "Is a CV longer than a resume?",
+      "answer": "In the academic sense, yes — a CV has no page limit. A UK/European job CV is typically 2 pages, similar to a resume."
+    },
+    {
+      "question": "Can one app create both a CV and a resume?",
+      "answer": "Yes. CV Builder lets you keep several documents and add custom sections, so you can maintain both."
+    }
+  ],
+  "related": [
+    "how-to-write-a-cv",
+    "cv-maker-app",
+    "resume-templates"
+  ]
+}

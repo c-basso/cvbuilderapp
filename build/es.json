@@ -1,195 +1,376 @@
 {
   "meta": {
-    "lang": "es",
-    "title": "Curriculum Vitae Gratis - Creador de CV Online | Plantillas Curriculum | 100+ Modelos CV",
-    "description": "Crea un currículum profesional con más de 100 plantillas, consejos expertos y exportación en PDF en iPhone y iPad.",
-    "keywords": "curriculum vitae, currículum, curriculum, cv, curriculum gratis, hacer curriculum, plantilla curriculum, cv gratis, currículum vitae, como hacer curriculum, hacer un curriculum, plantillas curriculum, cv plantilla, curriculum vitae gratis, curriculum vitae plantilla, plantillas cv, europass cv, que es cv, plantillas currículum vitae para rellenar gratis pdf, cv ats, cv harvard, cv examples",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/es/",
-    "og_title": "Curriculum Vitae Gratis - Creador de CV Online | Plantillas Curriculum",
-    "og_description": "Curriculum Vitae Gratis - la mejor aplicación para crear currículum vitae profesional. 100+ plantillas curriculum, consejos expertos y exportación a PDF.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "App para hacer currículum en iPhone | CV Builder: 100+ plantillas PDF",
+    "description": "Haz tu currículum en el celular en 15 minutos: más de 100 plantillas, secciones guiadas, foto y código QR, carta de presentación y exportación a PDF.",
+    "og_title": "CV Builder — app para crear tu currículum en el iPhone",
+    "twitter_title": "CV Builder — app para crear tu currículum en el iPhone",
     "og_locale": "es_ES",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/es/",
-    "twitter_title": "Curriculum Vitae Gratis - Creador de CV Online | Plantillas Curriculum",
-    "twitter_description": "Curriculum Vitae Gratis - la mejor aplicación para crear currículum vitae profesional. 100+ plantillas curriculum, consejos expertos y exportación a PDF. Hacer curriculum nunca fue tan fácil.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/es/",
-    "geo_region": "ES",
-    "geo_placename": "Spain"
+    "preload_image": "/assets/appstore/es/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/app/id1630645768",
+    "badge": "/assets/images/download-es.svg",
+    "name": "CV Maker – Crear Currículum",
+    "subtitle": "Plantillas y Carta Empleo",
+    "name_latam": "Currículum Pro - CV Maker"
+  },
+  "ui": {
+    "skip": "Ir al contenido",
+    "nav_main": "Menú principal",
+    "nav": {
+      "screenshots": "Capturas",
+      "how": "Cómo funciona",
+      "guides": "Guías",
+      "faq": "Preguntas"
+    },
+    "get_app": "Descargar",
+    "badge_alt": "Descárgalo en el App Store",
+    "badge_label": "Descargar CV Builder en el App Store",
+    "sticky_sub": "Gratis en el App Store",
+    "sticky_btn": "Obtener",
+    "inline_cta_1": "Olvídate del formato: créalo en CV Builder.",
+    "inline_cta_2": "¿Listo? Haz tu currículum en el iPhone ahora.",
+    "inline_cta_sub": "100+ plantillas · iPhone y iPad · Descarga gratis",
+    "aside_sub": "100+ plantillas · Carta de presentación · PDF",
+    "updated": "Actualizado el",
+    "by_team": "Equipo de CV Builder",
+    "quick_answer": "Respuesta rápida",
+    "on_this_page": "En esta página",
+    "faq_heading": "Preguntas frecuentes",
+    "related_heading": "Guías relacionadas",
+    "read_guide": "Leer guía"
   },
   "hero": {
-    "logo_alt": "Creador de Curriculum Vitae - Logo de aplicación profesional para crear currículum",
-    "logo_text": "Creador de CV",
-    "title": "Curriculum Vitae Gratis - Crea tu Currículum Profesional en Minutos",
-    "subtitle": "Mejor Aplicación para Crear Curriculum Vitae en iPhone y iPad",
-    "subheadline": "Crea tu curriculum vitae profesional de forma gratuita con la mejor aplicación creador de CV. Utiliza nuestro creador de curriculum online para elegir entre más de 100 plantillas curriculum diseñadas para todas las industrias y niveles profesionales. Obtén consejos expertos de escritura, personaliza tu diseño y descarga tu currículum vitae como un PDF de alta calidad listo para solicitudes de empleo. Comienza a crear tu curriculum perfecto hoy. Hacer curriculum nunca fue tan fácil con plantillas curriculum profesionales y consejos para crear un currículum vitae que destaque.",
-    "cta_url": "https://apps.apple.com/es/app/id1630645768",
-    "download_text": "Descargar Aplicación Creador de CV",
-    "download_alt": "Descargar Creador de CV en App Store",
-    "qr_alt": "Escanea el código QR para descargar la aplicación Creador de CV",
-    "qr_cta_text": "Escanea con tu teléfono para descargar",
-    "learn_more_text": "Saber Más Sobre el Creador de CV",
-    "phone_text": "Toca para crear tu curriculum vitae profesional"
+    "eyebrow": "App para crear currículum en iPhone y iPad",
+    "h1": "Haz tu currículum <em>en el iPhone</em> en 15 minutos",
+    "lede": "CV Builder es la app que da formato a tu CV por ti: más de 100 plantillas profesionales, secciones guiadas, carta de presentación a juego y exportación a PDF con un toque.",
+    "rating_aria": "",
+    "rating_text": "",
+    "rating_value": "",
+    "see_how": "Cómo funciona",
+    "chips_label": "Funciones",
+    "chips": [
+      "100+ plantillas",
+      "Exportar a PDF",
+      "Carta de presentación",
+      "Foto y código QR",
+      "Datos en tu dispositivo"
+    ],
+    "float_pdf": "Curriculum.pdf",
+    "float_pdf_sub": "Listo en 1 toque",
+    "intent_link": {
+      "guide": "como-hacer-un-curriculum-en-el-celular",
+      "text": "Guía completa: cómo hacer un currículum en el celular"
+    }
   },
-  "features": {
-    "title": "¿Por Qué Elegir el Creador de Curriculum Vitae? Todo lo que Necesitas para Crear un Currículum Destacado",
-    "subtitle": "Nuestro creador de curriculum vitae proporciona herramientas simples y plantillas curriculum profesionales para ayudarte a crear un currículum que llame la atención de los empleadores y te ayude a conseguir el trabajo de tus sueños.",
+  "download": {
+    "heading": "Descarga CV Builder gratis en el App Store",
+    "listed": "En el App Store: «CV Maker – Crear Currículum» (España) · «Currículum Pro - CV Maker» (México y Latinoamérica)",
+    "meta": [
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Gratis</strong> · compras dentro de la app",
+      "<strong>9</strong> idiomas en la app"
+    ],
+    "icon_alt": "Icono de la app CV Builder",
+    "qr_alt": "Código QR para descargar CV Builder en el App Store",
+    "qr_label": "Escanéalo con el iPhone"
+  },
+  "screenshots": {
+    "eyebrow": "Dentro de la app",
+    "heading": "Un creador de currículum pensado para el móvil",
+    "lede": "De la galería de plantillas al PDF terminado: todo se hace con una mano, sin ordenador y sin pelearte con el formato.",
+    "aria": "Capturas de la app, desplázate horizontalmente",
+    "dir": "/assets/appstore/es/",
     "items": [
       {
-        "title": "Creación Rápida y Fácil de Curriculum Vitae",
-        "description": "La guía intuitiva paso a paso de nuestro creador de CV te ayuda a construir un curriculum vitae completo y profesional en solo minutos. Sin dolores de cabeza de formato ni experiencia en diseño necesaria: simplemente completa tu información, elige una plantilla curriculum y estarás listo para solicitar empleos. Perfecto tanto para principiantes como para profesionales experimentados usando nuestro creador de curriculum online. Hacer curriculum gratis nunca fue tan sencillo.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "Más de 100 plantillas de currículum",
+        "text": "Diseños profesionales para cada sector y nivel. Ábrelos en «Vista previa PDF» antes de elegir.",
+        "alt": "App para hacer currículum en iPhone: galería de más de 100 plantillas de CV con botones Vista previa PDF",
+        "src": "/assets/appstore/es/screenshot-1.webp",
+        "src_sm": "/assets/appstore/es/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ Plantillas Curriculum Profesionales",
-        "description": "Explora nuestra extensa colección de plantillas curriculum y modelos de currículum vitae diseñados para diferentes industrias, niveles profesionales y tipos de trabajo. Ya seas un recién graduado, profesional de nivel medio o ejecutivo, tenemos la plantilla curriculum perfecta. Personaliza colores, fuentes y diseño para que coincidan con tu marca personal y estándares de la industria. Compatible con formato Europass CV y plantillas currículum vitae para rellenar gratis PDF.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Un CV listo para enviar",
+        "text": "Foto, contacto, enlaces y código QR ya colocados. Toca «Descargar PDF» y listo.",
+        "alt": "Currículum terminado con foto, experiencia laboral, habilidades y código QR creado con la app CV Builder",
+        "src": "/assets/appstore/es/screenshot-2.webp",
+        "src_sm": "/assets/appstore/es/screenshot-2-sm.webp"
       },
       {
-        "title": "Consejos Expertos y Ejemplos de Curriculum Vitae",
-        "description": "Obtén orientación profesional sobre cómo escribir sobre tu experiencia laboral, habilidades y logros de manera efectiva. Aprende qué buscan los empleadores con ejemplos reales de curriculum vitae que te muestran qué funciona. Nuestros consejos te ayudan a resaltar tus fortalezas y destacar entre otros candidatos. Incluye ejemplos de CV Harvard y CV ATS para máxima compatibilidad.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Carta de presentación a juego",
+        "text": "Escribe tu carta de presentación en la misma app y expórtala en PDF con el mismo estilo que tu currículum.",
+        "alt": "Creador de carta de presentación en la app CV Builder con botón Descargar PDF en iPhone",
+        "src": "/assets/appstore/es/screenshot-3.webp",
+        "src_sm": "/assets/appstore/es/screenshot-3-sm.webp"
       },
       {
-        "title": "Personaliza tu Curriculum Vitae",
-        "description": "Haz que tu curriculum vitae sea único añadiendo tu foto profesional, firma digital y códigos QR que enlacen directamente a tu perfil de LinkedIn o portafolio online. Estos toques modernos te ayudan a destacar y facilitan que los empleadores conozcan más sobre ti. Crea un currículum vitae que responda a la pregunta: ¿qué es CV? con un ejemplo profesional.",
-        "icon": "📱"
+        "n": 4,
+        "title": "Todas las secciones que necesitas",
+        "text": "Habilidades, idiomas, certificaciones, referencias, enlaces y códigos QR, y secciones personalizadas.",
+        "alt": "Secciones adicionales del currículum: habilidades, enlaces y códigos QR, idiomas, certificaciones, referencias y secciones personalizadas",
+        "src": "/assets/appstore/es/screenshot-4.webp",
+        "src_sm": "/assets/appstore/es/screenshot-4-sm.webp"
       },
       {
-        "title": "Descarga como PDF de Alta Calidad",
-        "description": "Exporta tu curriculum vitae como un PDF de alta calidad listo para imprimir que se ve profesional en pantalla y papel. Perfecto para enviar por correo electrónico a empleadores, subir a sitios de trabajo o imprimir para entrevistas. Tu curriculum vitae mantendrá su formato y apariencia profesional en todas las plataformas. Plantillas currículum vitae para rellenar gratis PDF disponibles.",
-        "icon": "📄"
-      },
-      {
-        "title": "Creador de Carta de Presentación Incluido",
-        "description": "Completa tu solicitud de empleo con nuestro creador de cartas de presentación integrado. Proporcionamos ejemplos profesionales de cartas de presentación y plantillas que coinciden con el estilo de tu curriculum vitae. Crea documentos coincidentes para un paquete de solicitud completo y cohesivo que impresione a los gerentes de contratación.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Editor fácil de usar",
+        "text": "Cada sección muestra su porcentaje completado y puedes guardar varios currículums para distintas ofertas.",
+        "alt": "Editor de currículum fácil de usar con introducción, sobre mí, foto, contactos, educación y experiencia laboral",
+        "src": "/assets/appstore/es/screenshot-5.webp",
+        "src_sm": "/assets/appstore/es/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "Preguntas Frecuentes Sobre el Creador de Curriculum Vitae",
-    "subtitle": "Todo lo que necesitas saber sobre cómo crear curriculum vitae profesionales con nuestro creador de CV, la mejor aplicación para hacer curriculum.",
+  "steps": {
+    "eyebrow": "Cómo funciona",
+    "heading": "Tu currículum en PDF en 4 pasos",
+    "intro": "El editor guiado te dice qué poner en cada sección para que no olvides nada de lo que buscan los reclutadores.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "¿Qué hace que esta sea la mejor aplicación para crear curriculum vitae?",
-        "answer": "Nuestra aplicación se destaca como la mejor opción para crear curriculum vitae con más de 100 plantillas curriculum profesionales, consejos expertos de escritura, opciones fáciles de personalización y exportación perfecta a PDF. Hemos diseñado esta aplicación específicamente para usuarios de iPhone y iPad que quieren crear curriculum vitae profesionales de forma rápida y fácil usando nuestro creador de curriculum online. Hacer curriculum gratis nunca fue tan sencillo."
+        "name": "Introduce tus datos",
+        "text": "Secciones guiadas — introducción, sobre mí, foto, contactos, educación, experiencia laboral — te indican qué escribir y cuánto te falta."
       },
       {
-        "question": "¿Puedo usar el creador de curriculum vitae sin experiencia en diseño?",
-        "answer": "¡Absolutamente! Nuestro creador de CV está diseñado para todos, independientemente de la experiencia en diseño. Nuestra guía paso a paso y las plantillas curriculum prediseñadas hacen que sea fácil crear un curriculum vitae de aspecto profesional en minutos. El creador de curriculum online hace que el proceso sea simple e intuitivo. Como hacer curriculum es más fácil que nunca."
+        "name": "Añade lo que te hace destacar",
+        "text": "Habilidades, idiomas, certificaciones, referencias, enlaces y códigos QR, firma o secciones personalizadas."
       },
       {
-        "question": "¿En qué formato de archivo puedo descargar mi curriculum vitae?",
-        "answer": "Puedes descargar tu curriculum vitae como un archivo PDF de alta calidad que es perfecto para imprimir, enviar por correo electrónico a empleadores o subir a sitios web de solicitudes de empleo. El PDF mantiene todo el formato y se ve profesional en cualquier dispositivo. Plantillas currículum vitae para rellenar gratis PDF disponibles para descarga inmediata."
+        "name": "Elige una de las 100+ plantillas",
+        "text": "Cambia de diseño cuando quieras y toca «Vista previa PDF» para ver tu contenido real."
       },
       {
-        "question": "¿Son las plantillas curriculum adecuadas para todas las industrias?",
-        "answer": "Sí, nuestra colección incluye plantillas curriculum y modelos de currículum vitae diseñados para diversas industrias, incluyendo tecnología, salud, finanzas, educación, marketing y más. Cada plantilla curriculum puede personalizarse para que coincida con los requisitos específicos de tu industria y estilo personal. Compatible con formato Europass CV y CV ATS para máxima compatibilidad con sistemas de seguimiento de candidatos."
-      },
-      {
-        "question": "¿Funciona el creador de curriculum vitae en iPhone y iPad?",
-        "answer": "Sí, nuestra aplicación está optimizada para dispositivos iPhone e iPad. Puedes crear y editar tu curriculum vitae en cualquier dispositivo iOS usando nuestro creador de curriculum online, lo que hace conveniente trabajar en tu currículum dondequiera que estés. Hacer curriculum gratis en cualquier momento y lugar."
-      },
-      {
-        "question": "¿Cuál es la diferencia entre este creador de curriculum vitae y otros creadores de CV?",
-        "answer": "Nuestra aplicación es la mejor opción para crear curriculum vitae porque combina funciones poderosas con facilidad de uso. A diferencia de los creadores básicos de CV, ofrecemos más de 100 plantillas curriculum profesionales, consejos expertos, ejemplos de curriculum vitae y exportación perfecta a PDF. Nuestro creador de curriculum online hace que sea fácil crear curriculum vitae profesionales que destaquen ante los empleadores. Incluye plantillas currículum vitae para rellenar gratis PDF y soporte para CV ATS y CV Harvard."
+        "name": "Descarga el PDF y postúlate",
+        "text": "Un toque y tienes un PDF listo para enviar o imprimir. Añade una carta de presentación a juego."
       }
     ]
   },
-  "app_info": {
-    "name": "Creador de CV",
-    "alternate_name": "Generador de currículum",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "EUR"
+  "guides": {
+    "eyebrow": "Guías",
+    "title": "Guías para hacer tu currículum",
+    "lede": "Respuestas paso a paso a las dudas más buscadas, y cómo resolverlas con CV Builder.",
+    "labels": {
+      "home": "Inicio",
+      "guides": "Guías",
+      "reading_time": "{n} min de lectura"
+    },
+    "hub": {
+      "title": "Guías de currículum: cómo hacer un CV y ejemplos | CV Builder",
+      "description": "Guías paso a paso: cómo hacer un currículum en el celular, guardarlo en PDF, perfil profesional, CV Harvard, carta de presentación y CV sin experiencia.",
+      "eyebrow": "Guías de currículum",
+      "h1": "Guías: cómo hacer un currículum",
+      "lede": "Respuestas paso a paso a lo que más buscan quienes buscan empleo: desde hacer el currículum en el celular hasta el formato Harvard o superar los filtros ATS. Cada guía termina con cómo hacerlo en CV Builder.",
+      "cta": "Crea tu currículum mientras lees."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Guías"
+      },
+      {
+        "id": "more",
+        "title": "Más guías"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "Preguntas",
+    "heading": "Preguntas frecuentes sobre cómo crear tu currículum",
+    "learn_more_label": "Saber más",
+    "learn_more_aria": "Saber más:"
+  },
+  "cta": {
+    "eyebrow": "Tu próximo empleo empieza aquí",
+    "heading": "Crea tu currículum ahora y postúlate hoy",
+    "text": "Descarga CV Builder gratis, elige una plantilla y exporta tu primer PDF en minutos."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/es/app/id1630645768",
-    "cta_text": "Descargar Aplicación Creador de CV",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Política de Privacidad",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Términos de Uso",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Soporte",
-    "copyright": "© 2025 c-basso. Todos los derechos reservados. | Creador de Curriculum Vitae - Mejor Aplicación para Crear CV | Curriculum Vitae Gratis | Plantillas Curriculum Profesionales"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/es/app/id1630645768",
-    "text": "📱 Descargar Aplicación Creador de CV"
-  },
-  "geo": {
-    "facts": {
-      "title": "Datos clave",
-      "badge": "Última actualización: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "plantillas"
-        },
-        {
-          "value": "PDF",
-          "label": "exportación PDF"
-        },
-        {
-          "value": "iPhone y iPad",
-          "label": "dispositivos móviles"
-        },
-        {
-          "value": "17",
-          "label": "idiomas"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Cómo se compara CV Builder",
-      "subtitle": "Una comparación neutral de dónde una app especializada destaca y dónde alternativas más simples todavía pueden servir.",
-      "columns": {
-        "category": "Categoría",
-        "primary": "CV Builder",
-        "secondary": "Editor de documentos",
-        "tertiary": "Archivos de plantilla"
+    "about": "App para hacer tu currículum en iPhone y iPad: más de 100 plantillas, cartas de presentación y exportación a PDF con un toque. En el App Store: «CV Maker – Crear Currículum».",
+    "app_heading": "App",
+    "download": "Descargar en el App Store",
+    "all_guides": "Todas las guías",
+    "support": "Soporte",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "languages_heading": "Idiomas",
+    "copyright": "© {year} c-basso. CV Builder — app para crear currículum en iPhone y iPad.",
+    "apple_mark": "App Store es una marca de servicio de Apple Inc.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Plantillas incluidas",
-          "primary": "100+",
-          "secondary": "Manual",
-          "tertiary": "Varía"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "tr",
+        "url": "/tr/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Inicio",
+    "faq": [
+      {
+        "question": "¿Cómo hago un currículum desde el celular?",
+        "answer": "Descarga CV Builder, completa las secciones guiadas (contactos, sobre mí, experiencia, educación, habilidades), elige una plantilla y toca «Descargar PDF». La mayoría termina en 15–30 minutos.",
+        "guide": "como-hacer-un-curriculum-en-el-celular"
+      },
+      {
+        "question": "¿Puedo crear mi currículum gratis?",
+        "answer": "CV Builder se descarga gratis e incluye una prueba gratuita. El acceso completo a todas las plantillas se desbloquea con una suscripción o un pago único de por vida; los precios aparecen en la app antes de pagar.",
+        "guide": "crear-curriculum-gratis"
+      },
+      {
+        "question": "¿Cómo guardo mi currículum en PDF en el iPhone?",
+        "answer": "En CV Builder, abre «Vista previa PDF», revísalo y toca «Descargar PDF» para guardarlo en Archivos o enviarlo por correo o WhatsApp.",
+        "guide": "guardar-curriculum-en-pdf-iphone"
+      },
+      {
+        "question": "¿Qué pongo en el perfil profesional?",
+        "answer": "2–4 frases: tu profesión y años de experiencia, tu logro principal con cifras y qué aportarás a la empresa. En la app es la sección «Sobre mí».",
+        "guide": "perfil-profesional-curriculum"
+      },
+      {
+        "question": "¿Qué es el CV formato Harvard?",
+        "answer": "Un currículum sobrio y cronológico, de una página, con datos personales, formación, experiencia y habilidades sin elementos decorativos. Puedes hacerlo con una plantilla sencilla de una columna.",
+        "guide": "cv-formato-harvard"
+      },
+      {
+        "question": "¿Puedo escribir una carta de presentación en la app?",
+        "answer": "Sí. CV Builder incluye un creador de cartas de presentación con el mismo diseño que tu currículum, exportable en PDF.",
+        "guide": "carta-de-presentacion"
+      },
+      {
+        "question": "¿Cómo hago un currículum sin experiencia?",
+        "answer": "Pon la formación primero y añade prácticas, proyectos o voluntariado con «Secciones personalizadas». Una página es suficiente.",
+        "guide": "curriculum-sin-experiencia"
+      },
+      {
+        "question": "¿Qué plantilla de currículum elijo?",
+        "answer": "Para banca, administración o sanidad, una plantilla clásica de una columna; para tecnología, marketing o diseño, una moderna con color. Hay más de 100 y puedes verlas con tus datos.",
+        "guide": "plantillas-de-curriculum"
+      },
+      {
+        "question": "¿Mi currículum pasará los filtros ATS?",
+        "answer": "CV Builder exporta PDF con texto real y nombres de sección estándar. Para portales de grandes empresas, elige una plantilla sencilla y usa las palabras clave de la oferta.",
+        "guide": "cv-ats"
+      },
+      {
+        "question": "¿Puedo tener varios currículums para distintas ofertas?",
+        "answer": "Sí. Guarda un currículum por tipo de puesto y adapta el perfil, las habilidades y el orden de los logros.",
+        "guide": "adaptar-curriculum-a-una-oferta"
+      },
+      {
+        "question": "¿Debo poner foto en el currículum?",
+        "answer": "En España y gran parte de Latinoamérica es habitual; en EE. UU. y Reino Unido se recomienda no ponerla. La app tiene sección «Foto» y firma.",
+        "guide": "curriculum-con-foto"
+      },
+      {
+        "question": "¿Dónde se guardan mis datos?",
+        "answer": "Los datos de tu currículum se guardan en tu dispositivo. El desarrollador no vende tu información personal.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Maker – Crear Currículum",
+          "Currículum Pro - CV Maker",
+          "Creador de currículum"
+        ],
+        "description": "App para crear currículum y CV en iPhone y iPad con más de 100 plantillas, cartas de presentación y exportación a PDF.",
+        "inLanguage": "es",
+        "installUrl": "https://apps.apple.com/app/id1630645768",
+        "offers": {
+          "priceCurrency": "EUR"
         },
-        {
-          "label": "Flujo móvil",
-          "primary": "iPhone y iPad",
-          "secondary": "Genérico",
-          "tertiary": "Depende del archivo"
-        },
-        {
-          "label": "Exportación PDF",
-          "primary": "Incluido",
-          "secondary": "Depende del editor",
-          "tertiary": "Depende del origen"
-        },
-        {
-          "label": "Cartas de presentación",
-          "primary": "Incluido",
-          "secondary": "Por separado",
-          "tertiary": "Por separado"
-        },
-        {
-          "label": "Mejor opción para",
-          "primary": "Crear un CV completo rápidamente",
-          "secondary": "Editar un documento existente",
-          "tertiary": "Empezar desde una plantilla"
-        }
-      ]
+        "featureList": [
+          "Más de 100 plantillas de currículum",
+          "Editor guiado paso a paso",
+          "Exportación a PDF con un toque",
+          "Carta de presentación",
+          "Foto y firma",
+          "Enlaces y códigos QR",
+          "Varios currículums",
+          "Datos guardados en el dispositivo"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "App para hacer tu currículum en iPhone y iPad y guías gratuitas para escribirlo."
+      }
     }
   }
 }

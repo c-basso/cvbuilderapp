@@ -105,3 +105,23 @@ export is premium. A new page must stay honest.
 - ✅ #3 PT home: meta description mentions "CV Europass (modelo europeu)", the hero lede links both guides, and a new FAQ
   item "Como editar ou atualizar o CV Europass?" links to the new guide. Title unchanged.
 - ✅ #4 RU guide title/H1 → "Как создать резюме на айфоне"; PL guide title → "Jak zrobić CV na iPhone (telefonie)".
+
+## 6. Re-check 2026-10-24 (export 2026-07-25 → 2026-10-22)
+
+Totals: **37.5k impressions (+19%), 128 clicks (+25%), CTR 0.34%**. ~70% overlap with the baseline window, and only
+~3.5 weeks on the new template, so treat this as direction, not proof.
+
+- PT home did **not** drop after the redesign: 21.7k impr, 49 clicks, pos 18.1 (was 19.6). "editar cv europass" cluster
+  still ranks on `/pt/` at pos ~10 with CTR 0.1–0.3%.
+- `/pt/guias/editar-cv-europass/` barely shows yet (46 impr, pos 8.5). `curriculo-europass` also ranks for edit queries
+  (pos 12–22) → three PT pages share the cluster.
+- Guides are indexed (115 pages, 2.7k impr, 8 clicks); most non-PT guides sit at pos 60–90.
+- RU: 46 clicks, CTR 4%. "как создать резюме на айфоне" on `/ru/`: 117 impr, pos 4.1, **0 clicks** → snippet problem.
+- EN/ES homes: brand look-alike traffic only ("cvbuilder"). FR "CV Designer" rose to pos 9–10 — still ignore.
+
+Done:
+- ✅ RU home meta description now starts with "Как создать резюме на айфоне…"; hero lede links the iPhone guide.
+- ✅ PT: `fazer-curriculo-gratis` and `modelos-de-curriculo` now list `editar-cv-europass` in related guides
+  (more internal links to the edit guide).
+
+Next re-check: ~2026-11-15, compare `/pt/guias/editar-cv-europass/` impressions and `/ru/` CTR.

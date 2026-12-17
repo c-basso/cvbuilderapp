@@ -1,0 +1,83 @@
+{
+  "priority": 6,
+  "keyword": "how to tailor your resume to a job description",
+  "eyebrow": "Strategy",
+  "nav_label": "Tailor your resume",
+  "cluster": "main",
+  "title": "How to Tailor Your Resume to a Job Description (in 10 Minutes)",
+  "h1": "How to Tailor Your Resume to Each Job",
+  "description": "A 10-minute, 5-step method to tailor your resume to a job description: match keywords, reorder bullets, rewrite your summary, keep versions.",
+  "card_summary": "A repeatable 10-minute routine to match every application to the job ad.",
+  "lede": "Sending the same resume everywhere is the most common reason for silence. Tailoring doesn’t mean rewriting from scratch — it’s a 10-minute routine once you have a solid base resume.",
+  "tldr": [
+    "Keep a master resume plus one version per job type.",
+    "Match the job title, top skills and tools from the ad.",
+    "Reorder bullets so the most relevant proof comes first.",
+    "Rewrite the summary for the specific role."
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "heading": "The 5-step tailoring routine",
+      "html": "<ol><li><b>Scan the ad</b> and list the job title, the top 5 requirements and any tools/certifications.</li><li><b>Update the headline and summary</b> to use that job title and your most relevant result.</li><li><b>Reorder bullets</b> under each role — most relevant first; cut ones that don’t matter for this job.</li><li><b>Adjust Skills</b> to mirror the ad’s exact wording.</li><li><b>Check length</b> and export a fresh PDF with a clear file name.</li></ol>",
+      "cta_after": true
+    },
+    {
+      "id": "example",
+      "heading": "Before and after",
+      "html": "<div class=\"example\"><b>Job ad asks for:</b> “stakeholder management, Jira, agile delivery”.<br><b>Before:</b> Worked with different teams on projects.<br><b>After:</b> Managed agile delivery for 3 cross-functional squads in Jira, aligning 12 stakeholders across product and sales.</div>"
+    },
+    {
+      "id": "versions",
+      "heading": "How many versions should you keep?",
+      "html": "<p>One per <em>job type</em>, not per application. For example: “Project Manager – Tech”, “Project Manager – Construction”, “Operations”. Then make small edits for each application.</p>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Keep multiple tailored resumes in CV Builder",
+    "intro": "CV Builder stores multiple resumes, so you can keep a version for every job type on your phone.",
+    "outro": "Pair each version with a tailored <a href=\"/guides/cover-letter-app/\">cover letter</a>.",
+    "items": [
+      {
+        "name": "Build your master resume",
+        "text": "Complete every section once."
+      },
+      {
+        "name": "Create a version per job type",
+        "text": "Keep several resumes side by side in the app."
+      },
+      {
+        "name": "Edit Summary, Skills and bullet order",
+        "text": "Use the job ad’s wording."
+      },
+      {
+        "name": "Export a fresh PDF",
+        "text": "Apply within minutes — even from your phone."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-5.webp",
+    "alt": "Easy resume editor menu with intro, summary, photo, contacts, education and work experience completion percentages"
+  },
+  "faq": [
+    {
+      "question": "Should I tailor my resume for every job?",
+      "answer": "Yes, at least lightly. Matching the job title, key skills and summary to the ad improves both ATS matching and recruiter interest."
+    },
+    {
+      "question": "How do I keep multiple versions of my resume?",
+      "answer": "Keep one version per job type. CV Builder lets you store multiple resumes in the app and export each as a PDF."
+    },
+    {
+      "question": "How long does tailoring take?",
+      "answer": "About 10 minutes once you have a strong base resume."
+    }
+  ],
+  "related": [
+    "ats-friendly-resume",
+    "resume-summary-examples",
+    "cover-letter-app"
+  ]
+}

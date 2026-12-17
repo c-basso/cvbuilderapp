@@ -1,0 +1,75 @@
+{
+  "priority": 4,
+  "en": "cv-maker-app",
+  "keyword": "cv maker",
+  "eyebrow": "Apps",
+  "nav_label": "CV Maker app",
+  "cluster": "main",
+  "title": "CV Maker app: in minuten een professioneel cv op iPhone",
+  "h1": "CV Maker: je cv maken zonder opmaakgedoe",
+  "description": "Wat doet een cv maker, voor wie is het handig en hoe maak je er in een kwartier een professioneel cv mee op je iPhone of iPad? Met de stappen in de app.",
+  "card_summary": "Wat een cv maker doet en hoe je hem gebruikt.",
+  "lede": "Een cv maker zet jouw inhoud automatisch in een strakke lay-out. Jij focust op wat je schrijft, de app regelt hoe het eruitziet.",
+  "tldr": [
+    "Invullen per sectie, opmaak automatisch.",
+    "Wisselen van sjabloon zonder opnieuw te typen.",
+    "Export als PDF.",
+    "Ideaal voor starters, switchers en ervaren professionals."
+  ],
+  "sections": [
+    {
+      "id": "wat",
+      "heading": "Wat doet een cv maker?",
+      "html": "<ul><li>Begeleidt je langs alle vaste onderdelen.</li><li>Past sjablonen toe met consistente marges en lettertypen.</li><li>Maakt een PDF die er overal hetzelfde uitziet.</li></ul>",
+      "cta_after": true
+    },
+    {
+      "id": "voorwie",
+      "heading": "Voor wie?",
+      "html": "<ul><li><b>Studenten en starters</b>: eerste cv met opleiding en stages.</li><li><b>Carrièreswitchers</b>: overdraagbare vaardigheden laten zien.</li><li><b>Ervaren professionals</b>: resultaten en loopbaan helder presenteren.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Zo werkt CV Maker (CV Builder)",
+    "intro": "In de App Store heet de app “CV Maker – Sollicitatie”. De app is beschikbaar in het Nederlands.",
+    "outro": "PDF-export en alle sjablonen horen bij premium (met gratis proefperiode).",
+    "items": [
+      {
+        "name": "Secties invullen",
+        "text": "Stap voor stap."
+      },
+      {
+        "name": "Sjabloon kiezen",
+        "text": "Meer dan 100."
+      },
+      {
+        "name": "Foto en QR-code",
+        "text": "Optioneel toevoegen."
+      },
+      {
+        "name": "PDF downloaden",
+        "text": "Met één tik."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "Kant-en-klaar cv met foto, werkervaring, vaardigheden en QR-code gemaakt in de CV Builder-app"
+  },
+  "faq": [
+    {
+      "question": "Heet de app CV Maker of CV Builder?",
+      "answer": "Het is dezelfde app: in de Nederlandse App Store heet hij “CV Maker – Sollicitatie”."
+    },
+    {
+      "question": "Werkt het op de iPad?",
+      "answer": "Ja, op iPhone en iPad."
+    }
+  ],
+  "related": [
+    "cv-app",
+    "cv-voorbeeld-sjablonen",
+    "motivatiebrief-schrijven"
+  ]
+}

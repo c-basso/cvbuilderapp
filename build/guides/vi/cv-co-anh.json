@@ -1,0 +1,71 @@
+{
+  "priority": 13,
+  "en": "cv-with-photo",
+  "keyword": "cv có ảnh",
+  "eyebrow": "Ảnh",
+  "nav_label": "CV có ảnh",
+  "cluster": "more",
+  "title": "CV có nên để ảnh không? Quy tắc theo quốc gia và công ty",
+  "h1": "Ảnh trong CV: có nên để không?",
+  "description": "CV có nên để ảnh không: thói quen của công ty Việt Nam, công ty nước ngoài, Mỹ, Anh và châu Âu, tiêu chuẩn ảnh đẹp và cách thêm hoặc bỏ ảnh trong app iPhone.",
+  "card_summary": "Thói quen từng nước và tiêu chuẩn ảnh CV.",
+  "lede": "Công ty Việt Nam thường thích CV có ảnh, nhưng CV tiếng Anh cho một số nước thì không nên. Xem kỹ trước khi gửi.",
+  "tldr": [
+    "Công ty Việt Nam: thường có ảnh.",
+    "Mỹ, Anh, Canada: không để ảnh.",
+    "Đức, Nhật: thường có.",
+    "Nếu để: ảnh chân dung chính diện, nền trơn, trang phục lịch sự."
+  ],
+  "sections": [
+    {
+      "id": "quoc-gia",
+      "heading": "Theo quốc gia",
+      "html": "<table><thead><tr><th>Quốc gia / công ty</th><th>Ảnh</th></tr></thead><tbody><tr><td>Công ty Việt Nam</td><td>Thường có</td></tr><tr><td>Mỹ, Anh, Canada</td><td>Không</td></tr><tr><td>Đức, Nhật Bản</td><td>Thường có</td></tr><tr><td>Công ty nước ngoài tại Việt Nam</td><td>Theo yêu cầu tin tuyển dụng</td></tr></tbody></table>",
+      "cta_after": true
+    },
+    {
+      "id": "tieu-chuan",
+      "heading": "Ảnh CV đẹp",
+      "html": "<ul><li>Chụp trong 6 tháng gần đây.</li><li>Chính diện, cười nhẹ.</li><li>Nền sáng, trơn.</li><li>Trang phục hợp với vị trí.</li></ul>",
+      "app_after": true
+    }
+  ],
+  "steps": {
+    "heading": "Thêm hoặc bỏ ảnh trong CV Builder",
+    "intro": "Có cả mẫu có ảnh và không ảnh, đổi qua lại theo từng công ty.",
+    "outro": "Xuất PDF thuộc gói premium (có dùng thử miễn phí).",
+    "items": [
+      {
+        "name": "Mẫu có ảnh",
+        "text": "Hoặc không ảnh."
+      },
+      {
+        "name": "Thêm ảnh",
+        "text": "Từ thư viện hoặc camera."
+      },
+      {
+        "name": "Download PDF",
+        "text": "Cho từng vị trí."
+      }
+    ]
+  },
+  "screenshot": {
+    "src": "/assets/appstore/screenshot-2.webp",
+    "alt": "CV tiếng Anh hoàn chỉnh có ảnh, kinh nghiệm, kỹ năng và mã QR trong ứng dụng CV Builder"
+  },
+  "faq": [
+    {
+      "question": "Dùng ảnh selfie được không?",
+      "answer": "Không nên. Hãy chọn ảnh chuyên nghiệp."
+    },
+    {
+      "question": "Ứng tuyển công ty Mỹ có nên để ảnh?",
+      "answer": "Không nên, theo thông lệ chống phân biệt đối xử."
+    }
+  ],
+  "related": [
+    "mau-cv",
+    "cv-va-resume",
+    "cv-cong-ty-nuoc-ngoai"
+  ]
+}

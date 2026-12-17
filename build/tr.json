@@ -1,195 +1,370 @@
 {
   "meta": {
-    "lang": "tr",
-    "title": "CV Oluşturucu - profesyonel CV hazırlama uygulaması | 100+ CV şablonu",
-    "description": "CV Oluşturucu ile profesyonel CV hazırlayın. 100+ CV şablonu, yazım ipuçları ve PDF dışa aktarma özellikleriyle iPhone ve iPad için güçlü bir CV uygulaması.",
-    "keywords": "cv oluşturucu, cv hazırlama, özgeçmiş hazırlama, cv şablonu, resume builder, profesyonel cv, pdf cv, cv örneği",
-    "author": "Vladimir Ivakhnenko",
-    "og_url": "https://cvbuilderapp.com/tr/",
-    "og_title": "CV Oluşturucu | 100+ şablonla profesyonel CV hazırlayın",
-    "og_description": "CV Oluşturucu ile profesyonel CV hazırlayın. 100+ şablon, içerik önerileri ve PDF çıktısı sayesinde iPhone ve iPad üzerinde başvuru belgesi oluşturabilirsiniz.",
-    "og_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "og_site_name": "CV Builder",
+    "title": "CV Hazırlama Uygulaması (iPhone) | 100+ Şablon, PDF, Ön Yazı",
+    "description": "CV’nizi telefondan 15 dakikada hazırlayın: 100’den fazla şablon, adım adım bölümler, fotoğraf ve QR kod, ön yazı ve tek dokunuşla PDF. Uygulama Türkçe.",
+    "og_title": "CV Builder — iPhone’da CV hazırlama uygulaması",
+    "twitter_title": "CV Builder — iPhone’da CV hazırlama uygulaması",
     "og_locale": "tr_TR",
-    "og_logo": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "twitter_url": "https://cvbuilderapp.com/tr/",
-    "twitter_title": "CV Oluşturucu | 100+ şablonla profesyonel CV hazırlayın",
-    "twitter_description": "CV Oluşturucu ile profesyonel CV hazırlayın. 100+ CV şablonu, yazım ipuçları ve PDF dışa aktarma özellikleriyle iPhone ve iPad için güçlü bir CV uygulaması.",
-    "twitter_image": "https://cvbuilderapp.com/assets/images/logo.webp",
-    "app_store_id": "1630645768",
-    "canonical": "https://cvbuilderapp.com/tr/",
-    "geo_region": "TR",
-    "geo_placename": "Turkey"
+    "preload_image": "/assets/appstore/screenshot-2.webp"
+  },
+  "header": {
+    "app_name": "CV Builder"
+  },
+  "theme": {
+    "font_href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap",
+    "font_family": "",
+    "css": ""
+  },
+  "store": {
+    "url": "https://apps.apple.com/tr/app/id1630645768?l=tr",
+    "badge": "/assets/images/download-tr.svg",
+    "name": "CV Oluşturucu - Özgeçmiş",
+    "subtitle": "100+ Şablon, PDF ve Ön Yazı"
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "nav_main": "Ana menü",
+    "nav": {
+      "screenshots": "Ekran görüntüleri",
+      "how": "Nasıl çalışır",
+      "guides": "Rehberler",
+      "faq": "SSS"
+    },
+    "get_app": "İndir",
+    "badge_alt": "App Store’dan İndirin",
+    "badge_label": "CV Builder uygulamasını App Store’dan indirin",
+    "sticky_sub": "4,1★ · App Store’da ücretsiz",
+    "sticky_btn": "İndir",
+    "inline_cta_1": "Biçimlendirmeyle uğraşmayın: CV’nizi CV Builder ile hazırlayın.",
+    "inline_cta_2": "Hazır mısınız? CV’nizi şimdi iPhone’da hazırlayın.",
+    "inline_cta_sub": "4,1★ · 27 puan · iPhone ve iPad · Ücretsiz indirme",
+    "aside_sub": "100+ şablon · Ön yazı · PDF · 4,1★",
+    "updated": "Güncellendi:",
+    "by_team": "CV Builder ekibi",
+    "quick_answer": "Kısaca",
+    "on_this_page": "Bu sayfada",
+    "faq_heading": "Sık sorulan sorular",
+    "related_heading": "Bunları da okuyun",
+    "read_guide": "Rehberi oku"
   },
   "hero": {
-    "logo_alt": "CV Oluşturucu uygulama logosu",
-    "logo_text": "CV Oluşturucu",
-    "title": "Dakikalar içinde profesyonel CV hazırlayın",
-    "subtitle": "iPhone ve iPad için CV hazırlama uygulaması",
-    "subheadline": "CV Oluşturucu, iş başvuruları için düzenli ve profesyonel bir CV hazırlamanıza yardımcı olur. 100+ şablon, içerik önerileri ve PDF çıktısı ile süreci daha hızlı ve daha kolay hale getirir.",
-    "cta_url": "https://apps.apple.com/tr/app/id1630645768",
-    "download_text": "CV Oluşturucu uygulamasını indir",
-    "download_alt": "CV Oluşturucu uygulamasını App Store’dan indir",
-    "qr_alt": "CV Oluşturucu uygulamasını indirmek için QR kodunu tara",
-    "qr_cta_text": "İndirmek için telefonunla tara",
-    "learn_more_text": "CV Oluşturucu hakkında daha fazla bilgi",
-    "phone_text": "Profesyonel CV hazırlamak için dokun"
+    "eyebrow": "iPhone ve iPad için CV uygulaması",
+    "h1": "CV’nizi <em>iPhone’da</em> 15 dakikada hazırlayın",
+    "lede": "CV Builder, biçimlendirmeyi sizin yerinize yapan CV uygulamasıdır: 100’den fazla profesyonel şablon, adım adım bölümler, uyumlu ön yazı ve tek dokunuşla PDF.",
+    "rating_aria": "5 üzerinden 4,1 puan, App Store’da 27 değerlendirme",
+    "rating_text": "4,1 · App Store’da 27 puan",
+    "rating_value": "4,1",
+    "see_how": "Nasıl çalışır",
+    "chips_label": "Özellikler",
+    "chips": [
+      "100+ şablon",
+      "PDF dışa aktarma",
+      "Ön yazı",
+      "Fotoğraf ve QR kod",
+      "Veriler cihazda"
+    ],
+    "float_pdf": "CV.pdf",
+    "float_pdf_sub": "Tek dokunuşla hazır",
+    "intent_link": {
+      "guide": "telefondan-cv-hazirlama",
+      "text": "Tam rehber: telefondan CV nasıl hazırlanır"
+    }
   },
-  "features": {
-    "title": "Etkili bir CV için gerekli temel özellikler",
-    "subtitle": "Şablon seçiminden PDF çıktısına kadar, CV hazırlama sürecindeki ana araçlar tek bir uygulamada bulunur.",
+  "download": {
+    "heading": "CV Builder uygulamasını App Store’dan ücretsiz indirin",
+    "listed": "App Store’da: “CV Oluşturucu - Özgeçmiş” · 100+ Şablon, PDF ve Ön Yazı",
+    "meta": [
+      "<strong>4,1★</strong> 27 puan",
+      "<strong>iPhone · iPad</strong>",
+      "<strong>iOS 18.6+</strong>",
+      "<strong>Ücretsiz</strong> · uygulama içi satın alma"
+    ],
+    "icon_alt": "CV Builder uygulama simgesi",
+    "qr_alt": "CV Builder uygulamasını App Store’dan indirmek için QR kod",
+    "qr_label": "iPhone ile tarayın"
+  },
+  "screenshots": {
+    "eyebrow": "Uygulamanın içi",
+    "heading": "Telefon için tasarlanmış CV oluşturucu",
+    "lede": "Şablon galerisinden son PDF’e kadar her şey tek elle: bilgisayar yok, biçimlendirme derdi yok. (Ekran görüntüleri İngilizce sürümü gösterir; uygulama Türkçe de kullanılabilir.)",
+    "aria": "Uygulama ekran görüntüleri, yatay kaydırın",
+    "dir": "/assets/appstore/",
     "items": [
       {
-        "title": "Adım adım hızlı CV hazırlama",
-        "description": "Deneyim, eğitim ve becerilerinizi düzenli biçimde ekleyebilir, karmaşık biçimlendirme ile uğraşmadan CV’nizi tamamlayabilirsiniz.",
-        "icon": "⚡"
+        "n": 1,
+        "title": "100’den fazla CV şablonu",
+        "text": "Her sektör ve kariyer düzeyi için profesyonel tasarımlar. Seçmeden önce PDF önizlemesine bakın.",
+        "alt": "iPhone’da CV hazırlama uygulaması: 100’den fazla özgeçmiş şablonu ve PDF önizleme düğmeleri",
+        "src": "/assets/appstore/screenshot-1.webp",
+        "src_sm": "/assets/appstore/screenshot-1-sm.webp"
       },
       {
-        "title": "100+ profesyonel CV şablonu",
-        "description": "Modern, sade veya kurumsal şablonlar arasından seçim yapın; renkleri ve yazı tiplerini kendi profilinize göre düzenleyin.",
-        "icon": "🎨"
+        "n": 2,
+        "title": "Göndermeye hazır CV",
+        "text": "Fotoğraf, iletişim bilgileri, bağlantılar ve QR kod yerli yerinde. Tek dokunuşla PDF hazır.",
+        "alt": "CV Builder uygulamasında fotoğraf, iş deneyimi, beceriler ve QR kod içeren hazır özgeçmiş",
+        "src": "/assets/appstore/screenshot-2.webp",
+        "src_sm": "/assets/appstore/screenshot-2-sm.webp"
       },
       {
-        "title": "Yazım ipuçları ve örnek içerik",
-        "description": "Özet, iş deneyimi ve başarılar bölümlerini daha net yazmanıza yardımcı olacak öneriler sunar.",
-        "icon": "💡"
+        "n": 3,
+        "title": "Uyumlu ön yazı",
+        "text": "Ön yazınızı aynı uygulamada yazın ve CV’nizle aynı stilde PDF olarak dışa aktarın.",
+        "alt": "iPhone’da CV Builder uygulamasında PDF indirme düğmeli ön yazı düzenleyicisi",
+        "src": "/assets/appstore/screenshot-3.webp",
+        "src_sm": "/assets/appstore/screenshot-3-sm.webp"
       },
       {
-        "title": "Fotoğraf, imza ve QR kod desteği",
-        "description": "LinkedIn veya portföy bağlantıları için QR kod ekleyebilir, fotoğraf ve dijital imza ile CV’nizi zenginleştirebilirsiniz.",
-        "icon": "📱"
+        "n": 4,
+        "title": "İhtiyacınız olan tüm bölümler",
+        "text": "Beceriler, diller, sertifikalar, referanslar, bağlantılar ve QR kodlar, özel bölümler.",
+        "alt": "Ek CV bölümleri: beceriler, bağlantılar ve QR kodlar, diller, sertifikalar, referanslar ve özel bölümler",
+        "src": "/assets/appstore/screenshot-4.webp",
+        "src_sm": "/assets/appstore/screenshot-4-sm.webp"
       },
       {
-        "title": "Yüksek kaliteli PDF dışa aktarma",
-        "description": "Hazırladığınız CV’yi PDF olarak kaydedebilir, iş başvurularında, e-postalarda veya baskıda kullanabilirsiniz.",
-        "icon": "📄"
-      },
-      {
-        "title": "Ön yazı oluşturma desteği",
-        "description": "CV’nizle aynı görsel çizgide bir ön yazı da hazırlayarak başvuru dosyanızı daha tutarlı hale getirebilirsiniz.",
-        "icon": "✉️"
+        "n": 5,
+        "title": "Kolay düzenleyici",
+        "text": "Her bölüm doluluk oranını gösterir; farklı ilanlar için birden fazla CV saklayabilirsiniz.",
+        "alt": "Giriş, özet, fotoğraf, iletişim, eğitim ve iş deneyimi bölümleriyle kolay CV düzenleyicisi",
+        "src": "/assets/appstore/screenshot-5.webp",
+        "src_sm": "/assets/appstore/screenshot-5-sm.webp"
       }
     ]
   },
-  "faq": {
-    "title": "CV Oluşturucu hakkında sık sorulan sorular",
-    "subtitle": "CV hazırlama, şablonlar, PDF dışa aktarma ve iPhone ile iPad kullanımı hakkında sık sorulan sorular.",
+  "steps": {
+    "eyebrow": "Nasıl çalışır",
+    "heading": "4 adımda PDF CV",
+    "intro": "Rehberli düzenleyici her bölüme ne yazacağınızı söyler; işe alımcıların aradığı hiçbir şeyi atlamazsınız.",
+    "total_time": "PT20M",
     "items": [
       {
-        "question": "Bu uygulamanın en önemli avantajı nedir?",
-        "answer": "Çok sayıda şablon, içerik önerileri ve PDF çıktısını tek akışta birleştirir. Bu sayede profesyonel bir CV’yi daha kısa sürede hazırlayabilirsiniz."
+        "name": "Bilgilerinizi girin",
+        "text": "Rehberli bölümler — giriş, özet, fotoğraf, iletişim, eğitim, iş deneyimi — doluluk oranıyla."
       },
       {
-        "question": "Tasarım deneyimim yoksa kullanabilir miyim?",
-        "answer": "Evet. Bir şablon seçip bilgilerinizi girmeniz yeterlidir. Uygulama düzen ve biçimlendirme işini sizin yerinize yapar."
+        "name": "Sizi öne çıkaranları ekleyin",
+        "text": "Beceriler, diller, sertifikalar, referanslar, bağlantılar ve QR kodlar, imza veya özel bölümler."
       },
       {
-        "question": "CV’mi hangi dosya formatında indirebilirim?",
-        "answer": "CV’nizi PDF olarak dışa aktarabilirsiniz. Bu format çevrim içi başvurular, e-posta ve baskı için uygundur."
+        "name": "100+ şablondan seçin",
+        "text": "Tasarımı istediğiniz zaman değiştirin ve PDF önizlemesiyle gerçek sonucu görün."
       },
       {
-        "question": "Şablonlar farklı sektörler için uygun mu?",
-        "answer": "Evet. Şablonlar kurumsal roller, teknoloji, pazarlama, yaratıcı işler ve başlangıç seviyesindeki pozisyonlar için uygundur."
-      },
-      {
-        "question": "Uygulama iPhone ve iPad’de çalışıyor mu?",
-        "answer": "Evet. Uygulama hem iPhone hem de iPad için optimize edilmiştir, böylece hareket halindeyken de CV’nizi düzenleyebilirsiniz."
-      },
-      {
-        "question": "Diğer CV uygulamalarından farkı nedir?",
-        "answer": "Sadece şablon sunmakla kalmaz; içerik yazımı için destek, PDF çıktısı ve ön yazı hazırlama imkanı da sağlar. Bu da gerçek başvuru sürecinde daha kullanışlı olmasını sağlar."
+        "name": "PDF’i indirip başvurun",
+        "text": "Tek dokunuşla PDF göndermeye veya yazdırmaya hazır. Uyumlu bir ön yazı ekleyin."
       }
     ]
   },
-  "app_info": {
-    "name": "CV Oluşturucu",
-    "alternate_name": "Özgeçmiş oluşturucu",
-    "publisher": "c-basso",
-    "version": "1.20.11",
-    "file_size": "87.4 MB",
-    "application_category": "BusinessApplication",
-    "application_sub_category": "Productivity",
-    "price_currency": "TRY"
+  "guides": {
+    "eyebrow": "Rehberler",
+    "title": "CV’niz için rehberler",
+    "lede": "En çok aranan CV sorularına adım adım yanıtlar ve CV Builder ile nasıl çözüleceği.",
+    "labels": {
+      "home": "Ana sayfa",
+      "guides": "Rehberler",
+      "reading_time": "{n} dk okuma"
+    },
+    "hub": {
+      "title": "CV rehberleri: CV nasıl hazırlanır, örnekler ve şablonlar | CV Builder",
+      "description": "Adım adım rehberler: telefondan CV hazırlama, PDF olarak kaydetme, İngilizce CV, ön yazı, CV özeti, deneyimsiz CV ve ATS uyumlu özgeçmiş.",
+      "eyebrow": "CV rehberleri",
+      "h1": "Rehberler: iyi bir CV nasıl hazırlanır",
+      "lede": "İş arayanların en çok aradığı sorulara adım adım yanıtlar, telefondan CV hazırlamaktan İngilizce CV’ye kadar. Her rehber, CV Builder ile nasıl yapılacağını gösterir.",
+      "cta": "Okurken CV’nizi hazırlayın."
+    },
+    "clusters": [
+      {
+        "id": "main",
+        "title": "Rehberler"
+      },
+      {
+        "id": "more",
+        "title": "Diğer rehberler"
+      }
+    ]
+  },
+  "faq_section": {
+    "eyebrow": "SSS",
+    "heading": "CV hazırlama hakkında sık sorulan sorular",
+    "learn_more_label": "Daha fazla bilgi",
+    "learn_more_aria": "Daha fazla bilgi:"
+  },
+  "cta": {
+    "eyebrow": "Yeni işiniz burada başlıyor",
+    "heading": "CV’nizi şimdi hazırlayın, bugün başvurun",
+    "text": "Kullanıcılar CV Builder uygulamasını 4,1★ ile puanlıyor. Ücretsiz indirin, bir şablon seçin ve ilk PDF’inizi dakikalar içinde alın."
   },
   "footer": {
-    "cta_url": "https://apps.apple.com/tr/app/id1630645768",
-    "cta_text": "CV Oluşturucu uygulamasını indir",
-    "privacy_url": "https://c-basso.github.io/privacy/privacy.html",
-    "privacy_text": "Gizlilik Politikası",
-    "terms_url": "https://c-basso.github.io/privacy/terms.html",
-    "terms_text": "Kullanım Koşulları",
-    "support_url": "mailto:c-basso@ya.ru",
-    "support_text": "Destek",
-    "copyright": "© 2025 c-basso. All rights reserved. | CV Oluşturucu | Profesyonel CV hazırlama uygulaması"
-  },
-  "floating_cta": {
-    "url": "https://apps.apple.com/tr/app/id1630645768",
-    "text": "📱 CV Oluşturucu uygulamasını indir"
-  },
-  "geo": {
-    "facts": {
-      "title": "Hızlı bilgiler",
-      "badge": "Son güncelleme: 2026-04-16",
-      "items": [
-        {
-          "value": "100+",
-          "label": "şablon"
-        },
-        {
-          "value": "PDF",
-          "label": "PDF çıktısı"
-        },
-        {
-          "value": "iPhone ve iPad",
-          "label": "mobil cihazlar"
-        },
-        {
-          "value": "17",
-          "label": "dil"
-        }
-      ]
-    },
-    "comparison": {
-      "title": "CV Builder nasıl konumlanıyor",
-      "subtitle": "Özel bir uygulamanın nerede daha güçlü olduğunu ve daha basit alternatiflerin nerede hâlâ yeterli olabileceğini nötr biçimde karşılaştırır.",
-      "columns": {
-        "category": "Kategori",
-        "primary": "CV Builder",
-        "secondary": "Belge düzenleyici",
-        "tertiary": "Şablon dosyaları"
+    "about": "iPhone ve iPad’de CV hazırlama uygulaması: 100’den fazla şablon, ön yazı ve tek dokunuşla PDF. App Store’da: “CV Oluşturucu - Özgeçmiş”.",
+    "app_heading": "Uygulama",
+    "download": "App Store’dan İndirin",
+    "all_guides": "Tüm rehberler",
+    "support": "Destek",
+    "privacy": "Gizlilik politikası",
+    "terms": "Kullanım koşulları",
+    "languages_heading": "Diller",
+    "copyright": "© {year} c-basso. CV Builder — iPhone ve iPad için CV hazırlama uygulaması.",
+    "apple_mark": "App Store, Apple Inc.’in hizmet markasıdır.",
+    "languages": [
+      {
+        "hreflang": "en",
+        "url": "/"
       },
-      "rows": [
-        {
-          "label": "Dahil şablonlar",
-          "primary": "100+",
-          "secondary": "Manuel",
-          "tertiary": "Değişir"
+      {
+        "hreflang": "ru",
+        "url": "/ru/"
+      },
+      {
+        "hreflang": "es",
+        "url": "/es/"
+      },
+      {
+        "hreflang": "fr",
+        "url": "/fr/"
+      },
+      {
+        "hreflang": "de",
+        "url": "/de/"
+      },
+      {
+        "hreflang": "it",
+        "url": "/it/"
+      },
+      {
+        "hreflang": "pt",
+        "url": "/pt/"
+      },
+      {
+        "hreflang": "ja",
+        "url": "/jp/"
+      },
+      {
+        "hreflang": "ko",
+        "url": "/ko/"
+      },
+      {
+        "hreflang": "nl",
+        "url": "/nl/"
+      },
+      {
+        "hreflang": "pl",
+        "url": "/pl/"
+      },
+      {
+        "hreflang": "ro",
+        "url": "/ro/"
+      },
+      {
+        "hreflang": "th",
+        "url": "/th/"
+      },
+      {
+        "hreflang": "uk",
+        "url": "/uk/"
+      },
+      {
+        "hreflang": "vi",
+        "url": "/vi/"
+      },
+      {
+        "hreflang": "zh-CN",
+        "url": "/cn/"
+      }
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Ana sayfa",
+    "faq": [
+      {
+        "question": "Telefondan CV nasıl hazırlanır?",
+        "answer": "CV Builder’ı indirin, rehberli bölümleri doldurun (iletişim, özet, deneyim, eğitim, beceriler), bir şablon seçin ve PDF’i indirin. 15–30 dakika sürer.",
+        "guide": "telefondan-cv-hazirlama"
+      },
+      {
+        "question": "Ücretsiz CV hazırlayabilir miyim?",
+        "answer": "İndirme ve deneme ücretsizdir, ücretsiz deneme süresi vardır. Tüm şablonlar ve PDF dışa aktarma abonelik veya tek seferlik satın alma gerektirir; fiyat ödeme öncesinde uygulamada görünür.",
+        "guide": "ucretsiz-cv-hazirlama"
+      },
+      {
+        "question": "İyi bir CV’de neler olmalı?",
+        "answer": "İletişim bilgileri, kısa bir özet, en yeniden başlayarak sonuçlarla iş deneyimi, eğitim, beceriler ve diller. En fazla 1–2 sayfa.",
+        "guide": "cv-nasil-hazirlanir"
+      },
+      {
+        "question": "iPhone’da CV nasıl PDF olarak kaydedilir?",
+        "answer": "CV Builder’da PDF önizlemesini açın ve PDF’i indirin. Dosyalar’a kaydedin veya doğrudan e-postayla gönderin.",
+        "guide": "cv-pdf-iphone"
+      },
+      {
+        "question": "Uygulama Türkçe mi?",
+        "answer": "Evet, uygulama Türkçe dahil birçok dilde kullanılabilir. İngilizce CV hazırlamak için dili değiştirebilirsiniz.",
+        "guide": "cv-hazirlama-uygulamasi"
+      },
+      {
+        "question": "Ön yazıyı uygulamada yazabilir miyim?",
+        "answer": "Evet. CV Builder, CV’nizle aynı stilde ön yazı düzenleyicisi ve PDF dışa aktarma sunar.",
+        "guide": "on-yazi"
+      },
+      {
+        "question": "İngilizce CV nasıl hazırlanır?",
+        "answer": "Standart İngilizce başlıklar kullanın, başarıları fiille başlatın ve rakam verin. Uygulamada ayrı bir İngilizce sürüm saklayabilirsiniz.",
+        "guide": "ingilizce-cv"
+      },
+      {
+        "question": "Deneyimsiz CV nasıl hazırlanır?",
+        "answer": "Eğitimi en üste koyun; staj, proje, gönüllülük ve yarı zamanlı işleri ekleyin. Tek sayfa yeterlidir.",
+        "guide": "deneyimsiz-cv"
+      },
+      {
+        "question": "Hangi CV şablonunu seçmeliyim?",
+        "answer": "Finans, hukuk ve kamu için klasik; teknoloji ve pazarlama için modern. 100’den fazla şablonu kendi bilgilerinizle görün.",
+        "guide": "cv-ornekleri-sablonlari"
+      },
+      {
+        "question": "CV’ye fotoğraf koymalı mıyım?",
+        "answer": "Türkiye’de yaygındır ama zorunlu değildir. ABD ve İngiltere’ye başvuruda koymayın.",
+        "guide": "cv-fotograf"
+      },
+      {
+        "question": "Verilerim nerede saklanıyor?",
+        "answer": "CV verileriniz cihazınızda kalır. Geliştirici kişisel verilerinizi satmaz.",
+        "learn_more_url": "/privacy.html",
+        "nofollow": true
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@type": "MobileApplication",
+        "name": "CV Builder",
+        "alternateName": [
+          "CV Oluşturucu - Özgeçmiş",
+          "CV Hazırlama",
+          "CV Maker"
+        ],
+        "description": "iPhone ve iPad’de 100’den fazla şablon, ön yazı ve PDF dışa aktarma ile CV ve özgeçmiş hazırlama uygulaması.",
+        "inLanguage": "tr",
+        "installUrl": "https://apps.apple.com/tr/app/id1630645768?l=tr",
+        "offers": {
+          "priceCurrency": "TRY"
         },
-        {
-          "label": "Mobil iş akışı",
-          "primary": "iPhone ve iPad",
-          "secondary": "Genel",
-          "tertiary": "Dosyaya bağlı"
-        },
-        {
-          "label": "PDF çıktısı",
-          "primary": "Dahil",
-          "secondary": "Düzenleyiciye bağlı",
-          "tertiary": "Kaynağa bağlı"
-        },
-        {
-          "label": "Ön yazılar",
-          "primary": "Dahil",
-          "secondary": "Ayrı",
-          "tertiary": "Ayrı"
-        },
-        {
-          "label": "En uygun kullanım",
-          "primary": "Tam özgeçmişi hızlı oluşturma",
-          "secondary": "Mevcut bir belgeyi düzenleme",
-          "tertiary": "Bir düzenden başlama"
-        }
-      ]
+        "featureList": [
+          "100’den fazla CV şablonu",
+          "Adım adım düzenleyici",
+          "Tek dokunuşla PDF",
+          "Ön yazı",
+          "Fotoğraf ve imza",
+          "Bağlantılar ve QR kodlar",
+          "Birden fazla CV",
+          "Veriler cihazda saklanır"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CV Builder",
+        "description": "iPhone ve iPad için CV hazırlama uygulaması ve ücretsiz CV rehberleri."
+      }
     }
   }
 }
