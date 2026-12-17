@@ -188,7 +188,7 @@
     "eyebrow": "Vragen",
     "heading": "Veelgestelde vragen over cv maken",
     "learn_more_label": "Lees meer",
-    "learn_more_aria": "Lees meer:"
+    "learn_more_guide": "Lees meer: {title}"
   },
   "cta": {
     "eyebrow": "Je volgende baan begint hier",
@@ -330,7 +330,8 @@
         "question": "Waar worden mijn gegevens bewaard?",
         "answer": "Je cv-gegevens blijven op je toestel. De ontwikkelaar verkoopt je persoonlijke gegevens niet.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Privacybeleid"
       }
     ],
     "structured_data": {

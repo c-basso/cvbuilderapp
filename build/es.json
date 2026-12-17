@@ -189,7 +189,7 @@
     "eyebrow": "Preguntas",
     "heading": "Preguntas frecuentes sobre cómo crear tu currículum",
     "learn_more_label": "Saber más",
-    "learn_more_aria": "Saber más:"
+    "learn_more_guide": "Saber más: {title}"
   },
   "cta": {
     "eyebrow": "Tu próximo empleo empieza aquí",
@@ -336,7 +336,8 @@
         "question": "¿Dónde se guardan mis datos?",
         "answer": "Los datos de tu currículum se guardan en tu dispositivo. El desarrollador no vende tu información personal.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Política de privacidad"
       }
     ],
     "structured_data": {

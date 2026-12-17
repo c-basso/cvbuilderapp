@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "이력서 작성 자주 묻는 질문",
     "learn_more_label": "자세히 보기",
-    "learn_more_aria": "자세히 보기:"
+    "learn_more_guide": "자세히 보기: {title}"
   },
   "cta": {
     "eyebrow": "다음 커리어는 여기서",
@@ -320,7 +320,8 @@
         "question": "데이터는 어디에 저장되나요?",
         "answer": "이력서 데이터는 기기에 저장됩니다. 개발자는 개인정보를 판매하지 않습니다.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "개인정보 처리방침"
       }
     ],
     "structured_data": {

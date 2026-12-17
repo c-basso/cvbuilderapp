@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "レジュメ作成に関するよくある質問",
     "learn_more_label": "詳しく見る",
-    "learn_more_aria": "詳しく見る："
+    "learn_more_guide": "詳しく見る：{title}"
   },
   "cta": {
     "eyebrow": "次のキャリアはここから",
@@ -325,7 +325,8 @@
         "question": "データはどこに保存されますか？",
         "answer": "レジュメのデータは端末内に保存されます。開発者が個人情報を販売することはありません。",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "プライバシーポリシー"
       }
     ],
     "structured_data": {

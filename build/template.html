@@ -105,7 +105,7 @@
       <h2 id="faq-h">{{faq_section.heading}}</h2>
     </div>
     <div class="faq">
-      {{#each seo.faq as |faq|}}<details{{#if faq_is_first}} open{{/if}}><summary>{{faq.question|attr}}</summary><div class="answer"><p>{{faq.answer|attr}}</p><a class="learn-more" href="{{faq.learn_more_url}}"{{#if faq.nofollow}} rel="nofollow"{{/if}}{{#if faq.guide}} aria-label="{{faq_section.learn_more_aria|attr}} {{faq.learn_more_title|attr}}"{{/if}}>{{faq.link_label}}</a></div></details>
+      {{#each seo.faq as |faq|}}<details{{#if faq_is_first}} open{{/if}}><summary>{{faq.question|attr}}</summary><div class="answer"><p>{{faq.answer|attr}}</p><a class="learn-more" href="{{faq.learn_more_url}}"{{#if faq.nofollow}} rel="nofollow"{{/if}}>{{faq.learn_more_text|attr}}</a></div></details>
       {{/each}}
     </div>
   </div>

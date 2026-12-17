@@ -188,7 +188,7 @@
     "eyebrow": "SSS",
     "heading": "CV hazırlama hakkında sık sorulan sorular",
     "learn_more_label": "Daha fazla bilgi",
-    "learn_more_aria": "Daha fazla bilgi:"
+    "learn_more_guide": "Daha fazla bilgi: {title}"
   },
   "cta": {
     "eyebrow": "Yeni işiniz burada başlıyor",
@@ -330,7 +330,8 @@
         "question": "Verilerim nerede saklanıyor?",
         "answer": "CV verileriniz cihazınızda kalır. Geliştirici kişisel verilerinizi satmaz.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Gizlilik politikası"
       }
     ],
     "structured_data": {

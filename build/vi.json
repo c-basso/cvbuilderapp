@@ -188,7 +188,7 @@
     "eyebrow": "Hỏi đáp",
     "heading": "Câu hỏi thường gặp về tạo CV",
     "learn_more_label": "Tìm hiểu thêm",
-    "learn_more_aria": "Tìm hiểu thêm:"
+    "learn_more_guide": "Tìm hiểu thêm: {title}"
   },
   "cta": {
     "eyebrow": "Công việc tiếp theo bắt đầu từ đây",
@@ -325,7 +325,8 @@
         "question": "Dữ liệu của tôi lưu ở đâu?",
         "answer": "Dữ liệu CV lưu trên thiết bị của bạn. Nhà phát triển không bán dữ liệu cá nhân của bạn.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Chính sách quyền riêng tư"
       }
     ],
     "structured_data": {

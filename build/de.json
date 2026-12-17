@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "Häufige Fragen zum Lebenslauf erstellen",
     "learn_more_label": "Mehr erfahren",
-    "learn_more_aria": "Mehr erfahren:"
+    "learn_more_guide": "Mehr erfahren: {title}"
   },
   "cta": {
     "eyebrow": "Ihr nächster Job beginnt hier",
@@ -335,7 +335,8 @@
         "question": "Wo werden meine Daten gespeichert?",
         "answer": "Ihre Lebenslaufdaten werden auf Ihrem Gerät gespeichert. Der Entwickler verkauft keine personenbezogenen Daten.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Datenschutzerklärung"
       }
     ],
     "structured_data": {

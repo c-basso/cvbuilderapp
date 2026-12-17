@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "คำถามที่พบบ่อยเกี่ยวกับการทำเรซูเม่",
     "learn_more_label": "อ่านเพิ่มเติม",
-    "learn_more_aria": "อ่านเพิ่มเติม:"
+    "learn_more_guide": "อ่านเพิ่มเติม: {title}"
   },
   "cta": {
     "eyebrow": "งานถัดไปของคุณเริ่มที่นี่",
@@ -325,7 +325,8 @@
         "question": "ข้อมูลของฉันเก็บไว้ที่ไหน?",
         "answer": "ข้อมูลเรซูเม่เก็บไว้ในเครื่องของคุณ ผู้พัฒนาไม่ขายข้อมูลส่วนบุคคลของคุณ",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "นโยบายความเป็นส่วนตัว"
       }
     ],
     "structured_data": {

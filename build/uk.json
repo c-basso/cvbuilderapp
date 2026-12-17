@@ -188,7 +188,7 @@
     "eyebrow": "Питання",
     "heading": "Часті запитання про створення резюме",
     "learn_more_label": "Докладніше",
-    "learn_more_aria": "Докладніше:"
+    "learn_more_guide": "Докладніше: {title}"
   },
   "cta": {
     "eyebrow": "Ваша наступна робота починається тут",
@@ -330,7 +330,8 @@
         "question": "Де зберігаються мої дані?",
         "answer": "Дані резюме залишаються на вашому пристрої. Розробник не продає ваші персональні дані.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Політика конфіденційності"
       }
     ],
     "structured_data": {

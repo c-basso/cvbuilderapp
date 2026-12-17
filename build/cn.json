@@ -188,7 +188,7 @@
     "eyebrow": "常见问题",
     "heading": "关于制作简历的常见问题",
     "learn_more_label": "了解更多",
-    "learn_more_aria": "了解更多："
+    "learn_more_guide": "了解更多：{title}"
   },
   "cta": {
     "eyebrow": "下一份工作从这里开始",
@@ -325,7 +325,8 @@
         "question": "我的数据存在哪里？",
         "answer": "简历数据保存在你的设备上，开发者不会出售你的个人数据。",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "隐私政策"
       }
     ],
     "structured_data": {

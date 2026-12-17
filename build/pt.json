@@ -188,7 +188,7 @@
     "eyebrow": "Perguntas",
     "heading": "Perguntas frequentes sobre criar o currículo",
     "learn_more_label": "Saber mais",
-    "learn_more_aria": "Saber mais:"
+    "learn_more_guide": "Saber mais: {title}"
   },
   "cta": {
     "eyebrow": "O seu próximo emprego começa aqui",
@@ -340,7 +340,8 @@
         "question": "Onde ficam os meus dados?",
         "answer": "Os dados do currículo ficam no seu dispositivo. O programador não vende a sua informação pessoal.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Política de privacidade"
       }
     ],
     "structured_data": {

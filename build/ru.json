@@ -188,7 +188,7 @@
     "eyebrow": "Вопросы",
     "heading": "Частые вопросы о создании резюме",
     "learn_more_label": "Подробнее",
-    "learn_more_aria": "Подробнее:"
+    "learn_more_guide": "Подробнее: {title}"
   },
   "cta": {
     "eyebrow": "Новая работа начинается здесь",
@@ -335,7 +335,8 @@
         "question": "Где хранятся мои данные?",
         "answer": "Данные резюме хранятся на вашем устройстве. Разработчик не продаёт персональную информацию.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Политика конфиденциальности"
       }
     ],
     "structured_data": {

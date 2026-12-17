@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "Domande frequenti sulla creazione del curriculum",
     "learn_more_label": "Scopri di più",
-    "learn_more_aria": "Scopri di più:"
+    "learn_more_guide": "Scopri di più: {title}"
   },
   "cta": {
     "eyebrow": "Il tuo prossimo lavoro inizia qui",
@@ -335,7 +335,8 @@
         "question": "Dove sono salvati i miei dati?",
         "answer": "I dati del curriculum restano sul tuo dispositivo. Lo sviluppatore non vende le tue informazioni personali.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Informativa sulla privacy"
       }
     ],
     "structured_data": {

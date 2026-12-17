@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "Questions about making a resume with CV Builder",
     "learn_more_label": "Learn more",
-    "learn_more_aria": "Learn more:"
+    "learn_more_guide": "Learn more: {title}"
   },
   "cta": {
     "eyebrow": "Your next job starts here",
@@ -335,7 +335,8 @@
         "question": "Is my data private?",
         "answer": "Your resume data is stored on your device. The App Store privacy label lists only purchases and identifiers, not linked to your identity, and your personal information is not sold.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Privacy Policy"
       }
     ],
     "structured_data": {

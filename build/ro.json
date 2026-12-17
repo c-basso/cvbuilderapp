@@ -188,7 +188,7 @@
     "eyebrow": "Întrebări",
     "heading": "Întrebări frecvente despre crearea CV-ului",
     "learn_more_label": "Află mai multe",
-    "learn_more_aria": "Află mai multe:"
+    "learn_more_guide": "Află mai multe: {title}"
   },
   "cta": {
     "eyebrow": "Următorul tău job începe aici",
@@ -330,7 +330,8 @@
         "question": "Unde sunt stocate datele mele?",
         "answer": "Datele CV-ului rămân pe dispozitivul tău. Dezvoltatorul nu vinde datele tale personale.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Politica de confidențialitate"
       }
     ],
     "structured_data": {

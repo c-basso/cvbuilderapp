@@ -188,7 +188,7 @@
     "eyebrow": "FAQ",
     "heading": "Questions fréquentes sur la création de CV",
     "learn_more_label": "En savoir plus",
-    "learn_more_aria": "En savoir plus :"
+    "learn_more_guide": "En savoir plus : {title}"
   },
   "cta": {
     "eyebrow": "Votre prochain poste commence ici",
@@ -335,7 +335,8 @@
         "question": "Où sont stockées mes données ?",
         "answer": "Les données de votre CV sont stockées sur votre appareil. Le développeur ne vend pas vos informations personnelles.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Politique de confidentialité"
       }
     ],
     "structured_data": {

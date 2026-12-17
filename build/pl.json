@@ -188,7 +188,7 @@
     "eyebrow": "Pytania",
     "heading": "Najczęstsze pytania o tworzenie CV",
     "learn_more_label": "Dowiedz się więcej",
-    "learn_more_aria": "Dowiedz się więcej:"
+    "learn_more_guide": "Dowiedz się więcej: {title}"
   },
   "cta": {
     "eyebrow": "Twoja następna praca zaczyna się tutaj",
@@ -330,7 +330,8 @@
         "question": "Gdzie są przechowywane moje dane?",
         "answer": "Dane CV zostają na Twoim urządzeniu. Deweloper nie sprzedaje Twoich danych osobowych.",
         "learn_more_url": "/privacy.html",
-        "nofollow": true
+        "nofollow": true,
+        "learn_more_title": "Polityka prywatności"
       }
     ],
     "structured_data": {
