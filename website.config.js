@@ -8,8 +8,8 @@ module.exports = {
         site: require('./build/constants'),
         siteName: 'CV Builder',
         ogLogo: 'https://cvbuilderapp.com/assets/images/logo.webp',
-        // The stylesheet is inlined from build/partials/styles.html.
-        styleCss: false,
+        // Stylesheet linked from build/partials/head-bottom.html; the build fails if it is missing.
+        styleCss: 'assets/css/landing.css',
         // Every locale JSON is complete: a missing key means "not on this page", not "use English".
         localeFallback: false,
         // Guides in Japanese, Chinese, Korean and Thai have no spaces between words: count characters.

@@ -59,6 +59,6 @@ Edit content here, then run `npm run build` (never hand-edit the generated `inde
 
 - `build/<lang>.json` — all copy of a language: home page sections, UI labels, footer, FAQ (`seo.faq`, `guide` links a guide), App Store link and badge (`store`), font/CSS tweaks (`theme`).
 - `build/guides/<slug>.json` (English) and `build/guides/<lang>/<slug>.json` — one guide each. `priority` = order, `en` = the English slug it translates (hreflang), `cluster` = footer column (`main` / `more`), `sections[].cta_after` / `app_after` place the inline CTA and the app block.
-- `build/template.html`, `build/guide-template.html`, `build/guides-hub-template.html` + `build/partials/` (head, header, footer, styles, Metrika).
+- `build/template.html`, `build/guide-template.html`, `build/guides-hub-template.html` + `build/partials/` (head, header, footer, Metrika). Styles: `assets/css/landing.css`.
 - `build/constants.js` — URLs, guide folders per language (`GUIDES_PATH_BY_LANG`), App Store ratings per storefront (`STORE_RATINGS`), shared JSON-LD.
 - `build/content-dates.json` — "last updated" dates kept by the build; commit it.

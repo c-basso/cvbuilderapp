@@ -1,5 +1,6 @@
-<style>{{> styles}}{{#if theme.font_family}}:root{--font-display:{{theme.font_family}}}{{/if}}{{theme.css}}</style>
-{{> yandex-metrika}}
+<link rel="stylesheet" href="/assets/css/landing.css?v={{meta.version}}">
+{{#if theme.font_family}}<style>:root{--font-display:{{theme.font_family}}}{{theme.css}}</style>
+{{/if}}{{> yandex-metrika}}
 </head>
 <body>
 {{> site-header}}
